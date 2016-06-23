@@ -1,16 +1,16 @@
 Welcome to the openthread wiki!
 
-### General Information
+## General Information
 
-* Installing openthreaad
+* Installing openthread
 * Tips for working with the openthread codebase
 * Contributing to openthread
 * Roadmap and TODO
-* Tutorials
 
-OpenThread Simulator Tutorial
-Protocol documentation
+## Tutorials
 
-Other
+* OpenThread Simulator Tutorial
 
-Open-Source Project Maintenance Plan
+## Other
+
+* [Open-Source Project Maintenance Plan](https://github.com/openthread/wpantund/blob/master/doc/wpantund-oss-plan.md#wpantund-open-source-plan)

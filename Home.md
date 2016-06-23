@@ -1,6 +1,6 @@
 Welcome to the openthread wiki!
 
-# General Information
+### General Information
 
 Installing openthreaad
 Tips for working with the openthread codebase

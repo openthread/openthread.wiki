@@ -1,4 +1,4 @@
-Welcome to the openthread wiki!
+Welcome to the openthread wiki.
 
 ## General Information
 

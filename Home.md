@@ -5,7 +5,7 @@ Welcome to the openthread wiki!
 * Installing openthread
 * Tips for working with the openthread codebase
 * Contributing to openthread
-* Roadmap and TODO
+* Roadmap
 
 ## Tutorials
 

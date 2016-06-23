@@ -9,7 +9,7 @@ Welcome to the openthread wiki!
 
 ## Tutorials
 
-* OpenThread Simulator Tutorial
+* [OpenThread Simulator Tutorial](OpenThread-Simulator-Tutorial)
 
 ## Other
 

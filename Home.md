@@ -4,7 +4,7 @@ OpenThread is a highly-portable library designed to run on a wide array of chips
 
 Here are examples of the known platforms that can run OpenThread:
 * Texas Instruments CC2538
-   * Baremetal running on the CC2538DK in the examples/ directory
-   * Zolertia RE-Mote and their Zoul core module. Zolertia is an ultra low power consumption IoT development platform based on the CC2538 and is already ported to Contiki and RioT operative systems. Head over to their Github to learn more.
-* Dialog’s OpenThread Sandbox Development kit based on their SmartBond™ SoC family. Check out their blog for more information and links to purchase.
-* Posix emulation through our CLI example
+   * Baremetal running on the CC2538DK in the [examples/](https://github.com/openthread/openthread/tree/master/examples/cc2538) directory
+   * Zolertia [RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote) and their [Zoul](https://github.com/Zolertia/Resources/wiki/The-Zoul-module0 core module. Zolertia is an ultra low power consumption IoT development platform based on the CC2538 and is already ported to Contiki and RioT operative systems. Head over to their Github to [learn more](https://github.com/Zolertia/Resources/wiki/OpenThread).
+* Dialog’s [OpenThread Sandbox Development kit](http://www.dialog-semiconductor.com/openthread-sandbox-development-kit) based on their SmartBond™ SoC family. Check out their [blog](http://www.dialog-semiconductor.com/press-release/dialog-semiconductor-launches-industry-first-openthread-sandbox-development-platform} for more information and links to purchase.
+* Posix emulation through our [CLI example](https://github.com/openthread/openthread/tree/master/examples/posix/app/cli)

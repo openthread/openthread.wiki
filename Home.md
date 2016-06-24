@@ -1,6 +1,6 @@
 Welcome to the openthread wiki.
 
-OpenThread is a highly-portable library designed to run on wide array chipsets, development boards and software platforms. 
+OpenThread is a highly-portable library designed to run on a wide array of chipsets, development boards and software platforms. 
 
 Here are examples of the known platforms that can run OpenThread:
 * Texas Instruments CC2538

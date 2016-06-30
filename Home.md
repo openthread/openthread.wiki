@@ -17,4 +17,6 @@ Watch the [OpenThread video](https://photos.google.com/share/AF1QipOd1AZzZaZWgw5
 
 ## wapantund
 
-Also see [wapantund](https://github.com/openthread/wpantund), a user-space network interface driver/daemon that provides a native IPv6 network interface to a low-power wireless Network Co-Processor (or NCP). It was written and developed by Nest Labs to make supporting Thread connectivity on Unix-like operating systems more straightforward. wpantund is designed to marshall all access to the NCP, ensuring that it always remains in a consistent and well-defined state.
+Also see [wapantund](https://github.com/openthread/wpantund), a user-space network interface driver/daemon that provides a native IPv6 network interface to a low-power wireless Network Co-Processor (or NCP). 
+
+wapantund was written and developed by Nest Labs to make supporting Thread connectivity on Unix-like operating systems more straightforward. wpantund is designed to marshall all access to the NCP, ensuring that it always remains in a consistent and well-defined state.

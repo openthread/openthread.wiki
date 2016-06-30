@@ -2,6 +2,8 @@ Welcome to the openthread wiki.
 
 OpenThread is a highly-portable library designed to run on a wide array of chipsets, development boards and software platforms. 
 
+### Known Platforms 
+
 Here are examples of the known platforms that can run OpenThread:
 * Texas Instruments CC2538
    * Baremetal running on the CC2538DK in the [examples/](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2538) directory

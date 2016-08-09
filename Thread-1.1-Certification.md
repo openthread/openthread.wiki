@@ -2,7 +2,7 @@ Welcome to the Thread 1.1 Certification wiki!
 
 ***
 
-The table here would show the results for tests supported by [Harness] based on OpenThread Testbed.
+The table here would show the results for tests supported by Harness based on OpenThread Testbed.
  
 For a start, there are 62 pass scenarios in below table.  
 

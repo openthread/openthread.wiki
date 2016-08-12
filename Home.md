@@ -1,23 +1,19 @@
-Welcome to the openthread wiki.
 
-OpenThread is a highly-portable library designed to run on a wide array of chipsets, development boards and software platforms. 
+## IEEE 802.15.4 Platforms 
 
-### Known Platforms 
+OpenThread is known to run on the following platforms:
+* [Texas Instruments CC2538DK](http://www.ti.com/tool/cc2538dk)
+* [Dialog OpenThread Sandbox Development Kit](http://www.dialog-semiconductor.com/openthread-sandbox-development-kit)
+* [Zolertia RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote)
+* [Atmel SAM R21 Xplained Pro Evaluation Kit](http://www.atmel.com/tools/ATSAMR21-XPRO.aspx)
+* [POSIX emulation](https://github.com/openthread/openthread/tree/master/examples/platforms/posix)
 
-Here are examples of the known platforms that can run OpenThread:
-* Texas Instruments CC2538
-   * Baremetal running on the CC2538DK in the [examples/](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2538) directory
-   * Zolertia [RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote) and their [Zoul](https://github.com/Zolertia/Resources/wiki/The-Zoul-module) core module. Zolertia is an ultra low power consumption IoT development platform based on the CC2538 and is already ported to Contiki and RioT operative systems. Head over to their Github to [learn more](https://github.com/Zolertia/Resources/wiki/OpenThread).
-* Dialog’s [OpenThread Sandbox Development kit](http://www.dialog-semiconductor.com/openthread-sandbox-development-kit) based on their SmartBond™ SoC family. Check out their [blog](http://www.dialog-semiconductor.com/press-release/dialog-semiconductor-launches-industry-first-openthread-sandbox-development-platform) for more information and links to purchase.
-* Riot OS, the friendly Operating System for the Internet of Things, has a port of OpenThread for their platfrom working on an [Atmel SAM R21](https://github.com/RIOT-OS/RIOT/pull/5552).
-* Posix emulation through our [CLI example](https://github.com/openthread/openthread/tree/master/examples/apps/cli)
+View the [[platforms page|Platforms]] for more information.
 
-### OpenThread at Google I/O
+## Unix-like Operating System Support
 
-Watch the [OpenThread video](https://photos.google.com/share/AF1QipOd1AZzZaZWgw5KzT6ZcGWfw6IfE8TAYn_fC5NZN5AYGN062elPitqcCpwtpBpx2A?key=eG1rTW0ybXJTc3dQc0UxS2gxWkM5ZTZ4MmNTaTRB) from Google I/O 2016. 
+[wpantund](https://github.com/openthread/wpantund) is a user-space network interface driver/daemon that provides a native IPv6 network interface to a low-power wireless Network Co-Processor (or NCP).  It was written and developed by Nest Labs to make supporting [Thread](http://www.threadgroup.org/) connectivity on Unix-like operating systems more straightforward.
 
-## wapantund
+## OpenThread at Google I/O
 
-Also see [wapantund](https://github.com/openthread/wpantund), a user-space network interface driver/daemon that provides a native IPv6 network interface to a low-power wireless Network Co-Processor (or NCP). 
-
-wapantund was written and developed by Nest Labs to make supporting Thread connectivity on Unix-like operating systems more straightforward. wpantund is designed to marshall all access to the NCP, ensuring that it always remains in a consistent and well-defined state.
+Watch the [OpenThread video](https://photos.google.com/share/AF1QipOd1AZzZaZWgw5KzT6ZcGWfw6IfE8TAYn_fC5NZN5AYGN062elPitqcCpwtpBpx2A?key=eG1rTW0ybXJTc3dQc0UxS2gxWkM5ZTZ4MmNTaTRB) from Google I/O 2016.

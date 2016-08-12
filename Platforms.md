@@ -1,9 +1,42 @@
-OpenThread is a highly-portable library designed to run on wide array chipsets, development boards and software platforms. 
 
-Here are examples of known platforms that can run OpenThread:
+# OpenThread Example Platforms
 
-* Texas Instruments CC2538
- * Baremetal running on the CC2538DK in the [examples/](https://github.com/openthread/openthread/tree/master/examples/cc2538) directory
- * Zolertia [RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote) and their [Zoul](https://github.com/Zolertia/Resources/wiki/The-Zoul-module) core module. Zolertia is an ultra low power consumption IoT development platform based on the CC2538 and is already ported to Contiki and RioT operative systems. Head over to their Github to [learn more](https://github.com/Zolertia/Resources/wiki/OpenThread).
-* Dialog’s [OpenThread Sandbox Development kit](http://www.dialog-semiconductor.com/openthread-sandbox-development-kit) based on their SmartBond™ SoC family. Check out their [blog](http://www.dialog-semiconductor.com/press-release/dialog-semiconductor-launches-industry-first-openthread-sandbox-development-platform) for more information and links to purchase.
-* Posix emulation through our [CLI example](https://github.com/openthread/openthread/tree/master/examples/posix/app/cli)
+### Texas Instruments CC2538DK
+
+OpenThread includes example platform drivers intended to present the minimal code necessary to support OpenThread on the TI CC2538.
+
+More Information:
+* [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2538)
+* [Product Page](http://www.ti.com/tool/cc2538dk)
+
+### POSIX Emulation
+
+OpenThread includes example platform drivers that allow emulating OpenThread devices using POSIX processes.
+
+More Information:
+* [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/posix)
+
+# Known Community Projects
+
+### Dialog OpenThread Sandbox
+
+The OpenThread Sandbox Development kit, based on Dialog’s new SmartBond SoC family for Smart Home and IoT applications, will enable developers to evaluate the OpenThread protocol stack as available on github.com/openthread. You now have the opportunity to contribute to the OpenThread development using actual Thread capable 802.15.4 silicon.
+
+More Information:
+* [Product Page](http://www.dialog-semiconductor.com/openthread-sandbox-development-kit)
+* [Press Release](http://www.dialog-semiconductor.com/press-release/dialog-semiconductor-launches-industry-first-openthread-sandbox-development-platform)
+
+### RIOT
+
+The [RIOT](https://github.com/RIOT-OS/) community is actively working on integrating OpenThread into RIOT and have successfully performed some initial testing on the Atmel SAM R21 Xplained Pro Evaluation Kit.
+
+More Information:
+* [GitHub Pull Request](https://github.com/RIOT-OS/RIOT/pull/5552)
+* [Product Page](http://www.atmel.com/tools/ATSAMR21-XPRO.aspx)
+
+### Zolertia RE-Mote
+
+The RE-Mote platform is based on the TI CC2538 SoC.
+
+* [Product Page](https://github.com/Zolertia/Resources/wiki/RE-Mote)
+* [Wiki Page](https://github.com/Zolertia/Resources/wiki/OpenThread)

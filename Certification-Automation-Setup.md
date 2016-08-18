@@ -26,7 +26,7 @@ Steps
         cd tools/harness-automation
         pip install -r requirements.txt
 
-7. (Only when golden devices running OpenThread), [install OpenThread THCI](tools/harness-thci/README.md)
+7. (Only when golden devices running OpenThread), [install OpenThread THCI](../tree/master/tools/harness-thci)
 
 ### Configure
 

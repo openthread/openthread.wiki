@@ -1,3 +1,8 @@
+- [What is OpenThread?](#what-is-openthread-)
+- [IEEE 802.15.4 Platforms](#ieee-802154-platforms)
+- [Unix-like Operating System Support](#unix-like-operating-system-support)
+- [OpenThread at Google I/O](#openthread-at-google-i-o)
+
 ## What is OpenThread?
 
 OpenThread is an open-source implementation of the [Thread][thread] networking protocol. Nest has released OpenThread to make the technology used in Nest products more broadly available to developers to accelerate the development of products for the connected home.

@@ -1,3 +1,10 @@
+- [OpenThread Example Platforms](#openthread-example-platforms)
+    + [Texas Instruments CC2538DK](#texas-instruments-cc2538dk)
+    + [POSIX Emulation](#posix-emulation)
+- [Known Community Projects](#known-community-projects)
+    + [Dialog OpenThread Sandbox](#dialog-openthread-sandbox)
+    + [RIOT](#riot)
+    + [Zolertia RE-Mote](#zolertia-re-mote)
 
 # OpenThread Example Platforms
 

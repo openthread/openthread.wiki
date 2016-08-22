@@ -2,9 +2,13 @@ Welcome to the Thread 1.1 Certification wiki!
 
 ***
 
-The table here would show the results for tests supported by Harness based on OpenThread Testbed.
- 
-For a start, there are 62 pass scenarios in below table.  
+Latest Test Plan (Thread Certification Program Test Plan v1.1 Alpha R32.docx) introduces about 96 tests with about 151 scenarios as listed below. (specific numbers might change along with update)
+
+Nest is performing OpenThread standalone certification. So far, for the 89 scenarios Nest has tested, there are  PASS and FAIL reported by Harness. And for the remaining 62 scenarios - including about 10 scenarios which need more golden devices, and about 52 scenarios which are commission or new feature relative, will be tested in next step.
+
+
+***
+
 
  Test | DUT Role | CommitId | Harness Release | Result | Notes
  ---- | ---------  | -------- | --------------- | ------ |  -----
@@ -71,4 +75,12 @@ For a start, there are 62 pass scenarios in below table.
 7.1.3 | Leader |   e5562ec | V1.1 R12.0 | [Pass](https://github.com/openthread/openthread/files/406180/Leader_7_1_3.zip) | N/A
 7.1.4 | Router |   e5562ec | V1.1 R12.0 | [Pass](https://github.com/openthread/openthread/files/406183/Router_7_1_4.zip) | N/A
 
+
+
 ***
+**TestBeds**
+
+Nest has implemented [THCI API](https://github.com/openthread/openthread/tree/master/tools/harness-thci) and necessary cli support. So CC2538DK with OpenThread firmware could succeed in acting as ARM golden device, then 
+OpenThread standalone certification could be performed.
+
+Nest also provides Selenium-based automation framework - [Harness Automation Tool](https://github.com/openthread/openthread/tree/master/tools/harness-automation). Please refer to wiki [Certification Automation Setup](https://github.com/openthread/openthread/wiki/Certification-Automation-Setup) for setup if you are interested.

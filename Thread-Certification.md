@@ -14,7 +14,7 @@ Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
 * To-Be-Tested: 62
   * Large Network: 10
   * Commissioning: 13
-  * 1.1 New Feature: 39
+  * 1.1 New Features: 39
 
 # Thread Certification Harness Automation
 

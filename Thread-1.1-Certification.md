@@ -32,16 +32,16 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.2.5 | Router |    |  | Not Tested | Large Scale
 5.2.6 | Router |    |  | Not Tested | Large Scale
 5.3.1 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429905/Router_5_3_1.zip) | N/A
-5.3.2 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429907/Router_5_3_2.zip) | analyzing
+5.3.2 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429907/Router_5_3_2.zip) | Analyzing
 5.3.3 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429906/Router_5_3_3.zip) | N/A
 5.3.4 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429909/Router_5_3_4.zip) | N/A
-5.3.5 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429908/Router_5_3_5.zip) | analyzing
+5.3.5 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429908/Router_5_3_5.zip) | Analyzing
 5.3.6 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429910/Leader_5_3_6.zip) | N/A
 5.3.7 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429911/Leader_5_3_7.zip) | [DEV-777](https://threadgroup.atlassian.net/browse/DEV-777)
 5.3.8 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429912/Leader_5_3_8.zip) | N/A
-5.3.9 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429915/Router_5_3_9.zip) | analyzing
+5.3.9 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429915/Router_5_3_9.zip) | Analyzing
 5.3.10 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429914/Router_5_3_10.zip) | N/A
-5.3.11 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429914/Router_5_3_10.zip) | analyzing
+5.3.11 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429914/Router_5_3_10.zip) | Analyzing
 5.5.1 | Leader |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429926/Leader_5_5_1.zip) | [DEV-760](https://threadgroup.atlassian.net/browse/DEV-760)
 5.5.1 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429927/Router_5_5_1.zip) | N/A
 5.5.2 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430315/Leader_5_5_2.zip) | N/A
@@ -85,7 +85,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 6.3.1 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430095/ED_6_3_1.zip) | N/A
 6.3.1 | SED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430147/SED_6_3_1.zip) | N/A
 6.3.2 | ED |   7629974 | V1.1 R14.0 | Fail | RF enclosure DEV-X
-6.3.2 | SED |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/430148/SED_6_3_2.zip) | RF enclosure, analyzing
+6.3.2 | SED |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/430148/SED_6_3_2.zip) | RF enclosure. Analyzing
 6.4.1 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430096/ED_6_4_1.zip) | N/A
 6.4.1 | SED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430149/SED_6_4_1.zip) | N/A
 6.4.2 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430097/ED_6_4_2.zip) | N/A

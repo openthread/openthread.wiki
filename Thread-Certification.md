@@ -1,13 +1,28 @@
-Welcome to the Thread 1.1 Certification wiki!
+# Overview
 
-***
+Achieving Thread Certification is a primary goal of the OpenThread project, as it demonstrates functional completeness, correctness, and interoperability with other Thread implementations.  This page documents our current Thread Certification status and results.
 
-Latest Test Plan (Thread Certification Program Test Plan v1.1 Alpha R32.docx) introduces about 96 tests with about 151 scenarios as listed below. (specific numbers might change along with update)
+# Results Summary
 
-Nest is performing OpenThread standalone certification. So far, for the 89 scenarios Nest has tested, there are  75 PASS and 14 FAIL reported by Harness. And for the remaining 62 scenarios - including about 10 scenarios which need more golden devices, and about 52 scenarios which are commission or new feature relative, will be tested in next step.
+* Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
+  * Total Scenarios: 151
 
+  * Executed Scenarios: 89
+    * Pass: 75
+    * Fail: 14
 
-***
+  * Scenarios To-Be-Tested: 62
+    * Large Network: 10
+    * Commissioning: 13
+    * 1.1 New Feature: 39
+
+# Thread Certification Harness Automation
+
+OpenThread implements the Thread Certification Harness [THCI](https://github.com/openthread/openthread/tree/master/tools/harness-thci) and [CLIs](https://github.com/openthread/openthread/tree/master/src/cli/) to utilize OpenThread on a reference device.
+
+OpenThread also implements a Selenium-based [Harness Automation Tool](https://github.com/openthread/openthread/tree/master/tools/harness-automation) to allow fully automated Thread Certification Harness executions.  Refer to the [Certification Automation Wiki](https://github.com/openthread/openthread/wiki/Certification-Automation-Setup) for more information.
+
+# Results Details
 
 Test | DUT Role | CommitId | Harness Release | Result | Notes
  ---- | ---------  | -------- | --------------- | ------ |  ---------------
@@ -160,15 +175,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.14 | SED |    |  | Not Tested |
 9.2.15 | Router |    |  | Not Tested |
 9.2.16 | Router |    |  | Not Tested |
- 
 
-DEV-X or #X are placehold for pending DEV Jiras or pending issues, will be updated soon
+DEV-X: [Thread Group JIRA](https://threadgroup.atlassian.net/) to be filed.
 
-***
-
-**TestBeds**
-
-Nest has implemented [THCI API](https://github.com/openthread/openthread/tree/master/tools/harness-thci) and necessary cli support. So CC2538DK with OpenThread firmware could succeed in acting as ARM golden device, then 
-OpenThread standalone certification could be performed.
-
-Nest also provides Selenium-based automation framework - [Harness Automation Tool](https://github.com/openthread/openthread/tree/master/tools/harness-automation). Please refer to wiki [Certification Automation Setup](https://github.com/openthread/openthread/wiki/Certification-Automation-Setup) for setup if you are interested.
+\#X: [GitHub Issue](https://github.com/openthread/openthread/issues) to be filed.

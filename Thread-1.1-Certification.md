@@ -4,7 +4,7 @@ Welcome to the Thread 1.1 Certification wiki!
 
 Latest Test Plan (Thread Certification Program Test Plan v1.1 Alpha R32.docx) introduces about 96 tests with about 151 scenarios as listed below. (specific numbers might change along with update)
 
-Nest is performing OpenThread standalone certification. So far, for the 89 scenarios Nest has tested, there are  75 PASS and 24 FAIL reported by Harness. And for the remaining 62 scenarios - including about 10 scenarios which need more golden devices, and about 52 scenarios which are commission or new feature relative, will be tested in next step.
+Nest is performing OpenThread standalone certification. So far, for the 89 scenarios Nest has tested, there are  75 PASS and 14 FAIL reported by Harness. And for the remaining 62 scenarios - including about 10 scenarios which need more golden devices, and about 52 scenarios which are commission or new feature relative, will be tested in next step.
 
 
 ***

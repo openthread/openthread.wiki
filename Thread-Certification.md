@@ -1,3 +1,8 @@
+- [Overview](#overview)
+- [Results Summary](#results-summary)
+- [Thread Certification Harness Automation](#thread-certification-harness-automation)
+- [Results Details](#results-details)
+
 ## Overview
 
 Achieving Thread Certification is a primary goal of the OpenThread project, as it demonstrates functional completeness, correctness, and interoperability with other Thread implementations.  This page documents our current Thread Certification status and results.

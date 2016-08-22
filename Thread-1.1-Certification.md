@@ -60,9 +60,9 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.6.5 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429942/Leader_5_6_5.zip) | N/A
 5.6.6 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429943/Leader_5_6_6.zip) | N/A
 5.6.7 | REED |    |  | Not Tested | Large Scale and RF enclosure
-5.6.8 | Leader |   7629974 | V1.1 R14.0 | Fail | DEV-X
+5.6.8 | Leader |   | V1.1 R14.0 | N/A | Not Supported
 5.6.9 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429949/Router_5_6_9.zip) | #X
-5.7.1 | Leader |   7629974 | V1.1 R14.0 | Fail | DEV-X
+5.7.1 | Leader |   | V1.1 R14.0 | Fail | Not Supported
 5.8.2 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429950/Router_5_8_2.zip) | N/A
 5.8.3 | Router |   7629974 | V1.1 R14.0 | Fail | DEV-X
 6.1.1 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430086/ED_6_1_1.zip) | N/A
@@ -107,7 +107,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 7.1.5 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430114/Router_7_1_5.zip) | N/A
 7.1.6 | Router |    |  | Not Tested | Large Scale
 7.1.8 | Router |    |  | [Fail](https://github.com/openthread/openthread/files/430361/Router_7_1_8.zip) | #X
-7.1.9 | Router |    |  | Fail | DEV-X
+7.1.9 | Router |    | V1.1 R14.0 | Fail | Not Supported
 8.1.1 | Commissioner |    |  | Not Tested |
 8.1.1 | Joiner |    |  | Not Tested |
 8.1.2 | Commissioner |    |  | Not Tested |

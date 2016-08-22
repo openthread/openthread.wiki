@@ -1,8 +1,8 @@
-# Overview
+## Overview
 
 Achieving Thread Certification is a primary goal of the OpenThread project, as it demonstrates functional completeness, correctness, and interoperability with other Thread implementations.  This page documents our current Thread Certification status and results.
 
-# Results Summary
+## Results Summary
 
 Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
 * Total Scenarios: 151
@@ -16,13 +16,13 @@ Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
   * Commissioning: 13
   * 1.1 New Features: 39
 
-# Thread Certification Harness Automation
+## Thread Certification Harness Automation
 
 OpenThread implements the Thread Certification Harness [THCI](https://github.com/openthread/openthread/tree/master/tools/harness-thci) and [CLIs](https://github.com/openthread/openthread/tree/master/src/cli/) to utilize OpenThread on a reference device.
 
 OpenThread also implements a Selenium-based [Harness Automation Tool](https://github.com/openthread/openthread/tree/master/tools/harness-automation) to allow fully automated Thread Certification Harness executions.  Refer to the [Certification Automation Wiki](https://github.com/openthread/openthread/wiki/Certification-Automation-Setup) for more information.
 
-# Results Details
+## Results Details
 
 Test | DUT Role | CommitId | Harness Release | Result | Notes
  ---- | ---------  | -------- | --------------- | ------ |  ---------------

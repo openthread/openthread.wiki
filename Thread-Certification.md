@@ -84,7 +84,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.6.9 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429949/Router_5_6_9.zip) | [PR#451](https://github.com/openthread/openthread/pull/451), [DEV-826](https://threadgroup.atlassian.net/browse/DEV-826)
 5.7.1 | Leader |   | V1.1 R14.0 | Fail | Not Supported
 5.8.2 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429950/Router_5_8_2.zip) | N/A
-5.8.3 | Router |   7629974 | V1.1 R14.0 | Fail | DEV-X
+5.8.3 | Router |   7629974 | V1.1 R14.0 | Fail | [DEV-827](https://threadgroup.atlassian.net/browse/DEV-827)
 6.1.1 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430086/ED_6_1_1.zip) | N/A
 6.1.1 | SED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430140/SED_6_1_1.zip) | N/A
 6.1.2 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430087/ED_6_1_2.zip) | N/A
@@ -104,7 +104,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 6.2.2 | SED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430146/SED_6_2_2.zip) | N/A
 6.3.1 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430095/ED_6_3_1.zip) | N/A
 6.3.1 | SED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430147/SED_6_3_1.zip) | N/A
-6.3.2 | ED |   7629974 | V1.1 R14.0 | Fail | RF enclosure DEV-X
+6.3.2 | ED |   7629974 | V1.1 R14.0 | Fail | RF enclosure, [DEV-828](https://threadgroup.atlassian.net/browse/DEV-828)
 6.3.2 | SED |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/430148/SED_6_3_2.zip) | RF enclosure. Analyzing
 6.4.1 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430096/ED_6_4_1.zip) | N/A
 6.4.1 | SED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430149/SED_6_4_1.zip) | N/A
@@ -126,7 +126,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 7.1.4 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430308/Router_7_1_4.zip) | N/A
 7.1.5 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430114/Router_7_1_5.zip) | N/A
 7.1.6 | Router |    |  | Not Tested | Large Scale
-7.1.8 | Router |    |  | [Fail](https://github.com/openthread/openthread/files/430361/Router_7_1_8.zip) | #X
+7.1.8 | Router |    |  | [Fail](https://github.com/openthread/openthread/files/430361/Router_7_1_8.zip) | [#452](https://github.com/openthread/openthread/issues/452)
 7.1.9 | Router |    | V1.1 R14.0 | Fail | Not Supported
 8.1.1 | Commissioner |    |  | Not Tested |
 8.1.1 | Joiner |    |  | Not Tested |

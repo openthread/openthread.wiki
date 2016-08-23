@@ -81,7 +81,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.6.6 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429943/Leader_5_6_6.zip) | N/A
 5.6.7 | REED |    |  | Not Tested | Large Scale and RF enclosure
 5.6.8 | Leader |   | V1.1 R14.0 | Fail | Not Supported
-5.6.9 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429949/Router_5_6_9.zip) | #X
+5.6.9 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429949/Router_5_6_9.zip) | [PR # 451](https://github.com/openthread/openthread/pull/451), [DEV-826](https://threadgroup.atlassian.net/browse/DEV-826)
 5.7.1 | Leader |   | V1.1 R14.0 | Fail | Not Supported
 5.8.2 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429950/Router_5_8_2.zip) | N/A
 5.8.3 | Router |   7629974 | V1.1 R14.0 | Fail | DEV-X

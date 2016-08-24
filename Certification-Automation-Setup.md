@@ -1,12 +1,12 @@
 This is the guide to set up the scripts to automate certification tests by GRL test harness.
 
-Needs
-------
-1. Several thread `golden devices`, either running OpenThread or other thread implementation supported by GRL harness.
-2. Thread `sniffer`, running the sniffer firmware provided by GRL harness.
-3. The `DUT`, running OpenThread 1.1
+Prerequisites
+-------------
+1. 32 thread `golden devices`, either running OpenThread or other thread implementation supported by GRL harness. Here we use 32 CC2538 boards running OpenThread 1.1.
+2. 1 NXP(Freescale) `Sniffer` USB-KW24D512, running the sniffer firmware provided by GRL harness.
+3. The `DUT`, a CC2538 board running OpenThread 1.1
 4. Several `USB Hubs` to support about 33 golden devices
-5. An computer running Windows, for the harness currently only supports Windows
+5. An computer running Windows 7 or above, for the harness currently only supports Windows
 6. (Optional)An APC PDU, to power off all devices
 
 Steps

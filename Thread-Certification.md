@@ -13,8 +13,8 @@ Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
 * Total Scenarios: 151
 
 * Tested: 89
-  * Pass: 74
-  * Fail: 15
+  * Pass: 76
+  * Fail: 13
 
 * To-Be-Tested: 62
   * Large Network: 10
@@ -104,8 +104,8 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 6.2.2 | SED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430146/SED_6_2_2.zip) | N/A
 6.3.1 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430095/ED_6_3_1.zip) | N/A
 6.3.1 | SED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430147/SED_6_3_1.zip) | N/A
-6.3.2 | ED |   7629974 | V1.1 R14.0 | Fail | RF enclosure, [DEV-828](https://threadgroup.atlassian.net/browse/DEV-828)
-6.3.2 | SED |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/430148/SED_6_3_2.zip) | RF enclosure. Analyzing
+6.3.2 | MED |   97cbae2 | V1.1 R16.0 | [Pass](https://github.com/openthread/openthread/files/436089/MED_6_3_2.zip) | RF enclosure
+6.3.2 | SED |   97cbae2 | V1.1 R16.0 | [Pass](https://github.com/openthread/openthread/files/436090/SED_6_3_2.zip) | RF enclosure
 6.4.1 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430096/ED_6_4_1.zip) | N/A
 6.4.1 | SED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430149/SED_6_4_1.zip) | N/A
 6.4.2 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430097/ED_6_4_2.zip) | N/A

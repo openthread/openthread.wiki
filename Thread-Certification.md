@@ -180,7 +180,3 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.14 | SED |    |  | Not Tested |
 9.2.15 | Router |    |  | Not Tested |
 9.2.16 | Router |    |  | Not Tested |
-
-DEV-X: [Thread Group JIRA](https://threadgroup.atlassian.net/) to be filed.
-
-\#X: [GitHub Issue](https://github.com/openthread/openthread/issues) to be filed.

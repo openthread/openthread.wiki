@@ -55,7 +55,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.3.2 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/434724/Router_5_3_2.zip) | [#460](https://github.com/openthread/openthread/issues/460)
 5.3.3 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429906/Router_5_3_3.zip) | N/A
 5.3.4 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429909/Router_5_3_4.zip) | N/A
-5.3.5 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429908/Router_5_3_5.zip) | Analyzing
+5.3.5 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429908/Router_5_3_5.zip) |[DEV-846](https://threadgroup.atlassian.net/browse/DEV-846)
 5.3.6 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429910/Leader_5_3_6.zip) | N/A
 5.3.7 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429911/Leader_5_3_7.zip) | [DEV-777](https://threadgroup.atlassian.net/browse/DEV-777)
 5.3.8 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429912/Leader_5_3_8.zip) | N/A

@@ -13,8 +13,8 @@ Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
 * Total Scenarios: 151
 
 * Tested: 89
-  * Pass: 80
-  * Fail: 9
+  * Pass: 81
+  * Fail: 8
 
 * To-Be-Tested: 62
   * Large Network: 10
@@ -57,11 +57,11 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.3.4 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429909/Router_5_3_4.zip) | N/A
 5.3.5 | Router |   04564ac | V1.1 R17.0 | [Pass](https://github.com/openthread/openthread/files/444932/Router_5_3_5.zip) |[DEV-846](https://threadgroup.atlassian.net/browse/DEV-846)
 5.3.6 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429910/Leader_5_3_6.zip) | N/A
-5.3.7 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429911/Leader_5_3_7.zip) | [DEV-777](https://threadgroup.atlassian.net/browse/DEV-777)
+5.3.7 | Router |   72bd784 | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/446821/Leader_5_3_7.zip) | [DEV-777](https://threadgroup.atlassian.net/browse/DEV-777)
 5.3.8 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429912/Leader_5_3_8.zip) | N/A
 5.3.9 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429915/Router_5_3_9.zip) | [#459](https://github.com/openthread/openthread/issues/459)
 5.3.10 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429914/Router_5_3_10.zip) | N/A
-5.3.11 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429914/Router_5_3_10.zip) | [DEV-824](https://threadgroup.atlassian.net/browse/DEV-824)
+5.3.11 | Router |   72bd784 | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/446822/Router_5_3_11.zip) |(https://threadgroup.atlassian.net/browse/DEV-824)
 5.5.1 | Leader |   04564ac | V1.1 R17.0 | [Pass](https://github.com/openthread/openthread/files/444930/Leader_5_5_1.zip) | [DEV-760](https://threadgroup.atlassian.net/browse/DEV-760)
 5.5.1 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429927/Router_5_5_1.zip) | N/A
 5.5.2 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430315/Leader_5_5_2.zip) | N/A

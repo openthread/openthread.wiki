@@ -13,8 +13,8 @@ Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
 * Total Scenarios: 151
 
 * Tested: 89
-  * Pass: 82
-  * Fail: 7
+  * Pass: 83
+  * Fail: 6
 
 * To-Be-Tested: 62
   * Large Network: 10
@@ -126,7 +126,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 7.1.4 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430308/Router_7_1_4.zip) | N/A
 7.1.5 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430114/Router_7_1_5.zip) | N/A
 7.1.6 | Router |    |  | Not Tested | Large Scale
-7.1.8 | Router | | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/430361/Router_7_1_8.zip) | [#458](https://github.com/openthread/openthread/issues/458), 7.1.7 in Harness
+7.1.8 | Router |b6c31da | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/448728/Router_7_1_8.zip) | [PR#480](https://github.com/openthread/openthread/pull/480), 7.1.7 in Harness
 7.1.9 | Router |  eaf22f6  | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/438634/Router_7_1_8.zip) | [PR#457](https://github.com/openthread/openthread/pull/457), 7.1.8 in Harness
 8.1.1 | Commissioner |    |  | Not Tested |
 8.1.1 | Joiner |    |  | Not Tested |

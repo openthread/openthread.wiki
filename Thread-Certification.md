@@ -57,7 +57,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.3.4 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429909/Router_5_3_4.zip) | N/A
 5.3.5 | Router |   04564ac | V1.1 R17.0 | [Pass](https://github.com/openthread/openthread/files/444932/Router_5_3_5.zip) |[DEV-846](https://threadgroup.atlassian.net/browse/DEV-846)
 5.3.6 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429910/Leader_5_3_6.zip) | N/A
-5.3.7 | Leader |   1e9d3c1 | V1.1 R19.0 | [Pass] | [DEV-777](https://threadgroup.atlassian.net/browse/DEV-777)
+5.3.7 | Leader |   1e9d3c1 | V1.1 R19.0 | [Pass](https://github.com/openthread/openthread/files/456340/Router_5_3_7.zip) | [DEV-777](https://threadgroup.atlassian.net/browse/DEV-777)
 5.3.8 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429912/Leader_5_3_8.zip) | N/A
 5.3.9 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429915/Router_5_3_9.zip) | [#459](https://github.com/openthread/openthread/issues/459)
 5.3.10 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429914/Router_5_3_10.zip) | N/A

@@ -12,12 +12,11 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
 * Total Scenarios: 151
 
-* Tested: 89
-  * Pass: 84
-  * Fail: 5
+* Tested: 99
+  * Pass: 87
+  * Fail: 12
 
-* To-Be-Tested: 62
-  * Large Network: 10
+* To-Be-Tested: 52
   * Commissioning: 13
   * 1.1 New Features: 39
 
@@ -38,7 +37,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.1.4 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429891/Router_5_1_4.zip) | N/A
 5.1.5 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429892/Leader_5_1_5.zip) | N/A
 5.1.6 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429893/Router_5_1_6.zip) | N/A
-5.1.7 | Router |    |  | Not Tested | Large Scale
+5.1.7 | Router |   04564ac | V1.1 R18.0 |  [Fail](https://github.com/openthread/openthread/files/456353/Router_5_1_7.zip)| Large Scale
 5.1.8 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429895/Router_5_1_8.zip) | N/A
 5.1.9 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429894/Router_5_1_9.zip) | N/A
 5.1.10 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429898/Router_5_1_10.zip) | N/A
@@ -46,11 +45,12 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.1.12 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429897/Router_5_1_12.zip) | N/A
 5.1.13 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429899/Router_5_1_13.zip) | N/A
 5.2.1 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429902/Router_5_2_1.zip) | N/A
-5.2.2 | Router |    |  | Not Tested | Large Scale
-5.2.3 | Router |    |  | Not Tested | Large Scale
-5.2.4 | Router |    |  | Not Tested | Large Scale
-5.2.5 | Router |    |  | Not Tested | Large Scale
-5.2.6 | Router |    |  | Not Tested | Large Scale
+5.2.3 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456354/Leader_5_2_3.zip) | Large Scale
+5.2.4 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456355/REED_5_2_4.zip) | Large Scale
+5.2.5 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456356/REED_5_2_5.zip) | Large Scale
+5.2.6 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456364/Router_5_2_6.zip) | Large Scale
+5.2.7 | Router |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/456365/Router_5_2_7.zip) | Large Scale
+5.2.7 | REED   |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/456357/REED_5_2_7.zip)   | Large Scale
 5.3.1 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429905/Router_5_3_1.zip) | N/A
 5.3.2 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/434724/Router_5_3_2.zip) | [#460](https://github.com/openthread/openthread/issues/460)
 5.3.3 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429906/Router_5_3_3.zip) | N/A
@@ -70,7 +70,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.5.3 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429930/Router_5_5_3.zip) | N/A
 5.5.4 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430354/Leader_5_5_4.zip) | N/A
 5.5.4 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430312/Router_5_5_4.zip) | N/A
-5.5.5 | REED |    |  | Not Tested | Large Scale
+5.5.5 | REED |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456358/REED_5_5_5.zip) | Large Scale
 5.5.7 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429933/Leader_5_5_7.zip) | N/A
 5.5.7 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429934/Router_5_5_7.zip) | N/A
 5.6.1 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429935/Router_5_6_1.zip) | N/A
@@ -79,7 +79,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.6.4 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429941/Leader_5_6_4.zip) | N/A
 5.6.5 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429942/Leader_5_6_5.zip) | N/A
 5.6.6 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429943/Leader_5_6_6.zip) | N/A
-5.6.7 | REED |    |  | Not Tested | Large Scale and RF enclosure
+5.6.7 | REED |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/456362/REED_5_6_7.zip) | Large Scale and RF enclosure
 5.6.8 | Leader |   | V1.1 R14.0 | Fail | Not Supported
 5.6.9 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429949/Router_5_6_9.zip) | [PR#451](https://github.com/openthread/openthread/pull/451), [DEV-826](https://threadgroup.atlassian.net/browse/DEV-826)
 5.7.1 | Router |   | V1.1 R14.0 | Fail | Not Supported
@@ -125,7 +125,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 7.1.3 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430307/Leader_7_1_3.zip) | N/A
 7.1.4 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430308/Router_7_1_4.zip) | N/A
 7.1.5 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430114/Router_7_1_5.zip) | N/A
-7.1.6 | Router |    |  | Not Tested | Large Scale
+7.1.6 | Router |   04564ac | V1.1 R18.0 | Fail | Large Scale
 7.1.8 | Router |b6c31da | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/448728/Router_7_1_8.zip) | [PR#480](https://github.com/openthread/openthread/pull/480), 7.1.7 in Harness
 7.1.9 | Router |  eaf22f6  | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/438634/Router_7_1_8.zip) | [PR#457](https://github.com/openthread/openthread/pull/457), 7.1.8 in Harness
 8.1.1 | Commissioner |    |  | Not Tested |

@@ -13,8 +13,8 @@ Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
 * Total Scenarios: 151
 
 * Tested: 99
-  * Pass: 87
-  * Fail: 12
+  * Pass: 89
+  * Fail: 10
 
 * To-Be-Tested: 52
   * Commissioning: 13
@@ -45,7 +45,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.1.12 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429897/Router_5_1_12.zip) | N/A
 5.1.13 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429899/Router_5_1_13.zip) | N/A
 5.2.1 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429902/Router_5_2_1.zip) | N/A
-5.2.3 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456354/Leader_5_2_3.zip) | Large Scale
+5.2.3 | Router |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/466293/REED_5_2_3.zip) | incompatible with spec
 5.2.4 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456355/REED_5_2_4.zip) | Large Scale
 5.2.5 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456356/REED_5_2_5.zip) | Large Scale
 5.2.6 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456364/Router_5_2_6.zip) | Large Scale

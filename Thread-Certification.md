@@ -149,7 +149,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.2 | Commissioner |    |  | Not Tested |
 9.2.2 | Leader |    |  | Not Tested |
 9.2.3 | Commissioner |    |  | Not Tested |
-9.2.3 | Leader |    |  | Not Tested |
+9.2.3 | Leader |    |  V1.1 R18 | Pass https://github.com/openthread/openthread/files/471544/Leader_9_2_3.zip |
 9.2.4 | Commissioner |    |  | Not Tested |
 9.2.4 | Leader |    |  | Not Tested |
 9.2.5 | Leader |    |  | Not Tested |

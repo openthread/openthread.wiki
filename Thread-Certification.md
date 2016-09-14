@@ -70,7 +70,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.5.3 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429930/Router_5_5_3.zip) | N/A
 5.5.4 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430354/Leader_5_5_4.zip) | N/A
 5.5.4 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430312/Router_5_5_4.zip) | N/A
-5.5.5 | REED |   04564ac | V1.1 R18.0 | [Pass] | Large Scale
+5.5.5 | REED |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/471198/REED_5_5_5.zip) | Large Scale
 5.5.7 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429933/Leader_5_5_7.zip) | N/A
 5.5.7 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429934/Router_5_5_7.zip) | N/A
 5.6.1 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429935/Router_5_6_1.zip) | N/A

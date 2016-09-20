@@ -143,9 +143,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 8.3.1 | Leader |    |  | Not Tested |
 9.2.1 | Commissioner |    | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/482314/Commissioner_9_2_1.zip) |
 9.2.1 | Leader |    | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/482263/Leader_9_2_1.zip) |
-9.2.1 | Border Agent |    |  | Not Tested |
-9.2.1 | Commissioner |    |  | Not Tested |
-9.2.1 | Leader |    |  | Not Tested |
+9.2.1 | Border Agent |    |  | Not Tested | External Commissioner
 9.2.2 | Commissioner |    |  | Not Tested |
 9.2.2 | Leader |    |  | Not Tested |
 9.2.3 | Commissioner |    |  | Not Tested |

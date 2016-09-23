@@ -18,7 +18,7 @@ Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
   * Fail: 10
 
 * Commissioning: 13
-  * 7 tests passed based on one workaround [#590]
+  * 7 tests passed based on one workaround [#590](https://github.com/openthread/openthread/issues/590)
   * To-Be-Tested: 6
 
 * Dataset and New Features: 39

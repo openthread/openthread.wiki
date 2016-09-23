@@ -145,15 +145,15 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 8.2.5 | Joiner Router|    |  | Not Tested |
 8.3.1 | Commissioner |    |  | Not Tested |
 8.3.1 | Leader |    |  | Not Tested |
-9.2.1 | Commissioner |    | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/482314/Commissioner_9_2_1.zip) |
-9.2.1 | Leader |    | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/482263/Leader_9_2_1.zip) |
+9.2.1 | Commissioner | PR#634 #655 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/482314/Commissioner_9_2_1.zip) |
+9.2.1 | Leader | PR#634 #655 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/482263/Leader_9_2_1.zip) |
 9.2.1 | Border Agent |    |  | Not Tested | External Commissioner
-9.2.2 | Commissioner |    | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/484689/Commissioner_9_2_2.zip) |
-9.2.2 | Leader |    | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/484184/Leader_9_2_2.zip) |
+9.2.2 | Commissioner | PR#634 #655 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/484689/Commissioner_9_2_2.zip) |
+9.2.2 | Leader | PR#634 PR#655 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/484184/Leader_9_2_2.zip) |
 9.2.3 | Commissioner |   |  | Not Tested |
-9.2.3 | Leader |    |  V1.1 R18 | [Pass](https://github.com/openthread/openthread/files/471544/Leader_9_2_3.zip)|
+9.2.3 | Leader | PR#673|  V1.1 R18 | [Pass](https://github.com/openthread/openthread/files/471544/Leader_9_2_3.zip)|
 9.2.4 | Commissioner |    |  | Not Tested |
-9.2.4 | Leader |    | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/489134/Leader_9_2_4.zip) |
+9.2.4 | Leader | PR#673 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/489134/Leader_9_2_4.zip) |
 9.2.5 | Leader |    |  | Not Tested |
 9.2.6 | ED |    |  | Not Tested |
 9.2.6 | Leader  |    |  | Not Tested |

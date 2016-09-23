@@ -20,8 +20,8 @@ Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
 
 
 * Dataset and New Features: 39
-   * Pass: 5
-   * To-Be-Tested: 34
+   * Pass: 6
+   * To-Be-Tested: 33
 
 ## Thread Certification Harness Automation
 
@@ -152,7 +152,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.3 | Commissioner |   |  | Not Tested |
 9.2.3 | Leader |    |  V1.1 R18 | [Pass](https://github.com/openthread/openthread/files/471544/Leader_9_2_3.zip)|
 9.2.4 | Commissioner |    |  | Not Tested |
-9.2.4 | Leader |    |  | Not Tested |
+9.2.4 | Leader |    | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/489134/Leader_9_2_4.zip) |
 9.2.5 | Leader |    |  | Not Tested |
 9.2.6 | ED |    |  | Not Tested |
 9.2.6 | Leader  |    |  | Not Tested |

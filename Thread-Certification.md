@@ -14,8 +14,8 @@ Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
   * Pass: 95
 
 * Core Network Features: 99
-  * Pass: 89
-  * Fail: 10
+  * Pass: 91
+  * Fail: 8
 
 * Commissioning: 13
   * 7 tests passed based on one workaround [#590](https://github.com/openthread/openthread/issues/590)
@@ -57,7 +57,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.2.6 | Router |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/456365/Router_5_2_7.zip) | Large Scale
 5.2.6 | REED   |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/456357/REED_5_2_7.zip)   | Large Scale
 5.3.1 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429905/Router_5_3_1.zip) | N/A
-5.3.2 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/434724/Router_5_3_2.zip) | [#460](https://github.com/openthread/openthread/issues/460)
+5.3.2 | Router |   [PR#685](https://github.com/openthread/openthread/pull/685) | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/492739/Router_5_3_2.zip) | [#460](https://github.com/openthread/openthread/issues/460)
 5.3.3 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429906/Router_5_3_3.zip) | N/A
 5.3.4 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429909/Router_5_3_4.zip) | N/A
 5.3.5 | Router |   04564ac | V1.1 R17.0 | [Pass](https://github.com/openthread/openthread/files/444932/Router_5_3_5.zip) |[DEV-846](https://threadgroup.atlassian.net/browse/DEV-846)
@@ -87,7 +87,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.6.7 | REED |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/456362/REED_5_6_7.zip) | Large Scale and RF enclosure
 5.6.8 | Leader |   | V1.1 R14.0 | Fail | Not Supported
 5.6.9 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429949/Router_5_6_9.zip) | [PR#451](https://github.com/openthread/openthread/pull/451), [DEV-826](https://threadgroup.atlassian.net/browse/DEV-826)
-5.7.1 | Router |   | V1.1 R14.0 | Fail | Not Supported
+5.7.1 | Router |  [PR#652](https://github.com/openthread/openthread/pull/652) | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/492741/Router_5_7_1.zip) |[#540](https://github.com/openthread/openthread/issues/540)
 5.8.2 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429950/Router_5_8_2.zip) | N/A
 5.8.3 | Router |   72bd784 | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/447128/Router_5_8_3.zip) | [DEV-852](https://threadgroup.atlassian.net/browse/DEV-852)
 6.1.1 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430086/ED_6_1_1.zip) | N/A

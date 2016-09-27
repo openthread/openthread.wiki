@@ -155,7 +155,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.3 | Leader | PR#673|  V1.1 R18 | [Pass](https://github.com/openthread/openthread/files/471544/Leader_9_2_3.zip)|
 9.2.4 | Commissioner |    |  | Not Tested |
 9.2.4 | Leader | PR#673 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/489134/Leader_9_2_4.zip) |
-9.2.5 | Leader |    |  | Not Tested |
+9.2.5 | Leader | PR#692  | V1.1 V20 | [Pass](https://github.com/openthread/openthread/files/494495/Leader_9_2_5.zip) |
 9.2.6 | ED |    |  | Not Tested |
 9.2.6 | Leader  |    |  | Not Tested |
 9.2.6 | Router |    |  | Not Tested |

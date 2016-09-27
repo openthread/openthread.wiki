@@ -22,8 +22,8 @@ Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
   * To-Be-Tested: 5
 
 * Dataset and New Features: 39
-   * Pass: 7
-   * To-Be-Tested: 32
+   * Pass: 11
+   * To-Be-Tested: 28
 
 ## Thread Certification Harness Automation
 
@@ -50,7 +50,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.1.12 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429897/Router_5_1_12.zip) | N/A
 5.1.13 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429899/Router_5_1_13.zip) | N/A
 5.2.1 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429902/Router_5_2_1.zip) | N/A
-5.2.2 | Leader |   04564ac | V1.1 R18.0 | [Fail]| 
+5.2.2 | Leader |   04564ac | V1.1 R18.0 | [Fail]| [DEV-957](https://threadgroup.atlassian.net/browse/DEV-957)
 5.2.3 | Router |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/466293/REED_5_2_3.zip) | incompatible with spec
 5.2.4 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456356/REED_5_2_5.zip) | Large Scale
 5.2.5 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456364/Router_5_2_6.zip) | Large Scale
@@ -155,7 +155,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.3 | Leader | PR#673|  V1.1 R18 | [Pass](https://github.com/openthread/openthread/files/471544/Leader_9_2_3.zip)|
 9.2.4 | Commissioner |    |  | Not Tested |
 9.2.4 | Leader | PR#673 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/489134/Leader_9_2_4.zip) |
-9.2.5 | Leader | PR#692  | V1.1 V20 | [Pass](https://github.com/openthread/openthread/files/494495/Leader_9_2_5.zip) |
+9.2.5 | Leader | PR#692  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/494495/Leader_9_2_5.zip) |
 9.2.6 | ED |    |  | Not Tested |
 9.2.6 | Leader  |    |  | Not Tested |
 9.2.6 | Router |    |  | Not Tested |
@@ -173,10 +173,10 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.12 | Router |    |  | Not Tested |
 9.2.12 | ED |    |  | Not Tested |
 9.2.12 | SED |    |  | Not Tested |
-9.2.13 | Leader |    |  | Not Tested |
-9.2.13 | Router |    |  | Not Tested |
-9.2.13 | ED |    |  | Not Tested |
-9.2.13 | SED |    |  | Not Tested |
+9.2.13 | Router | b851e92   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495145/Router_9_2_13.zip) |
+9.2.13 | MED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495144/MED_9_2_13.zip) | 
+9.2.13 | SED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495147/SED_9_2_13.zip) | 
+9.2.13 | FED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495143/FED_9_2_13.zip) | 
 9.2.14 | Router |    |  | Not Tested |
 9.2.14 | FED |    |  | Not Tested |
 9.2.14 | MED |    |  | Not Tested |

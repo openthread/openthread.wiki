@@ -144,7 +144,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 8.2.2 | Joiner Router|    |  | Not Tested |
 8.2.5 | Commissioner | PR#591, PR#695 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/486354/Commissioner_8_2_5.zip) |
 8.2.5 | Joiner Router|    |  | Not Tested |
-8.3.1 | Commissioner | PR#591, PR#695 |  | Not Tested |
+8.3.1 | Commissioner |    |  | Not Tested |
 8.3.1 | Leader |    |  | Not Tested |
 9.2.1 | Commissioner | PR#634 #655 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/482314/Commissioner_9_2_1.zip) |
 9.2.1 | Leader | PR#634 #655 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/482263/Leader_9_2_1.zip) |

@@ -133,18 +133,18 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 7.1.6 | Router |   04564ac | V1.1 R18.0 | Fail | Large Scale
 7.1.8 | Router |b6c31da | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/448728/Router_7_1_8.zip) | [PR#480](https://github.com/openthread/openthread/pull/480), 7.1.7 in Harness
 7.1.9 | Router |  eaf22f6  | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/438634/Router_7_1_8.zip) | [PR#457](https://github.com/openthread/openthread/pull/457), 7.1.8 in Harness
-8.1.1 | Commissioner |    | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/479535/Commissioner_8_1_1.zip) |
-8.1.1 | Joiner |    | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/472722/Joiner_8_1_1.zip) |
-8.1.2 | Commissioner |    | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/489828/Commissioner_8_1_2.zip) |
-8.1.6 | Commissioner |    | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/481741/Commissioner_8_1_6.zip) |
-8.1.6 | Joiner |    | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/495122/Joiner_8_1_6.zip)  |
-8.2.1 | Commissioner |    | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/484833/Commissioner_8_2_1.zip) |
-8.2.1 | Joiner Router|    |  | Not Tested |
-8.2.2 | Commissioner |    | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/489830/Commissioner_8_2_2.zip) |
+8.1.1 | Commissioner | PR591, PR695 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/479535/Commissioner_8_1_1.zip) |
+8.1.1 | Joiner | PR591, PR695 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/472722/Joiner_8_1_1.zip) |
+8.1.2 | Commissioner | PR591, PR695 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/489828/Commissioner_8_1_2.zip) |
+8.1.6 | Commissioner | PR591, PR695 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/481741/Commissioner_8_1_6.zip) |
+8.1.6 | Joiner | PR591, PR695 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/495122/Joiner_8_1_6.zip)  |
+8.2.1 | Commissioner | PR591, PR695 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/484833/Commissioner_8_2_1.zip) |
+8.2.1 | Joiner Router|  |  | Not Tested |
+8.2.2 | Commissioner | PR591, PR695 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/489830/Commissioner_8_2_2.zip) |
 8.2.2 | Joiner Router|    |  | Not Tested |
-8.2.5 | Commissioner |    | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/486354/Commissioner_8_2_5.zip) |
+8.2.5 | Commissioner | PR591, PR695 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/486354/Commissioner_8_2_5.zip) |
 8.2.5 | Joiner Router|    |  | Not Tested |
-8.3.1 | Commissioner |    |  | Not Tested |
+8.3.1 | Commissioner | PR591, PR695 |  | Not Tested |
 8.3.1 | Leader |    |  | Not Tested |
 9.2.1 | Commissioner | PR#634 #655 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/482314/Commissioner_9_2_1.zip) |
 9.2.1 | Leader | PR#634 #655 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/482263/Leader_9_2_1.zip) |

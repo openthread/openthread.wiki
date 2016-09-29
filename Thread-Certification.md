@@ -156,30 +156,37 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.4 | Commissioner |    |  | Not Tested |
 9.2.4 | Leader | PR#673 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/489134/Leader_9_2_4.zip) |
 9.2.5 | Leader | PR#692  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/494495/Leader_9_2_5.zip) |
-9.2.6 | ED |    |  | Not Tested |
 9.2.6 | Leader  |    |  | Not Tested |
 9.2.6 | Router |    |  | Not Tested |
 9.2.6 | SED |    |  | Not Tested |
-9.2.8 | Leader |    |  | Not Tested |
+9.2.6 | ED |    |  | Not Tested |
+9.2.7 | Leader   |   |  | Not Tested |
+9.2.8 | Router |    |  | Not Tested |
+9.2.8 | ED |    |  | Not Tested |
+9.2.8 | SED |    |  | Not Tested | 
 9.2.9 | Router |    |  | Not Tested |
-9.2.9 | ED |    |  | Not Tested |
-9.2.9 | SED |    |  | Not Tested |
-9.2.10 | Leader |    |  | Not Tested | RF enclosure
-9.2.10 | Router |    |  | Not Tested | RF enclosure
-9.2.11 | Router |    |  | Not Tested | RF enclosure
-9.2.11 | ED |    |  | Not Tested | RF enclosure
-9.2.11 | SED |    |  | Not Tested | RF enclosure
+9.2.9 | Leader |    |  | Not Tested |
+9.2.10 | Router |    |  | Not Tested |
+9.2.10 | ED |    |  | Not Tested |
+9.2.10 | SED |    |  | Not Tested |
+9.2.11 | Leader |    |  | Not Tested |
+9.2.11 | Router |    |  | Not Tested |
+9.2.11 | ED |    |  | Not Tested |
+9.2.11 | SED |    |  | Not Tested |
 9.2.12 | Leader |    |  | Not Tested |
 9.2.12 | Router |    |  | Not Tested |
-9.2.12 | ED |    |  | Not Tested |
-9.2.12 | SED |    |  | Not Tested |
+9.2.12 | MED |    |  | Not Tested |
 9.2.13 | Router | b851e92   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495145/Router_9_2_13.zip) |
 9.2.13 | MED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495144/MED_9_2_13.zip) | 
 9.2.13 | SED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495147/SED_9_2_13.zip) | 
 9.2.13 | FED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495143/FED_9_2_13.zip) | 
 9.2.14 | Router |    |  | Not Tested |
-9.2.14 | FED |    |  | Not Tested |
-9.2.14 | MED |    |  | Not Tested |
-9.2.14 | SED |    |  | Not Tested |
+9.2.14 | Commissioner |    |  | Not Tested |
 9.2.15 | Router |    |  | Not Tested |
 9.2.16 | Router |    |  | Not Tested |
+9.2.17 | ED |   |  | Not Tested |
+9.2.17 | SED |    |  | Not Tested |
+9.2.18 | Leader |    |  | Not Tested |
+9.2.18 | Router |    |  | Not Tested |
+9.2.18 | ED |  |  | Not Tested |
+9.2.18 | SED |  |  | Not Tested | 

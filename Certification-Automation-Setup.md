@@ -14,7 +14,7 @@ Steps
 
 ### Install
 
-1. Latest GRL Thread Harness(Currently R14)
+1. Latest GRL Thread Harness(Currently R20)
 2. Python 2.7
 4. Git, With bash support is highly recommended
 5. Automation scripts
@@ -46,6 +46,6 @@ Steps
 
         ./start.sh
 
-3. Test certain cases
+3. Test certain cases, (case-sensitive)
 
         ./start.sh Router_5_1_1 Leader_5_1_1

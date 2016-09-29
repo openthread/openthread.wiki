@@ -21,9 +21,9 @@ Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
   * Pass: 9
   * To-Be-Tested: 4
 
-* Dataset and New Features: 39
+* Dataset and New Features: 44
    * Pass: 11
-   * To-Be-Tested: 28
+   * To-Be-Tested: 33
 
 ## Thread Certification Harness Automation
 

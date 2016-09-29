@@ -146,20 +146,20 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 8.2.5 | Joiner Router|  9a425c1  | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/498309/Joiner_Router_8_2_5.zip) |
 8.3.1 | Commissioner |    |  | Not Tested |
 8.3.1 | Leader |    |  | Not Tested |
-9.2.1 | Commissioner | PR#634 #655 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/482314/Commissioner_9_2_1.zip) |
-9.2.1 | Leader | PR#634 #655 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/482263/Leader_9_2_1.zip) |
+9.2.1 | Leader | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500950/Leader_9_2_1.zip) |
+9.2.1 | Commissioner | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500954/Commissioner_9_2_1.zip) |
 9.2.1 | Border Agent |    |  | Not Tested | External Commissioner
-9.2.2 | Commissioner | PR#634 #655 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/484689/Commissioner_9_2_2.zip) |
-9.2.2 | Leader | PR#634 PR#655 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/484184/Leader_9_2_2.zip) |
-9.2.3 | Commissioner |   |  | Not Tested |
-9.2.3 | Leader | PR#673|  V1.1 R18 | [Pass](https://github.com/openthread/openthread/files/471544/Leader_9_2_3.zip)|
-9.2.4 | Commissioner |    |  | Not Tested |
+9.2.2 | Commissioner | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500956/Commissioner_9_2_2.zip)|
+9.2.2 | Leader | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500951/Leader_9_2_2.zip) |
+9.2.3 | Commissioner |   |  | Pass |
+9.2.3 | Leader | ef4ebfa |  V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500953/Leader_9_2_3.zip) |
+9.2.4 | Commissioner |    |  | Pass |
 9.2.4 | Leader | PR#673 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/489134/Leader_9_2_4.zip) |
 9.2.5 | Leader | PR#692  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/494495/Leader_9_2_5.zip) |
-9.2.6 | Leader  |    |  | Not Tested |
-9.2.6 | Router |    |  | Not Tested |
-9.2.6 | SED |    |  | Not Tested |
-9.2.6 | ED |    |  | Not Tested |
+9.2.6 | Leader  |    | V1.1 R20 | Pass | 
+9.2.6 | Router |    | V1.1 R20 | Fail |
+9.2.6 | SED |    | V1.1 R20 | Pass |
+9.2.6 | ED |    | V1.1 R20 | Pass |
 9.2.7 | Leader   |   |  | Not Tested |
 9.2.8 | Router |    |  | Not Tested |
 9.2.8 | ED |    |  | Not Tested |
@@ -180,8 +180,8 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.13 | MED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495144/MED_9_2_13.zip) | 
 9.2.13 | SED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495147/SED_9_2_13.zip) | 
 9.2.13 | FED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495143/FED_9_2_13.zip) | 
-9.2.14 | Router |    |  | Not Tested |
-9.2.14 | Commissioner |    |  | Not Tested |
+9.2.14 | Router |    |  | Pass |
+9.2.14 | Commissioner |    |  | Pass |
 9.2.15 | Router |    |  | Not Tested |
 9.2.16 | Router |    |  | Not Tested |
 9.2.17 | ED |   |  | Not Tested |

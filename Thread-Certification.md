@@ -180,8 +180,8 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.13 | MED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495144/MED_9_2_13.zip) | 
 9.2.13 | SED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495147/SED_9_2_13.zip) | 
 9.2.13 | FED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495143/FED_9_2_13.zip) | 
-9.2.14 | Router |    |  | Pass |
-9.2.14 | Commissioner |    |  | Pass |
+9.2.14 | Router | 537f0fd   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/501155/Router_9_2_14.zip) |
+9.2.14 | Commissioner | 537f0fd   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/501154/Commissioner_9_2_14.zip) |
 9.2.15 | Router |    |  | Not Tested |
 9.2.16 | Router |    |  | Not Tested |
 9.2.17 | ED |   |  | Not Tested |

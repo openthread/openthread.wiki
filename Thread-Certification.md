@@ -11,15 +11,15 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
 * Total Scenarios: 151
-  * Pass: 118
+  * Pass: 120
 
 * Core Network Features: 99
   * Pass: 91
   * Fail: 8
 
 * Commissioning: 13
-  * Pass: 9
-  * To-Be-Tested: 4
+  * Pass: 11
+  * To-Be-Tested: 2
 
 * Dataset and New Features: 44
    * Pass: 18
@@ -139,9 +139,9 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 8.1.6 | Commissioner | 9a425c1 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/481741/Commissioner_8_1_6.zip) |
 8.1.6 | Joiner | 9a425c1 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/495122/Joiner_8_1_6.zip)  |
 8.2.1 | Commissioner | 9a425c1 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/484833/Commissioner_8_2_1.zip) |
-8.2.1 | Joiner Router|  |  | Not Tested |
+8.2.1 | Joiner Router| PR#738 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/506067/Joiner_Router_8_2_1.zip) |
 8.2.2 | Commissioner | 9a425c1 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/489830/Commissioner_8_2_2.zip) |
-8.2.2 | Joiner Router|    |  | Not Tested |
+8.2.2 | Joiner Router| PR#729, PR#738 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/506069/Joiner_Router_8_2_2.zip) |
 8.2.5 | Commissioner | 9a425c1 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/486354/Commissioner_8_2_5.zip) |
 8.2.5 | Joiner Router|  9a425c1  | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/498309/Joiner_Router_8_2_5.zip) |
 8.3.1 | Commissioner |    |  | Not Tested |

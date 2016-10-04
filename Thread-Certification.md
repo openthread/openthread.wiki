@@ -15,7 +15,7 @@ Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
 
 * Core Network Features: 99
   * Pass: 90
-  * Fail: 0
+  * Fail: 9
 
 * Commissioning: 13
   * Pass: 11

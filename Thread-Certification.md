@@ -11,11 +11,11 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
 * Total Scenarios: 151
-  * Pass: 119
+  * Pass: 120
 
 * Core Network Features: 99
-  * Pass: 90
-  * Fail: 9
+  * Pass: 91
+  * Fail: 8
 
 * Commissioning: 13
   * Pass: 11
@@ -42,7 +42,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.1.4 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429891/Router_5_1_4.zip) | N/A
 5.1.5 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429892/Leader_5_1_5.zip) | N/A
 5.1.6 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429893/Router_5_1_6.zip) | N/A
-5.1.7 | Router |   04564ac | V1.1 R18.0 |  [Fail](https://github.com/openthread/openthread/files/456353/Router_5_1_7.zip)| Large Scale
+5.1.7 | Router |   3ebef25 | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/518141/Router_5_1_7.zip) | Large Scale
 5.1.8 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429895/Router_5_1_8.zip) | N/A
 5.1.9 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429894/Router_5_1_9.zip) | N/A
 5.1.10 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429898/Router_5_1_10.zip) | N/A

@@ -19,7 +19,7 @@ Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
 
 * Commissioning: 13
   * Pass: 11
-  * To-Be-Tested: 2
+  * Fail: 2
 
 * Dataset and New Features: 44
    * Pass: 18
@@ -144,8 +144,8 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 8.2.2 | Joiner Router| a6d2f19 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/506069/Joiner_Router_8_2_2.zip) |
 8.2.5 | Commissioner | 9a425c1 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/486354/Commissioner_8_2_5.zip) |
 8.2.5 | Joiner Router| 9a425c1 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/498309/Joiner_Router_8_2_5.zip) |
-8.3.1 | Commissioner |    |  | Not Tested |
-8.3.1 | Leader |    |  | Not Tested |
+8.3.1 | Commissioner |    | V1.1 R26.0 | Fail | [#778] (https://github.com/openthread/openthread/issues/778)
+8.3.1 | Leader |    | V1.1 R26.0 | Fail | [#779] (https://github.com/openthread/openthread/issues/779)
 9.2.1 | Leader | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500950/Leader_9_2_1.zip) |
 9.2.1 | Commissioner | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500954/Commissioner_9_2_1.zip) |
 9.2.1 | Border Agent |    |  | Not Tested | External Commissioner

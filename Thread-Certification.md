@@ -155,7 +155,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.3 | Commissioner | 0754ac7 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/520963/Commissioner_9_2_3.zip) |
 9.2.3 | Leader | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500953/Leader_9_2_3.zip) |
 9.2.4 | Commissioner | 0754ac7 | V1.1 R20 | Fail | [Issue #778](https://github.com/openthread/openthread/issues/778)
-9.2.4 | Leader | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/489134/Leader_9_2_4.zip) |
+9.2.4 | Leader | 0754ac7 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/521177/Leader_9_2_4.zip) |
 9.2.5 | Leader | ef4ebfa  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/494495/Leader_9_2_5.zip) |
 9.2.6 | Leader  | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/520863/Leader_9_2_6.zip) | 
 9.2.6 | Router | ef4ebfa | V1.1 R20 | Fail | [DEV-1016](https://threadgroup.atlassian.net/browse/DEV-1016)

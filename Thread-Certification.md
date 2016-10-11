@@ -151,7 +151,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.1 | Commissioner | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500954/Commissioner_9_2_1.zip) |
 9.2.2 | Commissioner | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500956/Commissioner_9_2_2.zip)|
 9.2.2 | Leader | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500951/Leader_9_2_2.zip) |
-9.2.3 | Commissioner | ef4ebfa | V1.1 R20 | Pass |
+9.2.3 | Commissioner | 0754ac7 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/520963/Commissioner_9_2_3.zip) |
 9.2.3 | Leader | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500953/Leader_9_2_3.zip) |
 9.2.4 | Commissioner | ef4ebfa | V1.1 R20 | Pass | 
 9.2.4 | Leader | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/489134/Leader_9_2_4.zip) |

@@ -54,11 +54,11 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.1.13 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429899/Router_5_1_13.zip) | N/A
 5.2.1 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429902/Router_5_2_1.zip) | N/A
 5.2.3 | Leader |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/466293/REED_5_2_3.zip)| [DEV-957](https://threadgroup.atlassian.net/browse/DEV-957)
-5.2.4 | REED |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/456355/REED_5_2_4.zip) |
+5.2.4 | REED |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/456355/REED_5_2_4.zip) | N/A
 5.2.5 | REED |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456356/REED_5_2_5.zip) | [#459](https://github.com/openthread/openthread/issues/459)
 5.2.6 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456364/Router_5_2_6.zip) | [DEV-797](https://threadgroup.atlassian.net/browse/DEV-797)
-5.2.7 | Router |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/456365/Router_5_2_7.zip) | 
-5.2.7 | REED   |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/456357/REED_5_2_7.zip)   | 
+5.2.7 | Router |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/456365/Router_5_2_7.zip) |  N/A
+5.2.7 | REED   |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/456357/REED_5_2_7.zip)   |  N/A
 5.3.1 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429905/Router_5_3_1.zip) | N/A
 5.3.2 | Router |   [PR#685](https://github.com/openthread/openthread/pull/685) | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/492739/Router_5_3_2.zip) | [#460](https://github.com/openthread/openthread/issues/460)
 5.3.3 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429906/Router_5_3_3.zip) | N/A
@@ -112,8 +112,8 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 6.2.2 | SED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430146/SED_6_2_2.zip) | N/A
 6.3.1 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430095/ED_6_3_1.zip) | N/A
 6.3.1 | SED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430147/SED_6_3_1.zip) | N/A
-6.3.2 | MED |   97cbae2 | V1.1 R16.0 | [Pass](https://github.com/openthread/openthread/files/436089/MED_6_3_2.zip) | 
-6.3.2 | SED |   97cbae2 | V1.1 R16.0 | [Pass](https://github.com/openthread/openthread/files/436090/SED_6_3_2.zip) | 
+6.3.2 | MED |   97cbae2 | V1.1 R16.0 | [Pass](https://github.com/openthread/openthread/files/436089/MED_6_3_2.zip) |  N/A
+6.3.2 | SED |   97cbae2 | V1.1 R16.0 | [Pass](https://github.com/openthread/openthread/files/436090/SED_6_3_2.zip) |  N/A
 6.4.1 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430096/ED_6_4_1.zip) | N/A
 6.4.1 | SED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430149/SED_6_4_1.zip) | N/A
 6.4.2 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430097/ED_6_4_2.zip) | N/A

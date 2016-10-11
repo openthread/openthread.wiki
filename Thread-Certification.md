@@ -15,9 +15,7 @@ Thread Certification Test Plan (v1.1 Alpha 45, 11 Oct 2016)
 
 * Core Network Features: 97
   * Pass: 91
-  * Fail: 5
-  * To-Be-Tested: 1
-
+  * Fail: 6
 
 * Commissioning: 13
   * Pass: 12
@@ -93,7 +91,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.7.1 | Router |  [PR#652](https://github.com/openthread/openthread/pull/652) | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/492741/Router_5_7_1.zip) |[#540](https://github.com/openthread/openthread/issues/540)
 5.8.2 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429950/Router_5_8_2.zip) | N/A
 5.8.3 | Router |   72bd784 | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/447128/Router_5_8_3.zip) | [DEV-852](https://threadgroup.atlassian.net/browse/DEV-852)
-5.8.4 | Router |   | | Not Tested  | Commission-relative
+5.8.4 | Leader |   | V1.1 R26.0 | [Fail](https://github.com/openthread/openthread/files/521834/Leader_5_8_4.zip) | 
 6.1.1 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430086/ED_6_1_1.zip) | N/A
 6.1.1 | SED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430140/SED_6_1_1.zip) | N/A
 6.1.2 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430087/ED_6_1_2.zip) | N/A

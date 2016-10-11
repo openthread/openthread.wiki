@@ -11,7 +11,7 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
 * Total Scenarios: 151
-  * Pass: 121
+  * Pass: 122
 
 * Core Network Features: 99
   * Pass: 91
@@ -22,8 +22,8 @@ Thread Certification Test Plan (v1.1 Alpha 32, 19 August 2016)
   * Fail: 1
 
 * Dataset and New Features: 44
-   * Pass: 18
-   * To-Be-Tested: 26
+   * Pass: 19
+   * To-Be-Tested: 25
 
 ## Thread Certification Harness Automation
 
@@ -160,7 +160,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.6 | Router | ef4ebfa | V1.1 R20 | Fail | 
 9.2.6 | SED | ef4ebfa | V1.1 R20 | Pass | 
 9.2.6 | ED | ef4ebfa | V1.1 R20 | Pass | 
-9.2.7 | Leader   |   |  | Not Tested |
+9.2.7 | Leader   | 3ebef25  | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/520803/Leader_9_2_7.zip) |
 9.2.8 | Router |    |  | Not Tested |
 9.2.8 | ED |    |  | Not Tested |
 9.2.8 | SED |    |  | Not Tested | 

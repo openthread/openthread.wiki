@@ -44,7 +44,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.1.4 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429891/Router_5_1_4.zip) | N/A
 5.1.5 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429892/Leader_5_1_5.zip) | N/A
 5.1.6 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429893/Router_5_1_6.zip) | N/A
-5.1.7 | Router |   3ebef25 | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/518141/Router_5_1_7.zip) | Large Scale
+5.1.7 | Router |   3ebef25 | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/518141/Router_5_1_7.zip) | [DEV-941](https://threadgroup.atlassian.net/browse/DEV-941)
 5.1.8 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429895/Router_5_1_8.zip) | N/A
 5.1.9 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429894/Router_5_1_9.zip) | N/A
 5.1.10 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429898/Router_5_1_10.zip) | N/A
@@ -78,7 +78,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.5.3 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429930/Router_5_5_3.zip) | N/A
 5.5.4 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430354/Leader_5_5_4.zip) | N/A
 5.5.4 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430312/Router_5_5_4.zip) | N/A
-5.5.5 | REED |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/471198/REED_5_5_5.zip) | Large Scale
+5.5.5 | REED |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/471198/REED_5_5_5.zip) | N/A
 5.5.7 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429933/Leader_5_5_7.zip) | N/A
 5.5.7 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429934/Router_5_5_7.zip) | N/A
 5.6.1 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429935/Router_5_6_1.zip) | N/A
@@ -87,12 +87,12 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.6.4 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429941/Leader_5_6_4.zip) | N/A
 5.6.5 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429942/Leader_5_6_5.zip) | N/A
 5.6.6 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429943/Leader_5_6_6.zip) | N/A
-5.6.7 | REED |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/456362/REED_5_6_7.zip) | Large Scale and RF enclosure
+5.6.7 | REED |   04564ac | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/456362/REED_5_6_7.zip) | N/A
 5.6.9 | Router | 33dba76 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/495052/Router_5_6_9.zip) | [PR#451](https://github.com/openthread/openthread/pull/451), [DEV-826](https://threadgroup.atlassian.net/browse/DEV-826)
 5.7.1 | Router |  [PR#652](https://github.com/openthread/openthread/pull/652) | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/492741/Router_5_7_1.zip) |[#540](https://github.com/openthread/openthread/issues/540)
 5.8.2 | Router |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429950/Router_5_8_2.zip) | N/A
 5.8.3 | Router |   72bd784 | V1.1 R18.0 | [Pass](https://github.com/openthread/openthread/files/447128/Router_5_8_3.zip) | [DEV-852](https://threadgroup.atlassian.net/browse/DEV-852)
-5.8.4 | Router |   | Not Tested  | Commission-relative
+5.8.4 | Router |   | | Not Tested  | Commission-relative
 6.1.1 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430086/ED_6_1_1.zip) | N/A
 6.1.1 | SED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430140/SED_6_1_1.zip) | N/A
 6.1.2 | ED |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/430087/ED_6_1_2.zip) | N/A

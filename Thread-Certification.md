@@ -11,7 +11,7 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 Thread Certification Test Plan (v1.1 Alpha 45, 11 Oct 2016)
 * Total Scenarios: 153
-  * Pass: 122
+  * Pass: 121
 
 * Core Network Features: 97
   * Pass: 91

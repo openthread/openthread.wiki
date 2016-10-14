@@ -144,7 +144,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 8.2.2 | Joiner Router| a6d2f19 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/506069/Joiner_Router_8_2_2.zip) |
 8.2.5 | Commissioner | 9a425c1 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/486354/Commissioner_8_2_5.zip) |
 8.2.5 | Joiner Router| 9a425c1 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/498309/Joiner_Router_8_2_5.zip) |
-8.3.1 | Commissioner | PR#797  | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/524464/Commissioner_8_3_1.zip) |
+8.3.1 | Commissioner | 2153e51 | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/524464/Commissioner_8_3_1.zip) |
 8.3.1 | Leader | 6bbec68  | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/519253/Leader_8_3_1.zip) |
 9.2.1 | Leader | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500950/Leader_9_2_1.zip) |
 9.2.1 | Commissioner | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500954/Commissioner_9_2_1.zip) |

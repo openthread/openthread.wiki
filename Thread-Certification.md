@@ -35,7 +35,7 @@ OpenThread also implements a Selenium-based [Harness Automation Tool](https://gi
 ## Results Details
 
 Test | DUT Role | CommitId | Harness Release | Result | Notes
- ---- | ---------  | -------- | --------------- | ------ |  ---------------
+ ---- | ---------  | -------- | --------------- | ------ |  ----------
 5.1.1 | Leader |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531711/Leader_5_1_1.zip) |  N/A
 5.1.1 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531726/Router_5_1_1.zip)| N/A
 5.1.2 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531681/Router_5_1_2.zip) | N/A
@@ -100,7 +100,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 6.1.4 | ED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531700/ED_6_1_4.zip) | N/A
 6.1.4 | SED | c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531748/SED_6_1_4.zip) | N/A
 6.1.5 | ED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531698/ED_6_1_5.zip) | N/A
-6.1.5 | SED | c28042c | V1.1 R26.0 | [Pass]https://github.com/openthread/openthread/files/531751/SED_6_1_5.zip) | N/A
+6.1.5 | SED | c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531751/SED_6_1_5.zip) | N/A
 6.1.6 | ED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531699/ED_6_1_6.zip) | N/A
 6.1.6 | SED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531753/SED_6_1_6.zip) | N/A
 6.1.7 | FED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531710/FED_6_1_7.zip) | N/A

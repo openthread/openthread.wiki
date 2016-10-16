@@ -11,7 +11,7 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 Thread Certification Test Plan (v1.1 Alpha 45, 11 Oct 2016)
 * Total Scenarios: 153
-  * Pass: 129
+  * Pass: 131
 
 * Core Network Features: 97
   * Pass: 91
@@ -22,9 +22,9 @@ Thread Certification Test Plan (v1.1 Alpha 45, 11 Oct 2016)
   * Fail: 0
 
 * Dataset and New Features: 43
-   * Pass: 25
+   * Pass: 27
    * Fail: 2
-   * To-Be-Tested: 16
+   * To-Be-Tested: 14
 
 ## Thread Certification Harness Automation
 
@@ -172,8 +172,8 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.11 | Router | 0754ac7 | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/521633/Router_9_2_11.zip) |
 9.2.11 | ED | 0754ac7  | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/521634/ED_9_2_11.zip) |
 9.2.11 | SED | 0754ac7  | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/521635/SED_9_2_11.zip) |
-9.2.12 | Leader |    |  | Not Tested |
-9.2.12 | Router |    |  | Not Tested |
+9.2.12 | Leader |  [PR#821](https://github.com/openthread/openthread/pull/821)  | V1.1 R26  | [Pass](https://github.com/openthread/openthread/files/531570/Leader_9_2_12.zip) |
+9.2.12 | Router |  [PR#821](https://github.com/openthread/openthread/pull/821)  | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/531571/Router_9_2_12.zip) |
 9.2.12 | MED |    |  | Not Tested |
 9.2.13 | Router | b851e92   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495145/Router_9_2_13.zip) |
 9.2.13 | MED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495144/MED_9_2_13.zip) | 

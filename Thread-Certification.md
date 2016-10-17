@@ -52,10 +52,10 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.1.13 | Leader |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531712/Leader_5_1_13.zip) | N/A
 5.1.13 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531736/Router_5_1_13.zip) | N/A
 5.2.1 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531768/Router_5_2_1.zip) | N/A
-5.2.3 | Leader |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/466293/REED_5_2_3.zip) | [DEV-957](https://threadgroup.atlassian.net/browse/DEV-957), Large Scale
+5.2.3 | Leader |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/466293/REED_5_2_3.zip) | Large Scale, [DEV-957](https://threadgroup.atlassian.net/browse/DEV-957)
 5.2.4 | REED |   75e7882 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531678/REED_5_2_4.zip) | Large Scale
-5.2.5 | REED |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456356/REED_5_2_5.zip) | [#459](https://github.com/openthread/openthread/issues/459),Large Scale
-5.2.6 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456364/Router_5_2_6.zip) | [DEV-797](https://threadgroup.atlassian.net/browse/DEV-797),Large Scale
+5.2.5 | REED |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456356/REED_5_2_5.zip) | Large Scale, [#459](https://github.com/openthread/openthread/issues/459)
+5.2.6 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456364/Router_5_2_6.zip) | Large Scale, [DEV-797](https://threadgroup.atlassian.net/browse/DEV-797)
 5.2.7 | REED   |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531722/REED_5_2_7.zip)   |  Large Scale
 5.3.1 | Router |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531737/Router_5_3_1.zip) | N/A
 5.3.2 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531680/Router_5_3_2.zip) | N/A

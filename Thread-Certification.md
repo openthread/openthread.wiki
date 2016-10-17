@@ -43,7 +43,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.1.4 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531731/Router_5_1_4.zip) | N/A
 5.1.5 | Leader |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531713/Leader_5_1_5.zip) | N/A
 5.1.6 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531729/Router_5_1_6.zip) | N/A
-5.1.7 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531728/Router_5_1_7.zip) | N/A
+5.1.7 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531728/Router_5_1_7.zip) | Large Scale
 5.1.8 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531732/Router_5_1_8.zip) | N/A
 5.1.9 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531730/Router_5_1_9.zip) | N/A
 5.1.10 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531733/Router_5_1_10.zip) | N/A
@@ -52,11 +52,11 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.1.13 | Leader |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531712/Leader_5_1_13.zip) | N/A
 5.1.13 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531736/Router_5_1_13.zip) | N/A
 5.2.1 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531768/Router_5_2_1.zip) | N/A
-5.2.3 | Leader |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/466293/REED_5_2_3.zip) | [DEV-957](https://threadgroup.atlassian.net/browse/DEV-957)
-5.2.4 | REED |   75e7882 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531678/REED_5_2_4.zip) | N/A
-5.2.5 | REED |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456356/REED_5_2_5.zip) | [#459](https://github.com/openthread/openthread/issues/459)
-5.2.6 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456364/Router_5_2_6.zip) | [DEV-797](https://threadgroup.atlassian.net/browse/DEV-797)
-5.2.7 | REED   |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531722/REED_5_2_7.zip)   |  N/A
+5.2.3 | Leader |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/466293/REED_5_2_3.zip) | [DEV-957](https://threadgroup.atlassian.net/browse/DEV-957), Large Scale
+5.2.4 | REED |   75e7882 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531678/REED_5_2_4.zip) | Large Scale
+5.2.5 | REED |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456356/REED_5_2_5.zip) | [#459](https://github.com/openthread/openthread/issues/459),Large Scale
+5.2.6 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456364/Router_5_2_6.zip) | [DEV-797](https://threadgroup.atlassian.net/browse/DEV-797),Large Scale
+5.2.7 | REED   |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531722/REED_5_2_7.zip)   |  Large Scale
 5.3.1 | Router |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531737/Router_5_3_1.zip) | N/A
 5.3.2 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531680/Router_5_3_2.zip) | N/A
 5.3.3 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531682/Router_5_3_3.zip) | N/A
@@ -76,7 +76,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.5.3 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531685/Router_5_5_3.zip) | N/A
 5.5.4 | Leader |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531721/Leader_5_5_4.zip) | N/A
 5.5.4 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531740/Router_5_5_4.zip) | N/A
-5.5.5 | REED |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531725/REED_5_5_5.zip) | N/A
+5.5.5 | REED |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531725/REED_5_5_5.zip) | Large Scale
 5.5.7 | Leader |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531677/Leader_5_5_7.zip) | N/A
 5.5.7 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531686/Router_5_5_7.zip) | N/A
 5.6.1 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531742/Router_5_6_1.zip) | N/A
@@ -85,7 +85,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.6.4 | Leader |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531720/Leader_5_6_4.zip) | N/A
 5.6.5 | Leader |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531718/Leader_5_6_5.zip) | N/A
 5.6.6 | Leader |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531724/Leader_5_6_6.zip) | N/A
-5.6.7 | REED |   75e7882 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531679/REED_5_6_7.zip) | N/A
+5.6.7 | REED |   75e7882 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531679/REED_5_6_7.zip) | Large Scale
 5.6.9 | Router | c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531745/Router_5_6_9.zip) | N/A
 5.7.1 | Router |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531746/Router_5_7_1.zip) | N/A
 5.8.2 | Router |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531775/Router_5_8_2.zip) | N/A

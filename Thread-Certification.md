@@ -26,8 +26,6 @@ Thread Certification Test Plan (v1.1 Alpha 45, 16 Oct 2016)
    * Fail: 2
    * To-Be-Tested: 14
 
-<iframe width="938" height="484" seamless frameborder="0" scrolling="no" src="https://docs.google.com/a/google.com/spreadsheets/d/1nLOLHNPfnJ_2r0D2ePUu-NXgLzEPKLdJRIVvQI1nnJg/pubchart?oid=1121093467&amp;format=interactive"></iframe>
-
 ## Thread Certification Harness Automation
 
 OpenThread implements the Thread Certification Harness [THCI](https://github.com/openthread/openthread/tree/master/tools/harness-thci) and [CLIs](https://github.com/openthread/openthread/tree/master/src/cli/) to utilize OpenThread on a reference device.

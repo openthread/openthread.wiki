@@ -9,6 +9,7 @@
 Achieving Thread Certification is a primary goal of the OpenThread project, as it demonstrates functional completeness, correctness, and interoperability with other Thread implementations.  This page documents our current Thread Certification status and results.
 
 ## Certification Progress
+
 ![thread 1 1 certification status trend oct 16](https://cloud.githubusercontent.com/assets/19217991/19462446/4b5403ca-951f-11e6-9c74-fabbd031aeb6.png)
 
 ## Results Summary

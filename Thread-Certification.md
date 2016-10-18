@@ -27,8 +27,8 @@ Thread Certification Test Plan (v1.1 Alpha 45, 16 Oct 2016)
   * Fail: 0
 
 * Dataset and New Features: 43
-   * Pass: 27
-   * Fail: 2
+   * Pass: 28
+   * Fail: 1
    * To-Be-Tested: 14
 
 ## Thread Certification Harness Automation
@@ -156,7 +156,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.2 | Leader | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500951/Leader_9_2_2.zip) |
 9.2.3 | Commissioner | 0754ac7 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/520963/Commissioner_9_2_3.zip) |
 9.2.3 | Leader | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500953/Leader_9_2_3.zip) |
-9.2.4 | Commissioner | 0754ac7 | V1.1 R20 | Fail | [Issue #778](https://github.com/openthread/openthread/issues/778)
+9.2.4 | Commissioner | PR#836 | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/535770/Commissioner_9_2_4.zip) |
 9.2.4 | Leader | 0754ac7 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/521177/Leader_9_2_4.zip) |
 9.2.5 | Leader | ef4ebfa  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/494495/Leader_9_2_5.zip) |
 9.2.6 | Leader  | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/520863/Leader_9_2_6.zip) | 

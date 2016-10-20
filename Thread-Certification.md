@@ -28,8 +28,8 @@ Thread Certification Test Plan (v1.1 Alpha 45, 18 Oct 2016)
 
 * Dataset and New Features: 43
    * Pass: 28
-   * Fail: 1
-   * To-Be-Tested: 14
+   * Fail: 5
+   * To-Be-Tested: 10
 
 ## Thread Certification Harness Automation
 
@@ -178,7 +178,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.11 | SED | 0754ac7  | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/521635/SED_9_2_11.zip) |
 9.2.12 | Leader |  [PR#821](https://github.com/openthread/openthread/pull/821)  | V1.1 R26  | [Pass](https://github.com/openthread/openthread/files/531570/Leader_9_2_12.zip) |
 9.2.12 | Router |  [PR#821](https://github.com/openthread/openthread/pull/821)  | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/531571/Router_9_2_12.zip) |
-9.2.12 | MED |    |  | Not Tested |
+9.2.12 | MED |    |  | Fail |
 9.2.13 | Router | b851e92   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495145/Router_9_2_13.zip) |
 9.2.13 | MED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495144/MED_9_2_13.zip) | 
 9.2.13 | SED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495147/SED_9_2_13.zip) | 
@@ -187,9 +187,9 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.14 | Commissioner | 537f0fd   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/501154/Commissioner_9_2_14.zip) |
 9.2.15 | Router |    |  | Not Tested |
 9.2.16 | Router |    |  | Not Tested |
-9.2.17 | ED |   |  | Not Tested |
-9.2.17 | SED |    |  | Not Tested |
+9.2.17 | ED |   |  | Fail |
+9.2.17 | SED |    |  | Fail |
 9.2.18 | Leader | [PR785](https://github.com/openthread/openthread/pull/785) | V1.1 R26| [Pass](https://github.com/openthread/openthread/files/526012/Leader_9_2_18.zip) |
 9.2.18 | Router | [PR785](https://github.com/openthread/openthread/pull/785) | V1.1 R26| [Pass](https://github.com/openthread/openthread/files/526013/Router_9_2_18.zip) |
 9.2.18 | ED | [PR785](https://github.com/openthread/openthread/pull/785) | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/526014/ED_9_2_18.zip) |
-9.2.18 | SED |  |  | Not Tested | 
+9.2.18 | SED |  |  | Fail | 

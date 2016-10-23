@@ -16,7 +16,7 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 Thread Certification Test Plan (v1.1 Alpha 45, 18 Oct 2016)
 * Total Scenarios: 152
-  * Pass: 131
+  * Pass: 132
 
 * Core Network Features: 96
   * Pass: 90
@@ -27,8 +27,8 @@ Thread Certification Test Plan (v1.1 Alpha 45, 18 Oct 2016)
   * Fail: 0
 
 * Dataset and New Features: 43
-   * Pass: 28
-   * Fail: 5
+   * Pass: 29
+   * Fail: 4
    * To-Be-Tested: 10
 
 ## Thread Certification Harness Automation
@@ -176,9 +176,9 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.11 | Router | 0754ac7 | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/521633/Router_9_2_11.zip) |
 9.2.11 | ED | 0754ac7  | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/521634/ED_9_2_11.zip) |
 9.2.11 | SED | 0754ac7  | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/521635/SED_9_2_11.zip) |
-9.2.12 | Leader |  [PR#821](https://github.com/openthread/openthread/pull/821)  | V1.1 R26  | [Pass](https://github.com/openthread/openthread/files/531570/Leader_9_2_12.zip) |
-9.2.12 | Router |  [PR#821](https://github.com/openthread/openthread/pull/821)  | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/531571/Router_9_2_12.zip) |
-9.2.12 | MED |    |  | Fail |
+9.2.12 | Leader |  275d22d  | V1.1 R27  | [Pass](https://github.com/openthread/openthread/files/546392/Leader_9_2_12.zip) |
+9.2.12 | Router |  275d22d  | V1.1 R27 | [Pass](https://github.com/openthread/openthread/files/546393/Router_9_2_12.zip) |
+9.2.12 | MED |  275d22d  | V1.1 R27 | [Pass](https://github.com/openthread/openthread/files/546394/MED_9_2_12.zip) |
 9.2.13 | Router | b851e92   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495145/Router_9_2_13.zip) |
 9.2.13 | MED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495144/MED_9_2_13.zip) | 
 9.2.13 | SED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495147/SED_9_2_13.zip) | 

@@ -10,7 +10,7 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 ## Certification Progress
 
-![thread 1 1 certification status trend oct 18](https://cloud.githubusercontent.com/assets/19217991/19472808/54c05472-955b-11e6-98fc-2d0e6ca6abf1.png)
+![thread 1 1 certification status trend oct 24](https://cloud.githubusercontent.com/assets/19217991/19667904/595cc86e-9a86-11e6-8271-519d43c443d6.png)
 
 ## Results Summary
 

@@ -16,11 +16,11 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 Thread Certification Test Plan (v1.1 Alpha 45, 18 Oct 2016)
 * Total Scenarios: 152
-  * Pass: 132
+  * Pass: 133
 
 * Core Network Features: 96
-  * Pass: 90
-  * Fail: 6
+  * Pass: 91
+  * Fail: 5
 
 * Commissioning: 13
   * Pass: 13
@@ -69,7 +69,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.3.5 | Router |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531738/Router_5_3_5.zip) | N/A
 5.3.6 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429910/Leader_5_3_6.zip) | [DEV-1019](https://threadgroup.atlassian.net/browse/DEV-1019)
 5.3.7 | Leader |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531676/Leader_5_3_7.zip) | N/A
-5.3.8 | Leader |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429912/Leader_5_3_8.zip) | [TSTBED-24](https://threadgroup.atlassian.net/browse/TSTBED-24),[#459](https://github.com/openthread/openthread/issues/459)
+5.3.8 | Leader |   [PR#884](https://github.com/openthread/openthread/pull/884) | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/552036/Leader_5_3_8.zip) | [TSTBED-24](https://threadgroup.atlassian.net/browse/TSTBED-24),[#459](https://github.com/openthread/openthread/issues/459)
 5.3.9 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429915/Router_5_3_9.zip) | [#459](https://github.com/openthread/openthread/issues/459)
 5.3.10 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531684/Router_5_3_10.zip) | N/A
 5.3.11 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531739/Router_5_3_11.zip) | N/A

@@ -16,7 +16,7 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 Thread Certification Test Plan (v1.1 Alpha 45, 26 Oct 2016)
 * Total Scenarios: 152
-  * Pass: 134
+  * Pass: 136
 
 * Core Network Features: 96
   * Pass: 91
@@ -27,9 +27,9 @@ Thread Certification Test Plan (v1.1 Alpha 45, 26 Oct 2016)
   * Fail: 0
 
 * Dataset and New Features: 43
-   * Pass: 30
-   * Fail: 3
-   * To-Be-Tested: 10
+   * Pass: 32
+   * Fail: 6
+   * To-Be-Tested: 5
 
 ## Thread Certification Harness Automation
 
@@ -164,9 +164,9 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.6 | SED | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/520883/SED_9_2_6.zip) | 
 9.2.6 | ED | ef4ebfa | V1.1 R20 |  [Pass](https://github.com/openthread/openthread/files/520862/ED_9_2_6.zip)| 
 9.2.7 | Leader   | 3ebef25  | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/520803/Leader_9_2_7.zip) |
-9.2.8 | Router |    |  | Not Tested |
-9.2.8 | ED |    |  | Not Tested |
-9.2.8 | SED |    |  | Not Tested | 
+9.2.8 | Router |  PR894, PR892  | V1.1 R28 | [Pass](https://github.com/openthread/openthread/files/555820/Router_9_2_8.zip) |
+9.2.8 | ED |  PR894, PR892  | V1.1 R28 | [Pass](https://github.com/openthread/openthread/files/555821/ED_9_2_8.zip) |
+9.2.8 | SED |    | V1.1 R28 | [Fail](https://github.com/openthread/openthread/files/555972/SED_9_2_8.zip) | 
 9.2.9 | Router |    |  | Not Tested |
 9.2.9 | Leader |    |  | Not Tested |
 9.2.10 | Router |    |  | Not Tested |
@@ -185,8 +185,8 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.13 | FED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495143/FED_9_2_13.zip) | 
 9.2.14 | Router | 537f0fd   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/501155/Router_9_2_14.zip) |
 9.2.14 | Commissioner | 537f0fd   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/501154/Commissioner_9_2_14.zip) |
-9.2.15 | Router |    |  | Not Tested |
-9.2.16 | Router |    |  | Not Tested |
+9.2.15 | Router |    | V1.1 R28 | [Fail](https://github.com/openthread/openthread/files/555856/Router_9_2_15.zip) |
+9.2.16 | Router |    | V1.1 R28 | [Fail](https://github.com/openthread/openthread/files/555857/Router_9_2_16.zip) |
 9.2.17 | ED |   |  | Fail | [TSTBED-25](https://threadgroup.atlassian.net/browse/TSTBED-25),[PR#870](https://github.com/openthread/openthread/issues/870)
 9.2.17 | SED |    |  | Fail | [TSTBED-25](https://threadgroup.atlassian.net/browse/TSTBED-25),[PR#870](https://github.com/openthread/openthread/issues/870)
 9.2.18 | Leader | [PR785](https://github.com/openthread/openthread/pull/785) | V1.1 R26| [Pass](https://github.com/openthread/openthread/files/526012/Leader_9_2_18.zip) |

@@ -187,8 +187,8 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.14 | Commissioner | 537f0fd   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/501154/Commissioner_9_2_14.zip) |
 9.2.15 | Router |    | V1.1 R28 | [Fail](https://github.com/openthread/openthread/files/555856/Router_9_2_15.zip) |
 9.2.16 | Router |    | V1.1 R28 | [Fail](https://github.com/openthread/openthread/files/555857/Router_9_2_16.zip) |
-9.2.17 | ED |   |  | Fail | [TSTBED-25](https://threadgroup.atlassian.net/browse/TSTBED-25),[PR#870](https://github.com/openthread/openthread/issues/870)
-9.2.17 | SED |    |  | Fail | [TSTBED-25](https://threadgroup.atlassian.net/browse/TSTBED-25),[PR#870](https://github.com/openthread/openthread/issues/870)
+9.2.17 | ED |   |  | Fail | [DEV-1090](https://threadgroup.atlassian.net/browse/DEV-1090),[PR#870](https://github.com/openthread/openthread/issues/870)
+9.2.17 | SED |   |  | Fail | [DEV-1090](https://threadgroup.atlassian.net/browse/DEV-1090),[PR#870](https://github.com/openthread/openthread/issues/870)
 9.2.18 | Leader | [PR785](https://github.com/openthread/openthread/pull/785) | V1.1 R26| [Pass](https://github.com/openthread/openthread/files/526012/Leader_9_2_18.zip) |
 9.2.18 | Router | [PR785](https://github.com/openthread/openthread/pull/785) | V1.1 R26| [Pass](https://github.com/openthread/openthread/files/526013/Router_9_2_18.zip) |
 9.2.18 | ED | [PR785](https://github.com/openthread/openthread/pull/785) | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/526014/ED_9_2_18.zip) |

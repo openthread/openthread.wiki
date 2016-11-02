@@ -10,17 +10,17 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 ## Certification Progress
 
-![thread 1 1 certification status trend nov 1](https://cloud.githubusercontent.com/assets/19217991/19889432/d710e4ea-a06f-11e6-8798-2df034b4b800.png)
+![thread 1 1 certification status trend nov 2](https://cloud.githubusercontent.com/assets/19217991/19927563/31a10992-a135-11e6-8a41-78d2cf3a02d4.png)
 
 ## Results Summary
 
-Thread Certification Test Plan (v1.1 Alpha 45, 26 Oct 2016)
+Thread Certification Test Plan (v1.1 Alpha 45, 2 Nov 2016)
 * Total Scenarios: 152
-  * Pass: 139
+  * Pass: 140
 
 * Core Network Features: 96
-  * Pass: 91
-  * Fail: 5
+  * Pass: 92
+  * Fail: 4
 
 * Commissioning: 13
   * Pass: 13
@@ -69,7 +69,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.3.6 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429910/Leader_5_3_6.zip) | [DEV-1019](https://threadgroup.atlassian.net/browse/DEV-1019)
 5.3.7 | Leader |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531676/Leader_5_3_7.zip) | N/A
 5.3.8 | Leader |   [PR#884](https://github.com/openthread/openthread/pull/884) | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/552036/Leader_5_3_8.zip) | [TSTBED-24](https://threadgroup.atlassian.net/browse/TSTBED-24),[#459](https://github.com/openthread/openthread/issues/459)
-5.3.9 | Router |   7629974 | V1.1 R14.0 | [Fail](https://github.com/openthread/openthread/files/429915/Router_5_3_9.zip) | [#459](https://github.com/openthread/openthread/issues/459)
+5.3.9 | Router |   dc6ad5b' | V1.1 R29.0 | [Pass](https://github.com/openthread/openthread/files/566395/Router_5_3_9.zip) | [DEV-1019](https://threadgroup.atlassian.net/browse/DEV-1019)
 5.3.10 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531684/Router_5_3_10.zip) | N/A
 5.3.11 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531739/Router_5_3_11.zip) | N/A
 5.5.1 | Leader |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531715/Leader_5_5_1.zip) | N/A

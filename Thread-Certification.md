@@ -16,7 +16,7 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 Thread Certification Test Plan (v1.1 Alpha 45, 2 Nov 2016)
 * Total Scenarios: 152
-  * Pass: 140
+  * Pass: 142
 
 * Core Network Features: 96
   * Pass: 92
@@ -28,7 +28,7 @@ Thread Certification Test Plan (v1.1 Alpha 45, 2 Nov 2016)
 
 * Dataset and New Features: 43
    * Pass: 35
-   * Fail: 8
+   * Fail: 6
 
 ## Thread Certification Harness Automation
 
@@ -184,8 +184,8 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.13 | FED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495143/FED_9_2_13.zip) | 
 9.2.14 | Router | 537f0fd   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/501155/Router_9_2_14.zip) |
 9.2.14 | Commissioner | 537f0fd   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/501154/Commissioner_9_2_14.zip) |
-9.2.15 | Router |    | V1.1 R28 | [Fail](https://github.com/openthread/openthread/files/555856/Router_9_2_15.zip) |
-9.2.16 | Router |    | V1.1 R28 | [Fail](https://github.com/openthread/openthread/files/555857/Router_9_2_16.zip) |
+9.2.15 | Router |  PR#922  | V1.1 R29 | [Pass] |
+9.2.16 | Router |  PR#922  | V1.1 R29 | [Pass] |
 9.2.17 | ED |   |  | Fail | [DEV-1090](https://threadgroup.atlassian.net/browse/DEV-1090),[PR#870](https://github.com/openthread/openthread/issues/870)
 9.2.17 | SED |   |  | Fail | [DEV-1090](https://threadgroup.atlassian.net/browse/DEV-1090),[PR#870](https://github.com/openthread/openthread/issues/870)
 9.2.18 | Leader | [PR785](https://github.com/openthread/openthread/pull/785) | V1.1 R26| [Pass](https://github.com/openthread/openthread/files/526012/Leader_9_2_18.zip) |

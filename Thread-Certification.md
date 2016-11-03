@@ -10,11 +10,11 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 ## Certification Progress
 
-![thread 1 1 certification status trend nov 2](https://cloud.githubusercontent.com/assets/19217991/19927563/31a10992-a135-11e6-8a41-78d2cf3a02d4.png)
+![thread 1 1 certification status trend nov 3](https://cloud.githubusercontent.com/assets/19217991/19955682/71d27076-a1be-11e6-948e-41ab889ea462.png)
 
 ## Results Summary
 
-Thread Certification Test Plan (v1.1 Alpha 45, 2 Nov 2016)
+Thread Certification Test Plan (v1.1 Alpha 45, 3 Nov 2016)
 * Total Scenarios: 152
   * Pass: 142
 

@@ -185,8 +185,8 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.13 | FED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495143/FED_9_2_13.zip) | 
 9.2.14 | Router | 537f0fd   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/501155/Router_9_2_14.zip) |
 9.2.14 | Commissioner | 537f0fd   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/501154/Commissioner_9_2_14.zip) |
-9.2.15 | Router |  PR#922  | V1.1 R29 | [Pass] |
-9.2.16 | Router |  PR#922  | V1.1 R29 | [Pass] |
+9.2.15 | Router |  15008f0  | V1.1 R29 | [Pass](https://github.com/openthread/openthread/files/568597/Router_9_2_15.zip) |
+9.2.16 | Router |  15008f0  | V1.1 R29 | [Pass](https://github.com/openthread/openthread/files/568596/Router_9_2_16.zip) |
 9.2.17 | ED |   |  | Fail | [DEV-1090](https://threadgroup.atlassian.net/browse/DEV-1090),[PR#870](https://github.com/openthread/openthread/issues/870)
 9.2.17 | SED |   |  | Fail | [DEV-1090](https://threadgroup.atlassian.net/browse/DEV-1090),[PR#870](https://github.com/openthread/openthread/issues/870)
 9.2.18 | Leader | [PR785](https://github.com/openthread/openthread/pull/785) | V1.1 R26| [Pass](https://github.com/openthread/openthread/files/526012/Leader_9_2_18.zip) |

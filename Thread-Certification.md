@@ -27,7 +27,7 @@ Thread Certification Test Plan (v1.1 Alpha 45, 2 Nov 2016)
   * Fail: 0
 
 * Dataset and New Features: 43
-   * Pass: 35
+   * Pass: 37
    * Fail: 6
 
 ## Thread Certification Harness Automation

@@ -17,11 +17,11 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 Thread Certification Test Plan (v1.1 Alpha 45, 3 Nov 2016)
 * Total Scenarios: 152
-  * Pass: 142
+  * Pass: 143
 
 * Core Network Features: 96
-  * Pass: 92
-  * Fail: 4
+  * Pass: 93
+  * Fail: 3
 
 * Commissioning: 13
   * Pass: 13
@@ -95,7 +95,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.7.1 | Router |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531746/Router_5_7_1.zip) | N/A
 5.8.2 | Router |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531775/Router_5_8_2.zip) | N/A
 5.8.3 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531776/Router_5_8_3.zip) | N/A
-5.8.4 | Leader |     | V1.1 R26.0 | [Fail](https://github.com/openthread/openthread/files/521834/Leader_5_8_4.zip) | 
+5.8.4 | Leader |  PR#948   | V1.1 R29.0 | [Pass](https://github.com/openthread/openthread/files/577798/Leader_5_8_4.zip) | 
 6.1.1 | ED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531695/ED_6_1_1.zip) | N/A
 6.1.1 | SED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531747/SED_6_1_1.zip) | N/A
 6.1.2 | ED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531696/ED_6_1_2.zip) | N/A

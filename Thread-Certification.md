@@ -131,7 +131,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 6.6.1 | SED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531761/SED_6_6_1.zip) | N/A
 6.6.2 | ED |   c4eff62 | V1.1 R30.0 | [Pass](https://github.com/openthread/openthread/files/581177/ED_6_6_2.zip) | N/A
 6.6.2 | SED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531762/SED_6_6_2.zip) | N/A
-7.1.1 | Leader |   c28042c | V1.1 R26.0  | [Pass](https://github.com/openthread/openthread/files/531689/BR_Leader_7_1_1.zip) | N/A
+7.1.1 | Leader |   c4eff62 | V1.1 R30.0  | [Pass](https://github.com/openthread/openthread/files/581190/Leader_7_1_1.zip) | N/A
 7.1.2 | Router |    c28042c | V1.1 R26.0  | [Pass](https://github.com/openthread/openthread/files/531691/BR_Router_7_1_2.zip) | N/A
 7.1.3 | Leader |    c28042c | V1.1 R26.0  | [Pass](https://github.com/openthread/openthread/files/531690/BR_Leader_7_1_3.zip) | N/A
 7.1.4 | Router |    c28042c | V1.1 R26.0  | [Pass](https://github.com/openthread/openthread/files/531693/BR_Router_7_1_4.zip) | N/A

@@ -118,7 +118,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 6.3.2 | MED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531723/MED_6_3_2.zip) |  N/A
 6.3.2 | SED | c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581215/SED_6_3_2.zip) |  N/A
 6.4.1 | ED |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581170/ED_6_4_1.zip) | N/A
-6.4.1 | SED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531754/SED_6_4_1.zip) | N/A
+6.4.1 | SED |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581321/SED_6_4_1.zip) | N/A
 6.4.2 | ED |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531706/ED_6_4_2.zip) | N/A
 6.4.2 | SED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531757/SED_6_4_2.zip) | N/A
 6.5.1 | ED |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531707/ED_6_5_1.zip) | N/A

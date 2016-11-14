@@ -40,7 +40,7 @@ OpenThread also implements a Selenium-based [Harness Automation Tool](https://gi
 
 Test | DUT Role | CommitId | Harness Release | Result | Notes
  ---- | ---------  | -------- | --------------- | ------ |  ----------
-5.1.1 | Leader |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581180/Leader_5_1_1.zip) |  N/A
+5.1.1 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589339/Leader_5_1_1.zip) |  N/A
 5.1.1 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589359/Router_5_1_1.zip)| N/A
 5.1.2 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589360/Router_5_1_2.zip) | N/A
 5.1.3 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589361/Router_5_1_3.zip) | N/A

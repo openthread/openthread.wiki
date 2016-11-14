@@ -10,8 +10,7 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 ## Certification Progress
 
-![thread 1 1 certification status trend nov 9](https://cloud.githubusercontent.com/assets/19217991/20144358/5660f38a-a6d7-11e6-936a-0723bad90fba.png)
-
+![thread 1 1 certification status trend nov 14](https://cloud.githubusercontent.com/assets/19217991/20266555/9c6cd21c-aab1-11e6-9cdf-fec8abed9794.png)
 
 ## Results Summary
 
@@ -42,101 +41,101 @@ OpenThread also implements a Selenium-based [Harness Automation Tool](https://gi
 Test | DUT Role | CommitId | Harness Release | Result | Notes
  ---- | ---------  | -------- | --------------- | ------ |  ----------
 5.1.1 | Leader |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581180/Leader_5_1_1.zip) |  N/A
-5.1.1 | Router |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581192/Router_5_1_1.zip)| N/A
-5.1.2 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531681/Router_5_1_2.zip) | N/A
-5.1.3 | Router |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581194/Router_5_1_3.zip) | N/A
-5.1.4 | Router |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581193/Router_5_1_4.zip) | N/A
-5.1.5 | Leader |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581181/Leader_5_1_5.zip) | N/A
-5.1.6 | Router |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581195/Router_5_1_6.zip) | N/A
+5.1.1 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589359/Router_5_1_1.zip)| N/A
+5.1.2 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589360/Router_5_1_2.zip) | N/A
+5.1.3 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589361/Router_5_1_3.zip) | N/A
+5.1.4 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589362/Router_5_1_4.zip) | N/A
+5.1.5 | Leader |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589342/Leader_5_1_5.zip) | N/A
+5.1.6 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589363/Router_5_1_6.zip) | N/A
 5.1.7 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531728/Router_5_1_7.zip) | Large Scale
-5.1.8 | Router |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581197/Router_5_1_8.zip) | N/A
-5.1.9 | Router |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581196/Router_5_1_9.zip) | N/A
-5.1.10 | Router |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581198/Router_5_1_10.zip) | N/A
-5.1.11 | Router |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581200/Router_5_1_11.zip) | N/A
-5.1.12 | Router |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581201/Router_5_1_12.zip) | N/A
-5.1.13 | Leader |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581182/Leader_5_1_13.zip) | N/A
-5.1.13 | Router |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581199/Router_5_1_13.zip) | N/A
-5.2.1 | Router |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581202/Router_5_2_1.zip) | N/A
+5.1.8 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589367/Router_5_1_8.zip) | N/A
+5.1.9 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589366/Router_5_1_9.zip) | N/A
+5.1.10 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589365/Router_5_1_10.zip) | N/A
+5.1.11 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589368/Router_5_1_11.zip) | N/A
+5.1.12 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589369/Router_5_1_12.zip) | N/A
+5.1.13 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589343/Leader_5_1_13.zip) | N/A
+5.1.13 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589370/Router_5_1_13.zip) | N/A
+5.2.1 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589372/Router_5_2_1.zip) | N/A
 5.2.3 | Leader |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/466293/REED_5_2_3.zip) | Large Scale, [DEV-957](https://threadgroup.atlassian.net/browse/DEV-957)
 5.2.4 | REED |   75e7882 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531678/REED_5_2_4.zip) | Large Scale
 5.2.5 | REED |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456356/REED_5_2_5.zip) | Large Scale, [#459](https://github.com/openthread/openthread/issues/459)
 5.2.6 | Router |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/456364/Router_5_2_6.zip) | Large Scale, [DEV-797](https://threadgroup.atlassian.net/browse/DEV-797)
 5.2.7 | REED   |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531722/REED_5_2_7.zip)   |  Large Scale
-5.3.1 | Router |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581203/Router_5_3_1.zip) | N/A
+5.3.1 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589372/Router_5_2_1.zip) | N/A
 5.3.2 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531680/Router_5_3_2.zip) | N/A
 5.3.3 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531682/Router_5_3_3.zip) | N/A
-5.3.4 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531683/Router_5_3_4.zip) | N/A
+5.3.4 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589375/Router_5_3_4.zip) | N/A
 5.3.5 | Router |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581204/Router_5_3_5.zip) | N/A
-5.3.6 | Leader |   7629974 | V1.1 R14.0 | [Pass](https://github.com/openthread/openthread/files/429910/Leader_5_3_6.zip) | [DEV-1019](https://threadgroup.atlassian.net/browse/DEV-1019)
-5.3.7 | Leader |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581183/Leader_5_3_7.zip) | N/A
-5.3.8 | Leader |   [PR#884](https://github.com/openthread/openthread/pull/884) | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/552036/Leader_5_3_8.zip) | [TSTBED-24](https://threadgroup.atlassian.net/browse/TSTBED-24),[#459](https://github.com/openthread/openthread/issues/459)
-5.3.9 | Router |   dc6ad5b | V1.1 R29.0 | [Pass](https://github.com/openthread/openthread/files/566395/Router_5_3_9.zip) | [DEV-1019](https://threadgroup.atlassian.net/browse/DEV-1019)
-5.3.10 | Router |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581205/Router_5_3_10.zip) | N/A
-5.3.11 | Router |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581206/Router_5_3_11.zip) | N/A
-5.5.1 | Leader |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581184/Leader_5_5_1.zip) | N/A
-5.5.1 | Router |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581207/Router_5_5_1.zip) | N/A
-5.5.2 | Leader |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581185/Leader_5_5_2.zip) | N/A
-5.5.2 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531741/Router_5_5_2.zip) | N/A
-5.5.3 | Leader |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531717/Leader_5_5_3.zip) | N/A
+5.3.6 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589344/Leader_5_3_6.zip) | [DEV-1019](https://threadgroup.atlassian.net/browse/DEV-1019)
+5.3.7 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589346/Leader_5_3_7.zip) | N/A
+5.3.8 | Leader |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589347/Leader_5_3_8.zip) | 
+5.3.9 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589376/Router_5_3_9.zip) | [DEV-1019](https://threadgroup.atlassian.net/browse/DEV-1019)
+5.3.10 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589377/Router_5_3_10.zip) | [DEV-1019](https://threadgroup.atlassian.net/browse/DEV-1019)
+5.3.11 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589378/Router_5_3_11.zip) | N/A
+5.5.1 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589345/Leader_5_5_1.zip) | N/A
+5.5.1 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589379/Router_5_5_1.zip) | N/A
+5.5.2 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589348/Leader_5_5_2.zip) | N/A
+5.5.2 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589380/Router_5_5_2.zip) | N/A
+5.5.3 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589349/Leader_5_5_3.zip) | N/A
 5.5.3 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531685/Router_5_5_3.zip) | N/A
-5.5.4 | Leader |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531721/Leader_5_5_4.zip) | N/A
-5.5.4 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531740/Router_5_5_4.zip) | N/A
+5.5.4 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589350/Leader_5_5_4.zip) | N/A
+5.5.4 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589381/Router_5_5_4.zip) | N/A
 5.5.5 | REED |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531725/REED_5_5_5.zip) | Large Scale
-5.5.7 | Leader |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581186/Leader_5_5_7.zip) | N/A
+5.5.7 | Leader |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589351/Leader_5_5_7.zip) | N/A
 5.5.7 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531686/Router_5_5_7.zip) | N/A
-5.6.1 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531742/Router_5_6_1.zip) | N/A
-5.6.2 | Leader |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581187/Leader_5_6_2.zip) | N/A
-5.6.3 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531744/Router_5_6_3.zip) | N/A
-5.6.4 | Leader |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531720/Leader_5_6_4.zip) | N/A
-5.6.5 | Leader |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581188/Leader_5_6_5.zip) | N/A
-5.6.6 | Leader |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581189/Leader_5_6_6.zip) | N/A
+5.6.1 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589383/Router_5_6_1.zip) | N/A
+5.6.2 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589352/Leader_5_6_2.zip) | N/A
+5.6.3 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589385/Router_5_6_3.zip) | N/A
+5.6.4 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589353/Leader_5_6_4.zip) | N/A
+5.6.5 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589354/Leader_5_6_5.zip) | N/A
+5.6.6 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589355/Leader_5_6_6.zip) | [DEV-1019](https://threadgroup.atlassian.net/browse/DEV-1019)
 5.6.7 | REED |   75e7882 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531679/REED_5_6_7.zip) | Large Scale
 5.6.9 | Router | c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531745/Router_5_6_9.zip) | N/A
 5.7.1 | Router |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531746/Router_5_7_1.zip) | N/A
-5.8.2 | Router | c4eff62 | V1.1 R30  | [Pass](https://github.com/openthread/openthread/files/581208/Router_5_8_2.zip) | N/A
-5.8.3 | Router |  c4eff62 | V1.1 R30  | [Pass](https://github.com/openthread/openthread/files/581209/Router_5_8_3.zip) | N/A
+5.8.2 | Router | ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589388/Router_5_8_2.zip) | N/A
+5.8.3 | Router |  ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589389/Router_5_8_3.zip) | N/A
 5.8.4 | Leader |  1f445ba   | V1.1 R29.0 | [Pass](https://github.com/openthread/openthread/files/577798/Leader_5_8_4.zip) | N/A
-6.1.1 | ED |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581166/ED_6_1_1.zip) | N/A
-6.1.1 | SED | c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581212/SED_6_1_1.zip) | N/A
-6.1.2 | ED |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581165/ED_6_1_2.zip) | N/A
-6.1.2 | SED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531749/SED_6_1_2.zip) | N/A
-6.1.3 | ED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531697/ED_6_1_3.zip) | N/A
-6.1.3 | SED | c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531750/SED_6_1_3.zip) | N/A
-6.1.4 | ED |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/531700/ED_6_1_4.zip) | N/A
-6.1.4 | SED | c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/581169/ED_6_1_4.zip) | N/A
-6.1.5 | ED |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581168/ED_6_1_5.zip) | N/A
-6.1.5 | SED | c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531751/SED_6_1_5.zip) | N/A
-6.1.6 | ED |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581173/ED_6_1_6.zip) | N/A
-6.1.6 | SED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531753/SED_6_1_6.zip) | N/A
-6.1.7 | FED |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581178/FED_6_1_7.zip) | N/A
-6.2.1 | ED |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531701/ED_6_2_1.zip) | N/A
-6.2.1 | SED |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581213/SED_6_2_1.zip) | N/A
-6.2.2 | ED |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581171/ED_6_2_2.zip) | N/A
-6.2.2 | SED |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581211/SED_6_2_2.zip) | N/A
-6.3.1 | ED |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531703/ED_6_3_1.zip) | N/A
-6.3.1 | SED |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581214/SED_6_3_1.zip) | N/A
+6.1.1 | ED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589324/ED_6_1_1.zip) | N/A
+6.1.1 | SED | ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589393/SED_6_1_1.zip) | N/A
+6.1.2 | ED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589325/ED_6_1_2.zip) | N/A
+6.1.2 | SED | ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589395/SED_6_1_2.zip) | N/A
+6.1.3 | ED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589327/ED_6_1_3.zip) | N/A
+6.1.3 | SED | ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589396/SED_6_1_3.zip) | N/A
+6.1.4 | ED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/531700/ED_6_1_4.zip) | N/A
+6.1.4 | SED | ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589397/SED_6_1_4.zip) | N/A
+6.1.5 | ED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589326/ED_6_1_5.zip) | N/A
+6.1.5 | SED | ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589398/SED_6_1_5.zip) | N/A
+6.1.6 | ED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589330/ED_6_1_6.zip) | N/A
+6.1.6 | SED | ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589399/SED_6_1_6.zip) | N/A
+6.1.7 | FED | ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589341/FED_6_1_7.zip) | N/A
+6.2.1 | ED |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589329/ED_6_2_1.zip) | N/A
+6.2.1 | SED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589400/SED_6_2_1.zip) | N/A
+6.2.2 | ED |    ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589331/ED_6_2_2.zip) | N/A
+6.2.2 | SED |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589401/SED_6_2_2.zip) | N/A
+6.3.1 | ED |    ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589332/ED_6_3_1.zip) | N/A
+6.3.1 | SED |    ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589402/SED_6_3_1.zip) | N/A
 6.3.2 | MED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531723/MED_6_3_2.zip) |  N/A
-6.3.2 | SED | c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581215/SED_6_3_2.zip) |  N/A
-6.4.1 | ED |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581170/ED_6_4_1.zip) | N/A
-6.4.1 | SED |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581321/SED_6_4_1.zip) | N/A
-6.4.2 | ED |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531706/ED_6_4_2.zip) | N/A
-6.4.2 | SED | c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581338/SED_6_4_2.zip) | N/A
-6.5.1 | ED |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531707/ED_6_5_1.zip) | N/A
-6.5.1 | SED |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531758/SED_6_5_1.zip) | N/A
-6.5.2 | ED |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581172/ED_6_5_2.zip) | N/A
-6.5.2 | SED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531759/SED_6_5_2.zip) | N/A
-6.5.3 | ED |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581174/ED_6_5_3.zip) | N/A
-6.5.3 | SED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531760/SED_6_5_3.zip) | N/A
-6.6.1 | ED |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581175/ED_6_6_1.zip) | N/A
-6.6.1 | SED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531761/SED_6_6_1.zip) | N/A
-6.6.2 | ED |   c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581177/ED_6_6_2.zip) | N/A
-6.6.2 | SED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531762/SED_6_6_2.zip) | N/A
-7.1.1 | Leader |   c4eff62 | V1.1 R30  | [Pass](https://github.com/openthread/openthread/files/581190/Leader_7_1_1.zip) | N/A
-7.1.2 | Router |    c28042c | V1.1 R26.0  | [Pass](https://github.com/openthread/openthread/files/531691/BR_Router_7_1_2.zip) | N/A
-7.1.3 | Leader |    c28042c | V1.1 R26.0  | [Pass](https://github.com/openthread/openthread/files/531690/BR_Leader_7_1_3.zip) | N/A
-7.1.4 | Router |    c28042c | V1.1 R26.0  | [Pass](https://github.com/openthread/openthread/files/531693/BR_Router_7_1_4.zip) | N/A
-7.1.5 | Router |    c28042c | V1.1 R26.0  | [Pass](https://github.com/openthread/openthread/files/531692/BR_Router_7_1_5.zip) | N/A
-7.1.8 | Router |   c28042c | V1.1 R26.0  | [Pass](https://github.com/openthread/openthread/files/531694/BR_Router_7_1_8.zip) | N/A
+6.3.2 | SED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589403/SED_6_3_2.zip) |  N/A
+6.4.1 | ED |  ca04d4e | V1.1 R31| [Pass](https://github.com/openthread/openthread/files/589335/ED_6_4_1.zip) | N/A
+6.4.1 | SED | ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589404/SED_6_4_1.zip) | N/A
+6.4.2 | ED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589333/ED_6_4_2.zip) | N/A
+6.4.2 | SED | ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589405/SED_6_4_2.zip) | N/A
+6.5.1 | ED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589334/ED_6_5_1.zip) | N/A
+6.5.1 | SED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589406/SED_6_5_1.zip) | N/A
+6.5.2 | ED |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589336/ED_6_5_2.zip) | N/A
+6.5.2 | SED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589407/SED_6_5_2.zip) | N/A
+6.5.3 | ED |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589337/ED_6_5_3.zip) | N/A
+6.5.3 | SED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589408/SED_6_5_3.zip) | N/A
+6.6.1 | ED |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589338/ED_6_6_1.zip) | N/A
+6.6.1 | SED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589409/SED_6_6_1.zip) | N/A
+6.6.2 | ED |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589340/ED_6_6_2.zip) | N/A
+6.6.2 | SED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589410/SED_6_6_2.zip) | N/A
+7.1.1 | Leader |  ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589356/Leader_7_1_1.zip) | N/A
+7.1.2 | Router |  ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589390/Router_7_1_2.zip) | N/A
+7.1.3 | Leader |  ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589357/Leader_7_1_3.zip) | N/A
+7.1.4 | Router |  ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589391/Router_7_1_4.zip) | N/A
+7.1.5 | Router |   ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589392/Router_7_1_5.zip) | N/A
+7.1.8 | Router |  ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589394/Router_7_1_8.zip) | N/A
 8.1.1 | Commissioner | 9a425c1 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/479535/Commissioner_8_1_1.zip) |
 8.1.1 | Joiner | c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581179/Joiner_8_1_1.zip) |
 8.1.2 | Commissioner | c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581163/Commissioner_8_1_2.zip) |

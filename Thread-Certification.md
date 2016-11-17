@@ -93,8 +93,8 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.6.9 | Router | c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531745/Router_5_6_9.zip) | N/A
 5.7.1 | Router |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531746/Router_5_7_1.zip) | N/A
 5.8.2 | Router | ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589388/Router_5_8_2.zip) | N/A
-5.8.3 | Router |  ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589389/Router_5_8_3.zip) | N/A
-5.8.4 | Leader |  1f445ba   | V1.1 R29.0 | [Pass](https://github.com/openthread/openthread/files/577798/Leader_5_8_4.zip) | N/A
+5.8.3 | Router | ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589389/Router_5_8_3.zip) | N/A
+5.8.4 | Leader | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596658/Leader_5_8_4.zip) | N/A
 6.1.1 | ED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589324/ED_6_1_1.zip) | N/A
 6.1.1 | SED | ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589393/SED_6_1_1.zip) | N/A
 6.1.2 | ED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589325/ED_6_1_2.zip) | N/A
@@ -136,18 +136,18 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 7.1.4 | Router |  ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589391/Router_7_1_4.zip) | N/A
 7.1.5 | Router |   ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589392/Router_7_1_5.zip) | N/A
 7.1.8 | Router |  ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589394/Router_7_1_8.zip) | N/A
-8.1.1 | Commissioner | 9a425c1 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/479535/Commissioner_8_1_1.zip) |
-8.1.1 | Joiner | c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581179/Joiner_8_1_1.zip) |
-8.1.2 | Commissioner | c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581163/Commissioner_8_1_2.zip) |
-8.1.6 | Commissioner | 9a425c1 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/481741/Commissioner_8_1_6.zip) |
-8.1.6 | Joiner | 9a425c1 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/495122/Joiner_8_1_6.zip)  |
-8.2.1 | Commissioner | 9a425c1 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/484833/Commissioner_8_2_1.zip) |
-8.2.1 | Joiner Router| a6d2f19 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/506067/Joiner_Router_8_2_1.zip) |
-8.2.2 | Commissioner | 9a425c1 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/489830/Commissioner_8_2_2.zip) |
-8.2.2 | Joiner Router| a6d2f19 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/506069/Joiner_Router_8_2_2.zip) |
-8.2.5 | Commissioner | 9a425c1 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/486354/Commissioner_8_2_5.zip) |
-8.2.5 | Joiner Router| 9a425c1 | V1.1 R23.0 | [Pass](https://github.com/openthread/openthread/files/498309/Joiner_Router_8_2_5.zip) |
-8.3.1 | Commissioner | c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581167/Commissioner_8_3_1.zip) |
+8.1.1 | Commissioner | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596659/Commissioner_8_1_1.zip) |
+8.1.1 | Joiner | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596666/Joiner_8_1_1.zip) |
+8.1.2 | Commissioner | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596660/Commissioner_8_1_2.zip) |
+8.1.6 | Commissioner | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596661/Commissioner_8_1_6.zip) |
+8.1.6 | Joiner | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596667/Joiner_8_1_6.zip)  |
+8.2.1 | Commissioner | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596662/Commissioner_8_2_1.zip) |
+8.2.1 | Joiner Router| fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596668/Router_8_2_1.zip) |
+8.2.2 | Commissioner | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596665/Commissioner_8_2_2.zip) |
+8.2.2 | Joiner Router| fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596670/Router_8_2_2.zip) |
+8.2.5 | Commissioner | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596664/Commissioner_8_2_5.zip) |
+8.2.5 | Joiner Router| fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596669/Router_8_2_5.zip) |
+8.3.1 | Commissioner | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596663/Commissioner_8_3_1.zip) |
 8.3.1 | Leader | 6bbec68  | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/519253/Leader_8_3_1.zip) |
 9.2.1 | Leader | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500950/Leader_9_2_1.zip) |
 9.2.1 | Commissioner | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500954/Commissioner_9_2_1.zip) |
@@ -162,9 +162,9 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.6 | Router | 10f9204 | V1.1 R26 | Fail | [TESTPLAN-272](https://threadgroup.atlassian.net/browse/TESTPLAN-272)
 9.2.6 | SED | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/520883/SED_9_2_6.zip) | 
 9.2.6 | ED | ef4ebfa | V1.1 R20 |  [Pass](https://github.com/openthread/openthread/files/520862/ED_9_2_6.zip)| 
-9.2.7 | Leader   | 3ebef25  | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/520803/Leader_9_2_7.zip) |
-9.2.8 | Router |  a21db36  | V1.1 R28 | [Pass](https://github.com/openthread/openthread/files/555820/Router_9_2_8.zip) |
-9.2.8 | ED |  a21db36  | V1.1 R28 | [Pass](https://github.com/openthread/openthread/files/555821/ED_9_2_8.zip) |
+9.2.7 | Leader | 3ebef25 | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/520803/Leader_9_2_7.zip) |
+9.2.8 | Router | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596672/Router_9_2_8.zip) |
+9.2.8 | ED | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596671/ED_9_2_8.zip) |
 9.2.8 | SED |  dc6ad5b  | V1.1 R28 | [Pass](https://github.com/openthread/openthread/files/563698/SED_9_2_8.zip) | 
 9.2.9 | Leader |  f13a4f8  | V1.1 R29 | [Fail](https://github.com/openthread/openthread/files/561618/Leader_9_2_9.zip) | [DEV-1104](https://threadgroup.atlassian.net/browse/DEV-1104)
 9.2.9 | Router | 0254cde | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/585546/Router_9_2_9.zip) | 

@@ -17,7 +17,7 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 Thread Certification Test Plan (v1.1 Alpha 45, Nov 21, 2016)
 * Total Scenarios: 152
-  * Pass: 149
+  * Pass: 150
 
 * Core Network Features: 96
   * Pass: 95
@@ -28,8 +28,8 @@ Thread Certification Test Plan (v1.1 Alpha 45, Nov 21, 2016)
   * Fail: 0
 
 * Dataset and New Features: 43
-   * Pass: 41
-   * Fail: 2
+   * Pass: 42
+   * Fail: 1
 
 ## Thread Certification Harness Automation
 
@@ -167,8 +167,8 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.8 | Router | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596672/Router_9_2_8.zip) |
 9.2.8 | ED | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596671/ED_9_2_8.zip) |
 9.2.8 | SED |  dc6ad5b  | V1.1 R28 | [Pass](https://github.com/openthread/openthread/files/563698/SED_9_2_8.zip) | 
-9.2.9 | Leader |  f13a4f8  | V1.1 R29 | [Fail](https://github.com/openthread/openthread/files/561618/Leader_9_2_9.zip) | [DEV-1104](https://threadgroup.atlassian.net/browse/DEV-1104)
-9.2.9 | Router | 0254cde | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/585546/Router_9_2_9.zip) | 
+9.2.9 | Leader |  70255e9  | V1.1 R31 with updated script | [Pass](https://github.com/openthread/openthread/files/608436/Leader_9_2_9.zip) | [DEV-1104](https://threadgroup.atlassian.net/browse/DEV-1104)
+9.2.9 | Router | 70255e9 | V1.1 R31 with updated script | [Pass](https://github.com/openthread/openthread/files/608437/Router_9_2_9.zip) | 
 9.2.10 | Router | 2bc7921  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589101/Router_9_2_10.zip) |
 9.2.10 | ED | 2bc7921 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589102/ED_9_2_10.zip) |
 9.2.10 | SED | 2bc7921  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589103/SED_9_2_10.zip) |

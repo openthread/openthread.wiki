@@ -150,19 +150,19 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 8.2.5 | Joiner Router| fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596669/Router_8_2_5.zip) |
 8.3.1 | Commissioner | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596663/Commissioner_8_3_1.zip) |
 8.3.1 | Leader | 6bbec68  | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/519253/Leader_8_3_1.zip) |
-9.2.1 | Leader | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500950/Leader_9_2_1.zip) |
-9.2.1 | Commissioner | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500954/Commissioner_9_2_1.zip) |
-9.2.2 | Commissioner | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500956/Commissioner_9_2_2.zip)|
-9.2.2 | Leader | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/500951/Leader_9_2_2.zip) |
-9.2.3 | Commissioner | c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581162/Commissioner_9_2_3.zip) |
-9.2.3 | Leader | c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581191/Leader_9_2_3.zip) |
-9.2.4 | Commissioner | 85db896 | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/535770/Commissioner_9_2_4.zip) |
-9.2.4 | Leader | 0754ac7 | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/521177/Leader_9_2_4.zip) |
-9.2.5 | Leader | ef4ebfa  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/494495/Leader_9_2_5.zip) |
-9.2.6 | Leader  | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/520863/Leader_9_2_6.zip) | 
-9.2.6 | Router | 10f9204 | V1.1 R26 | Fail | [TESTPLAN-272](https://threadgroup.atlassian.net/browse/TESTPLAN-272)
-9.2.6 | SED | ef4ebfa | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/520883/SED_9_2_6.zip) | 
-9.2.6 | ED | ef4ebfa | V1.1 R20 |  [Pass](https://github.com/openthread/openthread/files/520862/ED_9_2_6.zip)| 
+9.2.1 | Leader | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609206/Leader_9_2_1.zip) |
+9.2.1 | Commissioner | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609207/commissioner_9_2_1.zip) |
+9.2.2 | Leader | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609211/Leader_9_2_2.zip) |
+9.2.2 | Commissioner | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609212/commissioner_9_2_2.zip)  |
+9.2.3 | Leader | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609214/Leader_9_2_3.zip) |
+9.2.3 | Commissioner | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609215/commissioner_9_2_3.zip) |
+9.2.4 | Leader | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609216/Leader_9_2_4.zip) |
+9.2.4 | Commissioner | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609217/commissioner_9_2_4.zip) |
+9.2.5 | Leader | 70255e9  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609219/Leader_9_2_5.zip) |
+9.2.6 | Leader | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609220/Leader_9_2_6.zip) |
+9.2.6 | Router | 70255e9 | V1.1 R31 | Fail | [TESTPLAN-272](https://threadgroup.atlassian.net/browse/TESTPLAN-272)
+9.2.6 | SED | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609222/SED_9_2_6.zip) | 
+9.2.6 | ED | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609223/ED_9_2_17.zip) | 
 9.2.7 | Leader | 3ebef25 | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/520803/Leader_9_2_7.zip) |
 9.2.8 | Router | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596672/Router_9_2_8.zip) |
 9.2.8 | ED | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596671/ED_9_2_8.zip) |
@@ -187,8 +187,8 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.14 | Commissioner | c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581164/Commissioner_9_2_14.zip) |
 9.2.15 | Router |  15008f0  | V1.1 R29 | [Pass](https://github.com/openthread/openthread/files/568597/Router_9_2_15.zip) |
 9.2.16 | Router |  15008f0  | V1.1 R29 | [Pass](https://github.com/openthread/openthread/files/568596/Router_9_2_16.zip) |
-9.2.17 | ED | 266232e | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/578648/ED_9_2_17.zip) | 
-9.2.17 | SED | 266232e  | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/578649/SED_9_2_17.zip) |
+9.2.17 | ED | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609223/ED_9_2_17.zip) | 
+9.2.17 | SED | 70255e9  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609224/SED_9_2_17.zip) |
 9.2.18 | Leader | [PR785](https://github.com/openthread/openthread/pull/785) | V1.1 R26| [Pass](https://github.com/openthread/openthread/files/526012/Leader_9_2_18.zip) |
 9.2.18 | Router | c4eff62 | V1.1 R30| [Pass](https://github.com/openthread/openthread/files/581210/Router_9_2_18.zip) |
 9.2.18 | ED | [PR785](https://github.com/openthread/openthread/pull/785) | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/526014/ED_9_2_18.zip) |

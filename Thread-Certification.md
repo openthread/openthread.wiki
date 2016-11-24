@@ -149,7 +149,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 8.2.5 | Commissioner | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596664/Commissioner_8_2_5.zip) |
 8.2.5 | Joiner Router| fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596669/Router_8_2_5.zip) |
 8.3.1 | Commissioner | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596663/Commissioner_8_3_1.zip) |
-8.3.1 | Leader | 6bbec68  | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/519253/Leader_8_3_1.zip) |
+8.3.1 | Leader | [PR#1010](https://github.com/openthread/openthread/pull/1010)  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/610743/Leader_8_3_1.zip) |
 9.2.1 | Leader | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609206/Leader_9_2_1.zip) |
 9.2.1 | Commissioner | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609207/commissioner_9_2_1.zip) |
 9.2.2 | Leader | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609211/Leader_9_2_2.zip) |

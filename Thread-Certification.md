@@ -48,7 +48,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.1.4 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589362/Router_5_1_4.zip) | N/A
 5.1.5 | Leader |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589342/Leader_5_1_5.zip) | N/A
 5.1.6 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589363/Router_5_1_6.zip) | N/A
-5.1.7 | Router |   c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531728/Router_5_1_7.zip) | Large Scale
+5.1.7 | Router |   5e61cc2 | V1.1 Beta v1.0 | [Pass](https://github.com/openthread/openthread/files/610750/Router_5_1_7.zip) | Large Scale
 5.1.8 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589367/Router_5_1_8.zip) | N/A
 5.1.9 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589366/Router_5_1_9.zip) | N/A
 5.1.10 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589365/Router_5_1_10.zip) | N/A

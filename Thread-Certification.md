@@ -61,7 +61,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.2.4 | REED |   75e7882 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531678/REED_5_2_4.zip) | Large Scale
 5.2.5 | REED |   9de7f12 | V1.1 Beta v1.0 | [Pass](https://github.com/openthread/openthread/files/602539/REED_5_2_5.zip) | Large Scale
 5.2.6 | Router |  c12c95f | V1.1 Beta v1.0 | [Pass](https://github.com/openthread/openthread/files/608300/Router_5_2_6.zip) | Large Scale
-5.2.7 | REED   |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531722/REED_5_2_7.zip)   |  Large Scale
+5.2.7 | REED   |  5e61cc2 | V1.1 Beta v1.0 | [Pass](https://github.com/openthread/openthread/files/610930/REED_5_2_7.zip)   |  Large Scale
 5.3.1 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589372/Router_5_2_1.zip) | N/A
 5.3.2 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531680/Router_5_3_2.zip) | N/A
 5.3.3 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531682/Router_5_3_3.zip) | N/A

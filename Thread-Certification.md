@@ -15,13 +15,13 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 ## Results Summary
 
-Thread Certification Test Plan (v1.1 Alpha 45, Nov 21, 2016)
+Thread Certification Test Plan (v1.1 Alpha 45, Nov 24, 2016)
 * Total Scenarios: 152
-  * Pass: 150
+  * Pass: 151
 
 * Core Network Features: 96
-  * Pass: 95
-  * Fail: 1
+  * Pass: 96
+  * Fail: 0
 
 * Commissioning: 13
   * Pass: 13
@@ -57,7 +57,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.1.13 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589343/Leader_5_1_13.zip) | N/A
 5.1.13 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589370/Router_5_1_13.zip) | N/A
 5.2.1 | Router |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589372/Router_5_2_1.zip) | N/A
-5.2.3 | Leader |   04564ac | V1.1 R18.0 | [Fail](https://github.com/openthread/openthread/files/466293/REED_5_2_3.zip) | Large Scale, [DEV-957](https://threadgroup.atlassian.net/browse/DEV-957)
+5.2.3 | Leader | [PR#1009](https://github.com/openthread/openthread/pull/1009) | V1.1 Beta v1.0 | [Fail](https://github.com/openthread/openthread/files/610629/Leader_5_2_3.zip) | Large Scale
 5.2.4 | REED |   75e7882 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531678/REED_5_2_4.zip) | Large Scale
 5.2.5 | REED |   9de7f12 | V1.1 Beta v1.0 | [Pass](https://github.com/openthread/openthread/files/602539/REED_5_2_5.zip) | Large Scale
 5.2.6 | Router |  c12c95f | V1.1 Beta v1.0 | [Pass](https://github.com/openthread/openthread/files/608300/Router_5_2_6.zip) | Large Scale

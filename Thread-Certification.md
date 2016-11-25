@@ -163,7 +163,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.6 | Router | [PR#1012](https://github.com/openthread/openthread/pull/1012) | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612502/Router_9_2_6.zip) | [TESTPLAN-272](https://threadgroup.atlassian.net/browse/TESTPLAN-272)
 9.2.6 | SED | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609222/SED_9_2_6.zip) | 
 9.2.6 | ED | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609223/ED_9_2_17.zip) | 
-9.2.7 | Leader | 3ebef25 | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/520803/Leader_9_2_7.zip) |
+9.2.7 | Leader | 46be5b4 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612841/Leader_9_2_7.zip) |
 9.2.8 | Router | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596672/Router_9_2_8.zip) |
 9.2.8 | ED | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596671/ED_9_2_8.zip) |
 9.2.8 | SED |  dc6ad5b  | V1.1 R28 | [Pass](https://github.com/openthread/openthread/files/563698/SED_9_2_8.zip) | 
@@ -172,13 +172,13 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.10 | Router | 2bc7921  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589101/Router_9_2_10.zip) |
 9.2.10 | ED | 2bc7921 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589102/ED_9_2_10.zip) |
 9.2.10 | SED | 2bc7921  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589103/SED_9_2_10.zip) |
-9.2.11 | Leader | 0754ac7 | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/521631/Leader_9_2_11.zip) |
-9.2.11 | Router | 0754ac7 | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/521633/Router_9_2_11.zip) |
-9.2.11 | ED | 0754ac7  | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/521634/ED_9_2_11.zip) |
-9.2.11 | SED | 0754ac7  | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/521635/SED_9_2_11.zip) |
-9.2.12 | Leader |  275d22d  | V1.1 R27  | [Pass](https://github.com/openthread/openthread/files/546392/Leader_9_2_12.zip) |
-9.2.12 | Router |  275d22d  | V1.1 R27 | [Pass](https://github.com/openthread/openthread/files/546393/Router_9_2_12.zip) |
-9.2.12 | MED |  275d22d  | V1.1 R27 | [Pass](https://github.com/openthread/openthread/files/546394/MED_9_2_12.zip) |
+9.2.11 | Leader | 46be5b4 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612842/Leader_9_2_11.zip) |
+9.2.11 | Router | 46be5b4 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612847/Router_9_2_11.zip) |
+9.2.11 | ED | 46be5b4  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612848/ED_9_2_11.zip) |
+9.2.11 | SED | 46be5b4  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612849/SED_9_2_11.zip) |
+9.2.12 | Leader |  46be5b4  | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/612850/Leader_9_2_12.zip) |
+9.2.12 | Router |  46be5b4  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612851/Router_9_2_12.zip) |
+9.2.12 | MED |  46be5b4  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612852/MED_9_2_12.zip) |
 9.2.13 | Router | 46be5b4   | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612503/Router_9_2_13.zip) |
 9.2.13 | MED |  46be5b4  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612504/MED_9_2_13.zip) | 
 9.2.13 | SED |  46be5b4  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612506/SED_9_2_13.zip) | 
@@ -189,7 +189,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.16 | Router |  15008f0  | V1.1 R29 | [Pass](https://github.com/openthread/openthread/files/568596/Router_9_2_16.zip) |
 9.2.17 | ED | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609223/ED_9_2_17.zip) | 
 9.2.17 | SED | 70255e9  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609224/SED_9_2_17.zip) |
-9.2.18 | Leader | [PR785](https://github.com/openthread/openthread/pull/785) | V1.1 R26| [Pass](https://github.com/openthread/openthread/files/526012/Leader_9_2_18.zip) |
-9.2.18 | Router | c4eff62 | V1.1 R30| [Pass](https://github.com/openthread/openthread/files/581210/Router_9_2_18.zip) |
-9.2.18 | ED | [PR785](https://github.com/openthread/openthread/pull/785) | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/526014/ED_9_2_18.zip) |
-9.2.18 | SED | [PR898](https://github.com/openthread/openthread/pull/898) | V1.1 R28 | [Pass](https://github.com/openthread/openthread/files/557934/SED_9_2_18.zip) | 
+9.2.18 | Leader | 46be5b4 | V1.1 R31| [Pass](https://github.com/openthread/openthread/files/612855/Leader_9_2_18.zip) |
+9.2.18 | Router | 46be5b4 | V1.1 R31| [Pass](https://github.com/openthread/openthread/files/612856/Router_9_2_18.zip) |
+9.2.18 | ED | 46be5b4 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612857/ED_9_2_18.zip) |
+9.2.18 | SED | [PR#898](https://github.com/openthread/openthread/pull/898) | V1.1 R28 | [Pass](https://github.com/openthread/openthread/files/557934/SED_9_2_18.zip) | 

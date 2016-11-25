@@ -17,7 +17,7 @@ Achieving Thread Certification is a primary goal of the OpenThread project, as i
 
 Thread Certification Test Plan (v1.1 Alpha 45, Nov 24, 2016)
 * Total Scenarios: 152
-  * Pass: 151
+  * Pass: 152
 
 * Core Network Features: 96
   * Pass: 96
@@ -28,8 +28,8 @@ Thread Certification Test Plan (v1.1 Alpha 45, Nov 24, 2016)
   * Fail: 0
 
 * Dataset and New Features: 43
-   * Pass: 42
-   * Fail: 1
+   * Pass: 43
+   * Fail: 0
 
 ## Thread Certification Harness Automation
 
@@ -160,7 +160,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.4 | Commissioner | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609217/commissioner_9_2_4.zip) |
 9.2.5 | Leader | 70255e9  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609219/Leader_9_2_5.zip) |
 9.2.6 | Leader | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609220/Leader_9_2_6.zip) |
-9.2.6 | Router | 70255e9 | V1.1 R31 | Fail | [TESTPLAN-272](https://threadgroup.atlassian.net/browse/TESTPLAN-272)
+9.2.6 | Router | [PR#1012](https://github.com/openthread/openthread/pull/1012) | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612502/Router_9_2_6.zip) | [TESTPLAN-272](https://threadgroup.atlassian.net/browse/TESTPLAN-272)
 9.2.6 | SED | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609222/SED_9_2_6.zip) | 
 9.2.6 | ED | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609223/ED_9_2_17.zip) | 
 9.2.7 | Leader | 3ebef25 | V1.1 R26 | [Pass](https://github.com/openthread/openthread/files/520803/Leader_9_2_7.zip) |
@@ -179,12 +179,12 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.12 | Leader |  275d22d  | V1.1 R27  | [Pass](https://github.com/openthread/openthread/files/546392/Leader_9_2_12.zip) |
 9.2.12 | Router |  275d22d  | V1.1 R27 | [Pass](https://github.com/openthread/openthread/files/546393/Router_9_2_12.zip) |
 9.2.12 | MED |  275d22d  | V1.1 R27 | [Pass](https://github.com/openthread/openthread/files/546394/MED_9_2_12.zip) |
-9.2.13 | Router | b851e92   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495145/Router_9_2_13.zip) |
-9.2.13 | MED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495144/MED_9_2_13.zip) | 
-9.2.13 | SED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495147/SED_9_2_13.zip) | 
-9.2.13 | FED |  b851e92  | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/495143/FED_9_2_13.zip) | 
-9.2.14 | Router | 537f0fd   | V1.1 R20 | [Pass](https://github.com/openthread/openthread/files/501155/Router_9_2_14.zip) |
-9.2.14 | Commissioner | c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581164/Commissioner_9_2_14.zip) |
+9.2.13 | Router | 46be5b4   | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612503/Router_9_2_13.zip) |
+9.2.13 | MED |  46be5b4  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612504/MED_9_2_13.zip) | 
+9.2.13 | SED |  46be5b4  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612506/SED_9_2_13.zip) | 
+9.2.13 | FED |  46be5b4  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612505/FED_9_2_13.zip) | 
+9.2.14 | Router | 46be5b4   | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612507/Router_9_2_14.zip) |
+9.2.14 | Commissioner | 46be5b4 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612508/commissioner_9_2_14.zip) |
 9.2.15 | Router |  15008f0  | V1.1 R29 | [Pass](https://github.com/openthread/openthread/files/568597/Router_9_2_15.zip) |
 9.2.16 | Router |  15008f0  | V1.1 R29 | [Pass](https://github.com/openthread/openthread/files/568596/Router_9_2_16.zip) |
 9.2.17 | ED | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609223/ED_9_2_17.zip) | 

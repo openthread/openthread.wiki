@@ -5,7 +5,7 @@ Auditing current docs.
 * [LICENSE](https://github.com/openthread/openthread/blob/master/LICENSE)
 * [NOTICE](https://github.com/openthread/openthread/blob/master/NOTICE)
 * [Generated API reference](https://openthread.github.io/openthread/)
-* [doc/draft-spinel-protocol.txt](draft-spinel-protocol.txt)
+* [doc/draft-spinel-protocol.txt](https://github.com/openthread/openthread/blob/master/doc/draft-spinel-protocol.txt)
 * [examples/apps/cli/OpenThread CLI Example](https://github.com/openthread/openthread/tree/master/examples/apps/cli)
 * [examples/drivers/windows/OpenThread on Windows](https://github.com/openthread/openthread/tree/master/examples/drivers/windows)
 * [examples/platforms/cc2538/OpenThread on CC2538 Example](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2538)

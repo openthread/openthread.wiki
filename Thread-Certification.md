@@ -185,8 +185,8 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.13 | FED |  46be5b4  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612505/FED_9_2_13.zip) | 
 9.2.14 | Router | 46be5b4   | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612507/Router_9_2_14.zip) |
 9.2.14 | Commissioner | 46be5b4 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612508/commissioner_9_2_14.zip) |
-9.2.15 | Router |  15008f0  | V1.1 R29 | [Pass](https://github.com/openthread/openthread/files/568597/Router_9_2_15.zip) |
-9.2.16 | Router |  15008f0  | V1.1 R29 | [Pass](https://github.com/openthread/openthread/files/568596/Router_9_2_16.zip) |
+9.2.15 | Router |  ac26b87  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/618047/Router_9_2_15.zip) |
+9.2.16 | Router |  15008f0  | V1.1 R29 | [Pass](https://github.com/openthread/openthread/files/568596/Router_9_2_16.zip) | [TESTPLAN-300](https://threadgroup.atlassian.net/browse/TESTPLAN-300)
 9.2.17 | ED | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609223/ED_9_2_17.zip) | 
 9.2.17 | SED | 70255e9  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609224/SED_9_2_17.zip) |
 9.2.18 | Leader | 46be5b4 | V1.1 R31| [Pass](https://github.com/openthread/openthread/files/612855/Leader_9_2_18.zip) |

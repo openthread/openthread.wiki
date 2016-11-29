@@ -192,4 +192,4 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.18 | Leader | 46be5b4 | V1.1 R31| [Pass](https://github.com/openthread/openthread/files/612855/Leader_9_2_18.zip) |
 9.2.18 | Router | 46be5b4 | V1.1 R31| [Pass](https://github.com/openthread/openthread/files/612856/Router_9_2_18.zip) |
 9.2.18 | ED | 46be5b4 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612857/ED_9_2_18.zip) |
-9.2.18 | SED | [PR#898](https://github.com/openthread/openthread/pull/898) | V1.1 R28 | [Pass](https://github.com/openthread/openthread/files/557934/SED_9_2_18.zip) | 
+9.2.18 | SED | c2598bf | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/618528/SED_9_2_18.zip) | 

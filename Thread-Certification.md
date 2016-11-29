@@ -160,7 +160,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.4 | Commissioner | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609217/commissioner_9_2_4.zip) |
 9.2.5 | Leader | 70255e9  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609219/Leader_9_2_5.zip) |
 9.2.6 | Leader | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609220/Leader_9_2_6.zip) |
-9.2.6 | Router | [PR#1012](https://github.com/openthread/openthread/pull/1012) | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612502/Router_9_2_6.zip) | [TESTPLAN-272](https://threadgroup.atlassian.net/browse/TESTPLAN-272)
+9.2.6 | Router | c2598bf | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/618205/Router_9_2_6.zip) | 
 9.2.6 | SED | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609222/SED_9_2_6.zip) | 
 9.2.6 | ED | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609223/ED_9_2_17.zip) | 
 9.2.7 | Leader | 46be5b4 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612841/Leader_9_2_7.zip) |

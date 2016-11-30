@@ -115,7 +115,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 6.2.2 | SED |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589401/SED_6_2_2.zip) | N/A
 6.3.1 | ED |    ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589332/ED_6_3_1.zip) | N/A
 6.3.1 | SED |    ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589402/SED_6_3_1.zip) | N/A
-6.3.2 | MED |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531723/MED_6_3_2.zip) |  RF shield
+6.3.2 | MED |  c2598bf | V1.1 Beta v1.0 | [Pass](https://github.com/openthread/openthread/files/620787/MED_6_3_2.zip) |  RF shield
 6.3.2 | SED |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589403/SED_6_3_2.zip) |  N/A
 6.4.1 | ED |  ca04d4e | V1.1 R31| [Pass](https://github.com/openthread/openthread/files/589335/ED_6_4_1.zip) | N/A
 6.4.1 | SED | ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589404/SED_6_4_1.zip) | N/A

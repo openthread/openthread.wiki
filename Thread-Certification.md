@@ -164,9 +164,9 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.6 | SED | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609222/SED_9_2_6.zip) | 
 9.2.6 | ED | 70255e9 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/609223/ED_9_2_17.zip) | 
 9.2.7 | Leader | 46be5b4 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612841/Leader_9_2_7.zip) |
-9.2.8 | Router | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596672/Router_9_2_8.zip) |
+9.2.8 | Router | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596672/Router_9_2_8.zip) | 
 9.2.8 | ED | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596671/ED_9_2_8.zip) |
-9.2.8 | SED |  dc6ad5b  | V1.1 R28 | [Pass](https://github.com/openthread/openthread/files/563698/SED_9_2_8.zip) | 
+9.2.8 | SED |  dc6ad5b  | V1.1 R28 | [Pass](https://github.com/openthread/openthread/files/563698/SED_9_2_8.zip) | [TESTPLAN-299](https://threadgroup.atlassian.net/browse/TESTPLAN-299) 
 9.2.9 | Leader |  70255e9  | V1.1 R31 | Fail | [DEV-1104](https://threadgroup.atlassian.net/browse/DEV-1104) Verify with new release
 9.2.9 | Router | 70255e9 | V1.1 R31 | Fail | Verify with new release
 9.2.10 | Router | 2bc7921  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589101/Router_9_2_10.zip) |

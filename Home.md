@@ -23,6 +23,7 @@ OpenThread is known to run on the following platforms:
 * [Zolertia RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote)
 * [Atmel SAM R21 Xplained Pro Evaluation Kit](http://www.atmel.com/tools/ATSAMR21-XPRO.aspx)
 * [POSIX emulation](https://github.com/openthread/openthread/tree/master/examples/platforms/posix)
+* [Windows 10](https://github.com/openthread/openthread/wiki/OpenThread-on%C2%A0Windows)
 
 View the [[platforms page|Platforms]] for more information.
 

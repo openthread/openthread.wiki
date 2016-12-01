@@ -42,7 +42,7 @@ This miniport driver `ottmp.sys` binds to serial devices on the machine and expo
 devcon.exe restart *ottmp*
 ```
 
-# Command Line Tool (otCli.exe)
+# Command Line Tool Usage
 
 The command line tool `otCli.exe` exposes many of the APIs in `otApi.dll` via the command line. It is included with the same release binaries downloaded above. See the [CLI example README](https://github.com/openthread/openthread/blob/master/examples/apps/cli/README.md) for more details.
 

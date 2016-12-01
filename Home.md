@@ -1,7 +1,7 @@
 - [What is OpenThread?](#what-is-openthread-)
 - [IEEE 802.15.4 Platforms](#ieee-802154-platforms)
 - [Unix-like Operating System Support](#unix-like-operating-system-support)
-- [Windows 10 Operating System Support](#windows-10-operating-system-support)
+- [Windows 10 Operating System Support](#windows-10-operatingsystemsupport)
 - [OpenThread at Google I/O](#openthread-at-google-i-o)
 
 ## What is OpenThread?

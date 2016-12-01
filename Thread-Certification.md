@@ -92,7 +92,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.6.6 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589355/Leader_5_6_6.zip) | [DEV-1019](https://threadgroup.atlassian.net/browse/DEV-1019)
 5.6.7 | REED |   75e7882 | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531679/REED_5_6_7.zip) | Large Scale, RF shield
 5.6.9 | Router | c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531745/Router_5_6_9.zip) | N/A
-5.7.1 | Router |  c28042c | V1.1 R26.0 | [Pass](https://github.com/openthread/openthread/files/531746/Router_5_7_1.zip) | N/A
+5.7.1 | Router |  [PR1030](https://github.com/openthread/openthread/pull/1030)  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/624187/Router_5_7_1.zip) | N/A
 5.8.2 | Router | ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589388/Router_5_8_2.zip) | N/A
 5.8.3 | Router | ca04d4e | V1.1 R31  | [Pass](https://github.com/openthread/openthread/files/589389/Router_5_8_3.zip) | N/A
 5.8.4 | Leader | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596658/Leader_5_8_4.zip) | N/A

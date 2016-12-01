@@ -1,0 +1,51 @@
+# Installation
+
+* **Note 1:** Since none of the binaries below are production signed; you will need to enable test signing on the machine:
+
+```
+bcdedit /set testsigning on
+```
+
+* Since most of these drivers are still under development, it is recommended to have a kernel debugger configured for the test machine.
+
+* **Note 2:** All these binaries require at least Windows 10.
+
+## otlwf.sys & otapi.dll
+
+This filter driver `otlwf.sys` exposes the IOCTL interface that `otapi.dll` uses and houses the bulk of the actual Thread logic. `otapi.dll` exposes the C interface for user mode applications to use to control the Thread interfaces.
+
+* Download the latest binaries ([x86](https://ci.appveyor.com/api/projects/nibanks/openthread/artifacts/release.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+x86), [x64](https://ci.appveyor.com/api/projects/nibanks/openthread/artifacts/release.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+x64), [arm](https://ci.appveyor.com/api/projects/nibanks/openthread/artifacts/release.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+arm)).
+
+* Extract the files to a temporary location.
+
+* Open an admin command prompt in the temporary location.
+
+* Run the `install_otlwf.cmd` file.
+
+* On **non-IoT platforms**, install the [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+
+* **Note:** A reboot is required, but can be done after all installation is complete.
+
+## ottmp.sys (Miniport for Serial Devices)
+
+This miniport driver `ottmp.sys` binds to serial devices on the machine and exposes them to `otlwf.sys`. It is only needed if you are connecting to an actual device (such as the TI CC2538 device).
+
+* Open an admin command prompt (same location as above).
+
+* Run the `install_ottmp.cmd` file.
+
+* **Note:** A reboot is required, but can be done after all installation is complete.
+
+* After the test machine boots, and the serial device is connected, you must manually restart the miniport so that it can find the serial device. **Note:** this will have to be done for every reboot:
+
+```
+devcon.exe restart *ottmp*
+```
+
+# Command Line Tool (otCli.exe)
+
+The command line tool `otCli.exe` exposes many of the APIs in `otApi.dll` via the command line. It is included with the same release binaries downloaded above. See the [CLI example README](https://github.com/openthread/openthread/blob/master/examples/apps/cli/README.md) for more details.
+
+# Sample Universal App
+
+The latest build of the sample universal app can be downloaded from ([x86](https://ci.appveyor.com/api/projects/nibanks/openthread/artifacts/build/bin/app.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+x86), [x64](https://ci.appveyor.com/api/projects/nibanks/openthread/artifacts/build/bin/app.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+x64), [arm](https://ci.appveyor.com/api/projects/nibanks/openthread/artifacts/build/bin/app.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+arm)).

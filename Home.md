@@ -23,13 +23,16 @@ OpenThread is known to run on the following platforms:
 * [Zolertia RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote)
 * [Atmel SAM R21 Xplained Pro Evaluation Kit](http://www.atmel.com/tools/ATSAMR21-XPRO.aspx)
 * [POSIX emulation](https://github.com/openthread/openthread/tree/master/examples/platforms/posix)
-* [Windows 10](https://github.com/openthread/openthread/wiki/OpenThread-on%C2%A0Windows)
 
 View the [[platforms page|Platforms]] for more information.
 
 ## Unix-like Operating System Support
 
 [wpantund](https://github.com/openthread/wpantund) is a user-space network interface driver/daemon that provides a native IPv6 network interface to a low-power wireless Network Co-Processor (or NCP).  It was written and developed by Nest Labs to make supporting [Thread](http://www.threadgroup.org/) connectivity on Unix-like operating systems more straightforward.
+
+## Windows 10 Operating System Support
+
+OpenThread defines the universal drivers necessary for Windows 10 to interface with devices running OpenThread. See more details on [OpenThread on Windows](https://github.com/openthread/openthread/wiki/OpenThread-on%C2%A0Windows).
 
 ## OpenThread at Google I/O
 

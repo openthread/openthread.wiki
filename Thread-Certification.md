@@ -66,7 +66,7 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 5.3.2 | Router |   8bb3d4d | V1.1 R20.0 | [Pass](https://github.com/openthread/openthread/files/531680/Router_5_3_2.zip) | N/A
 5.3.3 | Router |   ac26b87 | V1.1 Beta v1.0 | [Pass](https://github.com/openthread/openthread/files/612739/Router_5_3_3.zip) | N/A
 5.3.4 | Router |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589375/Router_5_3_4.zip) | N/A
-5.3.5 | Router |  c4eff62 | V1.1 R30 | [Pass](https://github.com/openthread/openthread/files/581204/Router_5_3_5.zip) | N/A
+5.3.5 | Router |  [PR1034](https://github.com/openthread/openthread/pull/1034)  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/626801/Router_5_3_5.zip) | N/A
 5.3.6 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589344/Leader_5_3_6.zip) | [DEV-1019](https://threadgroup.atlassian.net/browse/DEV-1019)
 5.3.7 | Leader |  ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589346/Leader_5_3_7.zip) | N/A
 5.3.8 | Leader |   ca04d4e | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589347/Leader_5_3_8.zip) | 

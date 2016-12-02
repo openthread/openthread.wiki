@@ -17,19 +17,19 @@ More Information:
 * [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2538)
 * [Product Page](http://www.ti.com/tool/cc2538dk)
 
-### POSIX Emulation
-
-OpenThread includes example platform drivers that allow emulating OpenThread devices using POSIX processes.
-
-More Information:
-* [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/posix)
-
 ### Windows 10
 
 OpenThread includes Windows 10 drivers necessary for interfacing with UART NCP devices (such as the TI CC2538).
 
 More Information:
 * [OpenThread on Windows](https://github.com/openthread/openthread/wiki/OpenThread-on%C2%A0Windows)
+
+### POSIX Emulation
+
+OpenThread includes example platform drivers that allow emulating OpenThread devices using POSIX processes.
+
+More Information:
+* [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/posix)
 
 # Known Community Projects
 

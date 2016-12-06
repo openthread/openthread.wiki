@@ -1,7 +1,17 @@
 - [Overview](#overview)
-    + [OpenThread overview](#openthread-overview)
 - [Guides](#guides)
-    + [Contributing](#contributing)
+    + [Platforms](#platforms)
+    + [Test automation](#test-automation)
+    + [Certification](#certification)
+    + [Legal](#legal)
+    + [Internet draft](#internet-draft)
+- [Reference](#reference)
+    + [API](#api)
+    + [CLI](#cli)
+    + [Diagnostics](#diagnostics)
+- [Samples](#samples)
+    + [Third party](#third-party)
+    + [Test tools](#test-tools)
 
 ## Overview
 
@@ -10,7 +20,7 @@
 ## Guides
 
 * [Contributing](https://github.com/openthread/openthread/blob/master/CONTRIBUTING.md)
-* [CLI Example](https://github.com/openthread/openthread/tree/master/examples/apps/cli)
+* [CLI example](https://github.com/openthread/openthread/tree/master/examples/apps/cli)
 
 #### Platforms
 
@@ -40,6 +50,8 @@
 
 ## Reference
 
+#### API
+
 * [API reference](https://openthread.github.io/openthread/)
 
 #### CLI
@@ -52,6 +64,8 @@
 * [Diagnostics reference] (https://github.com/openthread/openthread/tree/master/src/diag)
 
 ## Samples
+
+#### Third party
 
 * [Third-party Nest Labs build - GNU Autotools](https://github.com/openthread/openthread/tree/master/third_party/nlbuild-autotools/repo)
 

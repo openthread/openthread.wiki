@@ -1,5 +1,10 @@
 Auditing current docs.
 
+## Overview
+## Guides
+## Reference
+## Samples
+
 * [README.md](https://github.com/openthread/openthread)
 * [CONTRIBUTING.md](https://github.com/openthread/openthread/blob/master/CONTRIBUTING.md)
 * [LICENSE](https://github.com/openthread/openthread/blob/master/LICENSE)

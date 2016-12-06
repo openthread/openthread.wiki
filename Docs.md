@@ -9,6 +9,7 @@
     + [API](#api)
     + [CLI](#cli)
     + [Diagnostics](#diagnostics)
+    + [Wpantund](#wpantund)
 - [Samples](#samples)
     + [Third party](#third-party)
     + [Test tools](#test-tools)
@@ -61,7 +62,10 @@
 
 #### Diagnostics
 
-* [Diagnostics reference] (https://github.com/openthread/openthread/tree/master/src/diag)
+* [Diagnostics reference](https://github.com/openthread/openthread/tree/master/src/diag)
+
+#### Wpantund
+* [Wpantund docs](https://github.com/openthread/openthread/wiki/Docs-(wpantund))
 
 ## Samples
 

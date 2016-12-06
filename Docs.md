@@ -72,17 +72,5 @@
 #### Test tools
 
 * [Harness automation tool](https://github.com/openthread/openthread/tree/master/tools/harness-automation)
-* [Harness THCI](https://github.com/openthread/openthread/tree/master/tools/harness-thci)
+* [Thread host controller interface](https://github.com/openthread/openthread/tree/master/tools/harness-thci)
 * [SPI/HDLC adaptor](https://github.com/openthread/openthread/tree/master/tools/spi-hdlc-adapter)
-
-## wpantund
-* [README.md](https://github.com/openthread/wpantund)
-* [CHANGELOG](https://github.com/openthread/wpantund/blob/master/CHANGELOG)
-* [CONTRIBUTING.md](https://github.com/openthread/wpantund/blob/master/CONTRIBUTING.md)
-* [HACKING.md](https://github.com/openthread/wpantund/blob/master/HACKING.md)
-* [INSTALL.md](https://github.com/openthread/wpantund/blob/master/INSTALL.md)
-* [LICENSE](https://github.com/openthread/wpantund/blob/master/LICENSE)
-* [TODO.md](https://github.com/openthread/wpantund/blob/master/TODO.md)
-* [doc/wpan-dbus-protocol.md](https://github.com/openthread/wpantund/blob/master/doc/wpan-dbus-protocol.md#wpantund-dbus-protocol-v1)
-* [wiki/home](https://github.com/openthread/wpantund/wiki)
-* [wiki/OpenThread-Simulator-Tutorial](https://github.com/openthread/wpantund/wiki/OpenThread-Simulator-Tutorial)

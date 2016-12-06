@@ -1,4 +1,7 @@
-Auditing current docs.
+- [Overview](#overview)
+    + [OpenThread overview](#openthread-overview)
+- [Guides](#guides)
+    + [Contributing](#contributing)
 
 ## Overview
 

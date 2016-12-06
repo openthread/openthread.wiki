@@ -29,7 +29,7 @@ Auditing current docs.
 ## Reference
 
 * [Generated API reference](https://openthread.github.io/openthread/)
-* [src/diag/OpenThread Diagnostics Module Reference (https://github.com/openthread/openthread/tree/master/src/diag)
+* [src/diag/OpenThread Diagnostics Module Reference] (https://github.com/openthread/openthread/tree/master/src/diag)
 
 ### CLI references
 

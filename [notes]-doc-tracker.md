@@ -17,12 +17,12 @@ Auditing current docs.
 * [wiki/Platforms](https://github.com/openthread/openthread/wiki/Platforms)
 * [wiki/Thread-Certification](https://github.com/openthread/openthread/wiki/Thread-Certification)
 
-### Legal
+#### Legal
 
 * [LICENSE](https://github.com/openthread/openthread/blob/master/LICENSE)
 * [NOTICE](https://github.com/openthread/openthread/blob/master/NOTICE)
 
-### Internet draft
+#### Internet draft
 
 * [doc/draft-spinel-protocol.txt](https://github.com/openthread/openthread/blob/master/doc/draft-spinel-protocol.txt)
 
@@ -31,7 +31,7 @@ Auditing current docs.
 * [Generated API reference](https://openthread.github.io/openthread/)
 * [src/diag/OpenThread Diagnostics Module Reference] (https://github.com/openthread/openthread/tree/master/src/diag)
 
-### CLI references
+#### CLI references
 
 * [src/cli/OpenThread CLI Reference](https://github.com/openthread/openthread/tree/master/src/cli)
 * [tools/spinel-cli/Spinel CLI Reference](https://github.com/openthread/openthread/tree/master/tools/spinel-cli)
@@ -40,7 +40,7 @@ Auditing current docs.
 
 * [third_party/nlbuild-autotools/repo/Nest Labs Build - GNU Autotools](https://github.com/openthread/openthread/tree/master/third_party/nlbuild-autotools/repo)
 
-### Tools
+#### Tools
 
 * [tools/harness-automation/Harness Automation Tool](https://github.com/openthread/openthread/tree/master/tools/harness-automation)
 * [tools/harness-thci/OpenThread THCI](https://github.com/openthread/openthread/tree/master/tools/harness-thci)

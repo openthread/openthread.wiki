@@ -3,7 +3,6 @@
     + [Platforms](#platforms)
     + [Test automation](#test-automation)
     + [Certification](#certification)
-    + [Legal](#legal)
     + [Internet draft](#internet-draft)
 - [Reference](#reference)
     + [API](#api)
@@ -39,11 +38,6 @@
 
 * [Thread certification](https://github.com/openthread/openthread/wiki/Thread-Certification)
 * [Certification automation setup](https://github.com/openthread/openthread/wiki/Certification-Automation-Setup)
-
-#### Legal
-
-* [License](https://github.com/openthread/openthread/blob/master/LICENSE)
-* [Notice](https://github.com/openthread/openthread/blob/master/NOTICE)
 
 #### Internet draft
 

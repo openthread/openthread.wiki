@@ -1,6 +1,7 @@
 # OpenThread on &lt;Your-Platform&gt; Example
 
-_Explain what this example is for and why you would want to use it. Provide context link._
+_Describe what this example shows._
+_Link to your SoC product page._
 
 ## Prerequisites
 

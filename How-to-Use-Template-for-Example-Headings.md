@@ -3,6 +3,9 @@
 _Describe what this example shows._
 _Link to your SoC product page._
 
+## Overview (optional)
+_This section might include an architectural diagram, a list of components, terms/definitions._
+
 ## Prerequisites
 
 _* Toolchain download link_ <br/>
@@ -11,13 +14,13 @@ _* Before you begin2_ <br/>
 
 ## Setup
 
-_Provide build example(s)._
+_Build example(s)._
 
 ## Simple task1
+_Flash binaries_
 
 ## Simple task2
-
-## Simple task3
+_Interact_
 
 ## Next steps
 

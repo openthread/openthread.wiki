@@ -1,4 +1,4 @@
-# OpenThread on <your-platform> Example
+# OpenThread on &lt;Your-Platform&gt; Example
 
 ## Prerequisites
 

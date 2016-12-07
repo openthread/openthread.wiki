@@ -3,7 +3,7 @@
 _Describe what this example shows._
 _Link to your SoC product page._
 
-## Overview (optional)
+## Overview _(optional)_
 _This section might include an architectural diagram, a list of components, terms/definitions._
 
 ## Prerequisites

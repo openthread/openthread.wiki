@@ -1,5 +1,7 @@
 # OpenThread on &lt;Your-Platform&gt; Example
 
+## Overview (optional)
+
 ## Prerequisites
 
 ## Setup

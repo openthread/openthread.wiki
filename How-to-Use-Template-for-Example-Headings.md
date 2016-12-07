@@ -11,6 +11,8 @@ _* Before you begin2_ <br/>
 
 ## Setup
 
+_Provide build example(s)._
+
 ## Simple task1
 
 ## Simple task2
@@ -18,3 +20,5 @@ _* Before you begin2_ <br/>
 ## Simple task3
 
 ## Next steps
+
+_Explain what to do next and/or provide link(s) to possible next steps._

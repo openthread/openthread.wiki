@@ -4,9 +4,9 @@ _Explain what this example is for and why you would want to use it. Provide cont
 
 ## Prerequisites
 
-_* Toolchain download link
-* Before you begin1
-* Before you begin2_
+_* Toolchain download link_
+_* Before you begin1_
+_* Before you begin2_
 
 ## Setup
 

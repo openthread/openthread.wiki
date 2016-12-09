@@ -1,17 +1,17 @@
 - [Overview](#overview)
-- [Guides](#guides)
     + [Platforms](#platforms)
+- [Guides](#guides)
+    + [Get started](#get-started)
+    + [Build tools](#build-tools)
     + [Test automation](#test-automation)
+    + [Test tools](#test-tools)
     + [Certification](#certification)
-    + [Internet draft](#internet-draft)
 - [Reference](#reference)
     + [API](#api)
-    + [CLI](#cli)
-    + [Diagnostics](#diagnostics)
+    + [Protocols](#protocols)
+    + [Add-ons](#add-ons)
     + [Wpantund](#wpantund)
-- [Test tools](#test-tools)
-    + [Third party](#third-party)
-    + [Test tools](#test-tools)
+
 
 ## Overview
 * [README](https://github.com/openthread/openthread)
@@ -23,6 +23,8 @@
 * [POSIX](https://github.com/openthread/openthread/tree/master/examples/platforms/posix)
 
 ## Guides
+
+#### Get started
 * [CLI example](https://github.com/openthread/openthread/tree/master/examples/apps/cli)
 * [Contributing](https://github.com/openthread/openthread/blob/master/CONTRIBUTING.md)
 
@@ -55,5 +57,5 @@
 * [CLI reference (NCP)](https://github.com/openthread/openthread/tree/master/tools/spinel-cli)
 * [Diagnostics reference](https://github.com/openthread/openthread/tree/master/src/diag)
 
-#### Wpantund (Get OpenThread into Linux)
-* [Wpantund docs](https://github.com/openthread/openthread/wiki/Docs-(wpantund))
+#### Wpantund
+* [Wpantund (Get OpenThread into Linux)](https://github.com/openthread/openthread/wiki/Wpantund-Docs)

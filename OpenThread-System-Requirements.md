@@ -20,9 +20,9 @@
 
 | Functionality (for cortex-m3 target) | Minimum Requirements               |
 |--------------------------------------|------------------------------------|
-| OpenThread core                      | XX KB of code and XX KB of RAM     |
-| OpenThread CLI                       | XX KB of code and XX KB of RAM     |
-| AES and SHA-256 (using mbedtls)      | XX KB of code and XX bytes of RAM  |
+| OpenThread core                      | XX KB of code, XX KB of RAM     |
+| OpenThread CLI                       | XX KB of code, XX KB of RAM     |
+| AES and SHA-256 (using mbedtls)      | XX KB of code, XX bytes of RAM  |
 | **Total:**                           | XX KB disk space, XX KB RAM        |
 
 

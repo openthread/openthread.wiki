@@ -2,17 +2,19 @@
 
 | Functionality (for cortex-m3 target) | Minimum Requirements               |
 |--------------------------------------|------------------------------------|
-| OpenThread core                      | 51 KB of code and 14 KB of RAM     |
-| OpenThread CLI                       | 5 KB of code and 2 KB of RAM       |
-| AES and SHA-256 (using mbedtls)      | 17 KB of code and 800 bytes of RAM |
+| OpenThread core                      | 51 KB of code, 14 KB RAM           |
+| OpenThread CLI                       | 5 KB of code, 2 KB RAM             |
+| AES and SHA-256 (using mbedtls)      | 17 KB of code, 800 bytes RAM       |
+| **Total:**                           | 73 KB disk space, 17 KB RAM        |
 
 ## Router
 
 | Functionality (for cortex-m3 target) | Minimum Requirements               |
 |--------------------------------------|------------------------------------|
-| OpenThread core                      | XX KB of code and XX KB of RAM     |
-| OpenThread CLI                       | XX KB of code and XX KB of RAM     |
-| AES and SHA-256 (using mbedtls)      | XX KB of code and XX bytes of RAM  |
+| OpenThread core                      | XX KB of code, XX KB RAM           |
+| OpenThread CLI                       | XX KB of code, XX KB RAM           |
+| AES and SHA-256 (using mbedtls)      | XX KB of code, XX bytes RAM        |
+| **Total:**                           | XX KB disk space, XX KB RAM        |
 
 ## Border router
 
@@ -21,6 +23,7 @@
 | OpenThread core                      | XX KB of code and XX KB of RAM     |
 | OpenThread CLI                       | XX KB of code and XX KB of RAM     |
 | AES and SHA-256 (using mbedtls)      | XX KB of code and XX bytes of RAM  |
+| **Total:**                           | XX KB disk space, XX KB RAM        |
 
 
 Notes:

@@ -13,7 +13,7 @@
 |--------------------------------------|------------------------------------|
 | OpenThread core                      | XX KB of code, XX KB RAM           |
 | OpenThread CLI                       | XX KB of code, XX KB RAM           |
-| AES and SHA-256 (using mbedtls)      | XX KB of code, XX bytes RAM        |
+| AES and SHA-256 (using mbedtls)      | XX KB of code, XX KB RAM        |
 | **Total:**                           | XX KB disk space, XX KB RAM        |
 
 

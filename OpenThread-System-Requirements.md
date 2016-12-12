@@ -12,7 +12,7 @@ Given that the IEEE 802.15.4-2006 2.4 GHz data rate is relatively low, the compu
 
 Hope that helps.
 
-'''
+```
 libopenthread.a
    text	   data	    bss	    dec	    hex	filename
    1452	      0	   5412	   6864	   1ad0	openthread.o (ex libopenthread.a)
@@ -61,4 +61,4 @@ libmbedtls.a
     732	      0	     20	    752	    2f0	memory_buffer_alloc.o (ex libmbedtls.a)
      26	      8	      0	     34	     22	platform.o (ex libmbedtls.a)
    2714	      0	      0	   2714	    a9a	sha256.o (ex libmbedtls.a)
-'''
+```

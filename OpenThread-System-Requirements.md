@@ -1,16 +1,33 @@
+## Sleep end node
+
 | Functionality (for cortex-m3 target) | Minimum Requirements               |
 |--------------------------------------|------------------------------------|
 | OpenThread core                      | 51 KB of code and 14 KB of RAM     |
 | OpenThread CLI                       | 5 KB of code and 2 KB of RAM       |
 | AES and SHA-256 (using mbedtls)      | 17 KB of code and 800 bytes of RAM |
 
+## Router
+
+| Functionality (for cortex-m3 target) | Minimum Requirements               |
+|--------------------------------------|------------------------------------|
+| OpenThread core                      | XX KB of code and XX KB of RAM     |
+| OpenThread CLI                       | XX KB of code and XX KB of RAM     |
+| AES and SHA-256 (using mbedtls)      | XX KB of code and XX bytes of RAM  |
+
+## Border router
+
+| Functionality (for cortex-m3 target) | Minimum Requirements               |
+|--------------------------------------|------------------------------------|
+| OpenThread core                      | XX KB of code and XX KB of RAM     |
+| OpenThread CLI                       | XX KB of code and XX KB of RAM     |
+| AES and SHA-256 (using mbedtls)      | XX KB of code and XX bytes of RAM  |
+
+
 Notes:
-- The resource requirements here are for Thread's router-capable device functionality.  Resource requirements can be significantly reduced for Thread end-device-only functionality (e.g. reduce message buffers, remove mle_router, address_resolver, etc.).
-- These numbers do not include Thread Commissioning, which will require a non-trivial amount resources.
+- The resource requirements here are for Thread's router-capable device functionality.  Resource requirements can be significantly reduced for Thread end-device-only functionality (reduce message buffers, remove mle_router, address_resolver, and so on).
+- These numbers do not include Thread Commissioning, which will require a non-trivial amount of resources.
 
-Given that the IEEE 802.15.4-2006 2.4 GHz data rate is relatively low, the computational requirements for Thread are fairly modest.  I suspect any device capable of supporting the computational requirements of ZigBee will also be able to support the computational requirements of OpenThread.  After all, Thread was designed to support existing IEEE 802.15.4 hardware.
-
-Hope that helps.
+Given that the IEEE 802.15.4-2006 2.4 GHz data rate is relatively low, the computational requirements for Thread are modest. Typically, any device capable of supporting the computational requirements of ZigBee can support the computational requirements of OpenThread.  After all, Thread was designed to support existing IEEE 802.15.4 hardware.
 
 ```
 libopenthread.a

@@ -1,4 +1,4 @@
-## Sleep end node
+## Minimal Thread device
 
 | Functionality (for cortex-m3 target) | Minimum Requirements               |
 |--------------------------------------|------------------------------------|
@@ -7,22 +7,13 @@
 | AES and SHA-256 (using mbedtls)      | 17 KB of code, 800 bytes RAM       |
 | **Total:**                           | 73 KB disk space, 17 KB RAM        |
 
-## Router
+## Full Thread device
 
 | Functionality (for cortex-m3 target) | Minimum Requirements               |
 |--------------------------------------|------------------------------------|
 | OpenThread core                      | XX KB of code, XX KB RAM           |
 | OpenThread CLI                       | XX KB of code, XX KB RAM           |
 | AES and SHA-256 (using mbedtls)      | XX KB of code, XX bytes RAM        |
-| **Total:**                           | XX KB disk space, XX KB RAM        |
-
-## Border router
-
-| Functionality (for cortex-m3 target) | Minimum Requirements               |
-|--------------------------------------|------------------------------------|
-| OpenThread core                      | XX KB of code, XX KB of RAM     |
-| OpenThread CLI                       | XX KB of code, XX KB of RAM     |
-| AES and SHA-256 (using mbedtls)      | XX KB of code, XX bytes of RAM  |
 | **Total:**                           | XX KB disk space, XX KB RAM        |
 
 

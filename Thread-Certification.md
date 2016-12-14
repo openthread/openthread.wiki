@@ -167,11 +167,11 @@ Test | DUT Role | CommitId | Harness Release | Result | Notes
 9.2.8 | Router | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596672/Router_9_2_8.zip) | 
 9.2.8 | ED | fc73bc3 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/596671/ED_9_2_8.zip) |
 9.2.8 | SED |  dc6ad5b  | V1.1 R28 | [Pass](https://github.com/openthread/openthread/files/563698/SED_9_2_8.zip) | [TESTPLAN-299](https://threadgroup.atlassian.net/browse/TESTPLAN-299) 
-9.2.9 | Leader |  b11b644  | V1.1 R33 | [Pass](https://github.com/openthread/openthread/files/630001/Leader_9_2_9.zip) | 
-9.2.9 | Router | b11b644 | V1.1 R33 | [Pass](https://github.com/openthread/openthread/files/630002/Router_9_2_9.zip) | 
-9.2.10 | Router | 2bc7921  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589101/Router_9_2_10.zip) |
-9.2.10 | ED | 2bc7921 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589102/ED_9_2_10.zip) |
-9.2.10 | SED | 2bc7921  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589103/SED_9_2_10.zip) |
+9.2.9 | Leader |  b11b644  | V1.1 R33 | [Pass](https://github.com/openthread/openthread/files/630001/Leader_9_2_9.zip) |  RF shield
+9.2.9 | Router | b11b644 | V1.1 R33 | [Pass](https://github.com/openthread/openthread/files/630002/Router_9_2_9.zip) |  RF shield
+9.2.10 | Router | 2bc7921  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589101/Router_9_2_10.zip) | RF shield
+9.2.10 | ED | 2bc7921 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589102/ED_9_2_10.zip) | RF shield
+9.2.10 | SED | 2bc7921  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/589103/SED_9_2_10.zip) | RF shield
 9.2.11 | Leader | 46be5b4 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612842/Leader_9_2_11.zip) |
 9.2.11 | Router | 46be5b4 | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612847/Router_9_2_11.zip) |
 9.2.11 | ED | 46be5b4  | V1.1 R31 | [Pass](https://github.com/openthread/openthread/files/612848/ED_9_2_11.zip) |

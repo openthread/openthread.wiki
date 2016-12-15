@@ -1,3 +1,7 @@
+# Building locally
+
+More information on how to build everything locally can be found [here](https://github.com/openthread/openthread/wiki/Building-on-Windows).
+
 # Installation
 
 * **Note 1:** Since none of the binaries below are production signed; you will need to enable test signing on the machine:

@@ -1,4 +1,4 @@
-# Building locally
+# Building Locally
 
 More information on how to build everything locally can be found [here](https://github.com/openthread/openthread/wiki/Building-on-Windows).
 

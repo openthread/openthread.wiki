@@ -1,7 +1,7 @@
 - [Overview](#overview)
 - [Conformance](#conformance)
-  - [Progress](#conformance-progress)
   - [Summary](#conformance-summary)
+  - [Progress](#conformance-progress)
   - [Details](#conformance-details)
 
 ## Overview

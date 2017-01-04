@@ -19,7 +19,6 @@ OpenThread also implements a Selenium-based [Harness Automation Tool](https://gi
 
 ### Conformance Summary
 
-Thread Certification Test Plan (v1.1 Alpha 45, Dec 5, 2016)
 * Total Scenarios: 152
   * Pass: 152
 
@@ -38,7 +37,7 @@ Thread Certification Test Plan (v1.1 Alpha 45, Dec 5, 2016)
 
 ### Conformance Progress
 
-![thread 1 1 conformance status trend Dec 5](https://cloud.githubusercontent.com/assets/19245360/20912966/c03df85c-bbae-11e6-9952-c4efe3d84145.png)
+![thread 1 1 conformance status trend dec 5](https://cloud.githubusercontent.com/assets/19217991/21629555/74a4575c-d264-11e6-8bf9-7a7a05206f53.png)
 
 
 ### Conformance Details

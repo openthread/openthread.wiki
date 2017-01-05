@@ -17,7 +17,7 @@ More Information:
 * [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2538)
 * [Product Page](http://www.ti.com/tool/cc2538dk)
 
-### Dialog OpenThread Sandbox
+### Dialog DA15000
 
 The OpenThread Sandbox Development kit, based on Dialog’s new SmartBond SoC family for Smart Home and IoT applications, will enable developers to evaluate the OpenThread protocol stack as available on github.com/openthread. You now have the opportunity to contribute to the OpenThread development using actual Thread capable 802.15.4 silicon.
 

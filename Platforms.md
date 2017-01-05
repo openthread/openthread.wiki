@@ -22,6 +22,7 @@ More Information:
 The OpenThread Sandbox Development kit, based on Dialog’s new SmartBond SoC family for Smart Home and IoT applications, will enable developers to evaluate the OpenThread protocol stack as available on github.com/openthread. You now have the opportunity to contribute to the OpenThread development using actual Thread capable 802.15.4 silicon.
 
 More Information:
+* [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/da15000)
 * [Product Page](http://www.dialog-semiconductor.com/openthread-sandbox-development-kit)
 * [Press Release](http://www.dialog-semiconductor.com/press-release/dialog-semiconductor-launches-industry-first-openthread-sandbox-development-platform)
 

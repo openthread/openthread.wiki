@@ -1,6 +1,6 @@
 - [OpenThread Example Platforms](#openthread-example-platforms)
     + [Texas Instruments CC2538DK](#texas-instruments-cc2538dk)
-    + [Dialog OpenThread Sandbox](#dialog-openthread-sandbox)
+    + [Dialog DA15000](#dialog-da15000)
     + [Windows 10](#windows-10)
     + [POSIX Emulation](#posix-emulation)
 - [Known Community Projects](#known-community-projects)

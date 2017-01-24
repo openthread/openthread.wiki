@@ -1,6 +1,7 @@
 - [OpenThread Example Platforms](#openthread-example-platforms)
-    + [Texas Instruments CC2538DK](#texas-instruments-cc2538dk)
     + [Dialog DA15000](#dialog-da15000)
+    + [Nordic Semiconductor nRF52840](#nordic-semiconductor-nrf52840)
+    + [Texas Instruments CC2538DK](#texas-instruments-cc2538dk)
     + [Windows 10](#windows-10)
     + [POSIX Emulation](#posix-emulation)
 - [Known Community Projects](#known-community-projects)
@@ -8,14 +9,6 @@
     + [Zolertia RE-Mote](#zolertia-re-mote)
 
 # OpenThread Example Platforms
-
-### Texas Instruments CC2538DK
-
-OpenThread includes example platform drivers intended to present the minimal code necessary to support OpenThread on the TI CC2538.
-
-More Information:
-* [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2538)
-* [Product Page](http://www.ti.com/tool/cc2538dk)
 
 ### Dialog DA15000
 
@@ -25,6 +18,22 @@ More Information:
 * [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/da15000)
 * [Product Page](http://www.dialog-semiconductor.com/openthread-sandbox-development-kit)
 * [Press Release](http://www.dialog-semiconductor.com/press-release/dialog-semiconductor-launches-industry-first-openthread-sandbox-development-platform)
+
+### Nordic Semiconductor nRF52840
+
+The nRF52840 SoC is an advanced, highly flexible ultra-low power multiprotocol SoC ideally suited for ultra low-power wireless applications. The nRF52840 SoC is built around a 32-bit ARM® Cortex™-M4F CPU with 1MB flash and 256kB RAM on chip. The embedded 2.4GHz transceiver supports Bluetooth® low energy (Bluetooth 5), 802.15.4, ANT and proprietary 2.4GHz protocols. It is on air compatible with existing nRF52 Series, nRF51 Series, and nRF24 Series products from Nordic Semiconductor.
+
+More Information:
+* [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/nrf52840)
+* [Product Page](https://www.nordicsemi.com/eng/Products/nRF52840)
+
+### Texas Instruments CC2538DK
+
+OpenThread includes example platform drivers intended to present the minimal code necessary to support OpenThread on the TI CC2538.
+
+More Information:
+* [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2538)
+* [Product Page](http://www.ti.com/tool/cc2538dk)
 
 ### Windows 10
 

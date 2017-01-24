@@ -1,7 +1,6 @@
 - [What is OpenThread?](#what-is-openthread-)
 - [IEEE 802.15.4 Platforms](#ieee-802154-platforms)
-- [Unix-like Operating System Support](#unix-like-operating-system-support)
-- [Windows 10 Operating System Support](#windows-10-operatingsystemsupport)
+- [Desktop Platforms](#desktop-platforms)
 - [OpenThread at Google I/O](#openthread-at-google-i-o)
 
 ## What is OpenThread?
@@ -28,13 +27,11 @@ OpenThread is known to run on the following platforms:
 
 View the [[platforms page|Platforms]] for more information.
 
-## Unix-like Operating System Support
+## Desktop Platforms
 
-[wpantund](https://github.com/openthread/wpantund) is a user-space network interface driver/daemon that provides a native IPv6 network interface to a low-power wireless Network Co-Processor (or NCP).  It was written and developed by Nest Labs to make supporting [Thread](http://www.threadgroup.org/) connectivity on Unix-like operating systems more straightforward.
+* **Unix-like:** [wpantund](https://github.com/openthread/wpantund) is a user-space network interface driver/daemon that provides a native IPv6 network interface to a low-power wireless Network Co-Processor (or NCP).  It was written and developed by Nest Labs to make supporting [Thread](http://www.threadgroup.org/) connectivity on Unix-like operating systems more straightforward.
 
-## Windows 10 Operating System Support
-
-OpenThread defines the universal drivers necessary for Windows 10 to interface with devices running OpenThread. See more details on [OpenThread on Windows](https://github.com/openthread/openthread/wiki/OpenThread-on%C2%A0Windows).
+* **Windows 10:** OpenThread defines the universal drivers necessary for Windows 10 to interface with devices running OpenThread. See more details on [OpenThread on Windows](https://github.com/openthread/openthread/wiki/OpenThread-on%C2%A0Windows).
 
 ## OpenThread at Google I/O
 

@@ -50,6 +50,28 @@ devcon.exe restart *ottmp*
 
 The command line tool `otCli.exe` exposes many of the APIs in `otApi.dll` via the command line. It is included with the same release binaries downloaded above. See the [CLI example README](https://github.com/openthread/openthread/blob/master/examples/apps/cli/README.md) for more details.
 
+The main differences between `otCli.exe` on Windows and the `ot-cli` on Linux, are the following:
+
+* On Linux, the CLI runs the actual OpenThread stack in-proc. On Windows, it just provides an interface to control the OpenThread stack running either in the installed driver or on the physical device.
+* On Windows, the CLI supports multiple interfaces simultaneously via the `instance` and `instancelist` commands:
+
+The `instance` command allows for getting/setting the current instance that the rest of the commands act on.
+
+```
+> instance 0
+Done
+> instance
+[0] {01234567-89AB-CDEF-0123-4567890ABCDE} (Compartment 1)
+```
+
+The `instancelist` command allows for querying all available instances/interfaces on the machine.
+
+```
+> instancelist
+1 instances found:
+[0] {01234567-89AB-CDEF-0123-4567890ABCDE} (Compartment 1)
+```
+
 # Sample Universal App
 
 The latest build of the sample universal app can be downloaded from ([x86](https://ci.appveyor.com/api/projects/jwhui/openthread/artifacts/build/bin/app.zip?job=Configuration%3A+Release%3B+Platform%3A+x86), [x64](https://ci.appveyor.com/api/projects/jwhui/openthread/artifacts/build/bin/app.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+x64), [arm](https://ci.appveyor.com/api/projects/jwhui/openthread/artifacts/build/bin/app.zip?job=Configuration%3A+Release%3B+Platform%3A+arm)).

@@ -18,7 +18,7 @@ bcdedit /set testsigning on
 
 This filter driver `otlwf.sys` exposes the IOCTL interface that `otapi.dll` uses and houses the bulk of the actual Thread logic. `otapi.dll` exposes the C interface for user mode applications to use to control the Thread interfaces.
 
-* Download the latest binaries ([x86](https://ci.appveyor.com/api/projects/nibanks/openthread/artifacts/release.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+x86), [x64](https://ci.appveyor.com/api/projects/nibanks/openthread/artifacts/release.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+x64), [arm](https://ci.appveyor.com/api/projects/nibanks/openthread/artifacts/release.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+arm)).
+* Download the latest binaries ([x86](https://ci.appveyor.com/api/projects/jwhui/openthread/artifacts/release.zip?job=Configuration%3A+Release%3B+Platform%3A+x86), [x64](https://ci.appveyor.com/api/projects/jwhui/openthread/artifacts/release.zip?job=Configuration%3A+Release%3B+Platform%3A+x64), [arm](https://ci.appveyor.com/api/projects/jwhui/openthread/artifacts/release.zip?job=Configuration%3A+Release%3B+Platform%3A+arm)).
 
 * Extract the files to a temporary location.
 
@@ -32,7 +32,7 @@ This filter driver `otlwf.sys` exposes the IOCTL interface that `otapi.dll` uses
 
 ## ottmp.sys (Miniport for Serial Devices)
 
-This miniport driver `ottmp.sys` binds to serial devices on the machine and exposes them to `otlwf.sys`. It is only needed if you are connecting to an actual device (such as the TI CC2538 device).
+This miniport driver `ottmp.sys` binds to serial devices on the machine and exposes them to `otlwf.sys`. It is only needed if you are connecting to an actual device (such as the TI CC2538 or Nordic Semiconductor nRF52840 device).
 
 * Open an admin command prompt (same location as above).
 
@@ -52,4 +52,4 @@ The command line tool `otCli.exe` exposes many of the APIs in `otApi.dll` via th
 
 # Sample Universal App
 
-The latest build of the sample universal app can be downloaded from ([x86](https://ci.appveyor.com/api/projects/nibanks/openthread/artifacts/build/bin/app.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+x86), [x64](https://ci.appveyor.com/api/projects/nibanks/openthread/artifacts/build/bin/app.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+x64), [arm](https://ci.appveyor.com/api/projects/nibanks/openthread/artifacts/build/bin/app.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+arm)).
+The latest build of the sample universal app can be downloaded from ([x86](https://ci.appveyor.com/api/projects/jwhui/openthread/artifacts/build/bin/app.zip?job=Configuration%3A+Release%3B+Platform%3A+x86), [x64](https://ci.appveyor.com/api/projects/jwhui/openthread/artifacts/build/bin/app.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+x64), [arm](https://ci.appveyor.com/api/projects/jwhui/openthread/artifacts/build/bin/app.zip?job=Configuration%3A+Release%3B+Platform%3A+arm)).

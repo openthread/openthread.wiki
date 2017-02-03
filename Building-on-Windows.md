@@ -83,7 +83,7 @@ Build and test the full distribution
 make -f examples/Makefile-posix distcheck
 ```
 
-### Building TI CC2538
+### Building Texas Instruments CC2538
 
 Clean and build the default configuration
 
@@ -107,6 +107,35 @@ arm-none-eabi-objcopy -O binary arm-none-eabi-ot-ncp arm-none-eabi-ot-ncp.bin
 arm-none-eabi-objcopy -O binary arm-none-eabi-ot-cli-ftd arm-none-eabi-ot-cli-ftd.bin
 cd ../../
 ```
+
+See more information and details [here](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2538).
+
+### Building Nordic Semiconductor nRF52840
+
+Clean and build the default configuration
+
+```
+make -f examples/Makefile-nrf52840 clean
+make -f examples/Makefile-nrf52840
+```
+
+Clean and build with commissioning enabled
+
+```
+make -f examples/Makefile-nrf52840 clean
+COMMISSIONER=1 JOINER=1 make -f examples/Makefile-nrf52840
+```
+
+Generate binary files to be used to flash the TI nRF52840 device
+
+```
+cd output/bin
+arm-none-eabi-objcopy -O binary arm-none-eabi-ot-ncp arm-none-eabi-ot-ncp.bin
+arm-none-eabi-objcopy -O binary arm-none-eabi-ot-cli-ftd arm-none-eabi-ot-cli-ftd.bin
+cd ../../
+```
+
+See more information and details [here](https://github.com/openthread/openthread/tree/master/examples/platforms/nrf52840).
 
 ### Make Pretty
 

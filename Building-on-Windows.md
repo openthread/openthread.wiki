@@ -126,7 +126,7 @@ make -f examples/Makefile-nrf52840 clean
 COMMISSIONER=1 JOINER=1 make -f examples/Makefile-nrf52840
 ```
 
-Generate binary files to be used to flash the TI nRF52840 device
+Generate binary files to be used to flash the nRF52840 device
 
 ```
 cd output/bin

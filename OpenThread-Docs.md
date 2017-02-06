@@ -26,6 +26,7 @@
 
 #### Get started
 * [CLI example](https://github.com/openthread/openthread/tree/master/examples/apps/cli)
+* [Thread Commissioning Example](https://github.com/openthread/openthread/wiki/Thread-Commissioning-Example)
 * [Contributing](https://github.com/openthread/openthread/blob/master/CONTRIBUTING.md)
 
 #### Build tools

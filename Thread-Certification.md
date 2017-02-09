@@ -6,10 +6,9 @@
 
 ## Overview
 
-Achieving Thread Certification is a primary goal of the OpenThread project, as it demonstrates functional completeness, correctness, and interoperability with other Thread implementations.  This page documents our current Thread Certification progress and results.
+OpenThread is the first open source Thread stack to achieve certification as a Thread Certified Component.  See the [Press Release](http://threadgroup.org/news-events/press-releases/ID/145/Thread-Group-Takes-Leap-Forward-with-Availability-of-First-Certified-Software-Stacks-from-ARM-NXP-OpenThread-and-Silicon-Labs-Launches-Product-Certification-Program) for more details.
 
-> Note: While OpenThread has achieved conformance against the Thread 1.1 specification, it is not yet an officially certified interoperable Thread 1.1 stack.
-
+As an OpenThread user, you have access to the first certified, open source, multi-vendor Thread stack, which will expedite development and lower your certification time. Your Thread products still require certification (and you need to be a Thread member) but OpenThread is part of the certification testbed, meaning your product should reach certification more easily.
 
 OpenThread implements the Thread Certification Harness [THCI](https://github.com/openthread/openthread/tree/master/tools/harness-thci) and [CLIs](https://github.com/openthread/openthread/tree/master/src/cli/) to utilize OpenThread on a reference device.
 

@@ -6,7 +6,7 @@
 
 ## Overview
 
-OpenThread is the first open source Thread stack to achieve certification as a Thread Certified Component.  See the [Press Release](http://threadgroup.org/news-events/press-releases/ID/145/Thread-Group-Takes-Leap-Forward-with-Availability-of-First-Certified-Software-Stacks-from-ARM-NXP-OpenThread-and-Silicon-Labs-Launches-Product-Certification-Program) for more details.
+OpenThread is the first open-source Thread stack to achieve certification as a Thread Certified Component.  See the [Press Release](http://threadgroup.org/news-events/press-releases/ID/145/Thread-Group-Takes-Leap-Forward-with-Availability-of-First-Certified-Software-Stacks-from-ARM-NXP-OpenThread-and-Silicon-Labs-Launches-Product-Certification-Program) for more details.
 
 As an OpenThread user, you have access to the first certified, open source, multi-vendor Thread stack, which will expedite development and lower your certification time. Your Thread products still require certification (and you need to be a Thread member) but OpenThread is part of the certification testbed, meaning your product should reach certification more easily.
 

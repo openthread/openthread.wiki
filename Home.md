@@ -18,11 +18,12 @@ The Thread specification defines an IPv6-based reliable, secure and low-power wi
 ## IEEE 802.15.4 Platforms 
 
 OpenThread is known to run on the following platforms:
-* [Texas Instruments CC2538DK](http://www.ti.com/tool/cc2538dk)
 * [Dialog OpenThread Sandbox Development Kit](http://www.dialog-semiconductor.com/openthread-sandbox-development-kit)
 * [Nordic Semiconductor nRF52840](https://www.nordicsemi.com/eng/Products/nRF52840)
+* [Texas Instruments CC2538](http://www.ti.com/product/CC2538)
+* [Texas Instruments CC2650](http://www.ti.com/product/CC2650)
+* [Zolertia Firefly](http://zolertia.io/product/hardware/firefly)
 * [Zolertia RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote)
-* [Atmel SAM R21 Xplained Pro Evaluation Kit](http://www.atmel.com/tools/ATSAMR21-XPRO.aspx)
 * [POSIX emulation](https://github.com/openthread/openthread/tree/master/examples/platforms/posix)
 
 View the [[platforms page|Platforms]] for more information.

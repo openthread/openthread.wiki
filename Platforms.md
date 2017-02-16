@@ -1,7 +1,8 @@
 - [OpenThread Example Platforms](#openthread-example-platforms)
     + [Dialog DA15000](#dialog-da15000)
     + [Nordic Semiconductor nRF52840](#nordic-semiconductor-nrf52840)
-    + [Texas Instruments CC2538DK](#texas-instruments-cc2538dk)
+    + [Texas Instruments CC2538](#texas-instruments-cc2538)
+    + [Texas Instruments CC2650](#texas-instruments-cc2650)
     + [Windows 10](#windows-10)
     + [POSIX Emulation](#posix-emulation)
 - [Known Community Projects](#known-community-projects)
@@ -31,13 +32,21 @@ More Information:
 * [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/nrf52840)
 * [Product Page](https://www.nordicsemi.com/eng/Products/nRF52840)
 
-### Texas Instruments CC2538DK
+### Texas Instruments CC2538
 
 OpenThread includes example platform drivers intended to present the minimal code necessary to support OpenThread on the TI CC2538.
 
 More Information:
 * [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2538)
-* [Product Page](http://www.ti.com/tool/cc2538dk)
+* [Product Page](http://www.ti.com/product/CC2538)
+
+### Texas Instruments CC2650
+
+OpenThread includes example platform drivers intended to present the minimal code necessary to support OpenThread on the TI CC2650.
+
+More Information:
+* [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2650)
+* [Product Page](http://www.ti.com/product/CC2650)
 
 ### Windows 10
 

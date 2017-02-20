@@ -6,15 +6,15 @@ Prerequisites
 2. 1 NXP(Freescale) `Sniffer` USB-KW24D512, running the sniffer firmware provided by GRL harness.
 3. The `DUT`, a CC2538 board running OpenThread 1.1
 4. Several `USB Hubs` to support about 33 golden devices
-5. An computer running Windows 7 or above, for the harness currently only supports Windows
-6. (Optional)An APC PDU, to power off all devices
+5. An computer running Windows, for the harness currently only supports Windows
+6. (Optional)An PDU, to reset all devices
 
 Steps
 ------
 
 ### Install
 
-1. Latest GRL Thread Harness(Currently R20)
+1. Latest GRL Thread Harness(Currently R40)
 2. Python 2.7
 4. Git, With bash support is highly recommended
 5. Automation scripts
@@ -25,8 +25,6 @@ Steps
 
         cd tools/harness-automation
         pip install -r requirements.txt
-
-7. (Only when golden devices running OpenThread), [install OpenThread THCI](../tree/master/tools/harness-thci)
 
 ### Configure
 

@@ -26,6 +26,8 @@ Steps
         cd tools/harness-automation
         pip install -r requirements.txt
 
+7. Install [Google Chrome](https://www.google.com/chrome/) and [ChromeDriver](https://sites.google.com/a/chromium.org/chromedriver/)
+
 ### Configure
 
 1. Create configuration file

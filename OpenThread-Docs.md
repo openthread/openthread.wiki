@@ -20,6 +20,9 @@
 * [Platforms](https://github.com/openthread/openthread/wiki/Platforms)
 * [Windows](https://github.com/openthread/openthread/tree/master/examples/drivers/windows)
 * [CC2538](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2538)
+* [CC2650](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2650)
+* [nrf52840](https://github.com/openthread/openthread/tree/master/examples/platforms/nrf52840)
+* [DA15000](https://github.com/openthread/openthread/tree/master/examples/platforms/da15000)
 * [POSIX](https://github.com/openthread/openthread/tree/master/examples/platforms/posix)
 
 ## Guides

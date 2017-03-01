@@ -132,8 +132,10 @@ Generate binary files to be used to flash the nRF52840 device
 
 ```
 cd output/bin
-arm-none-eabi-objcopy -O ihex arm-none-eabi-ot-ncp arm-none-eabi-ot-ncp.hex
+arm-none-eabi-objcopy -O ihex arm-none-eabi-ot-ncp-ftd arm-none-eabi-ot-ncp-ftd.hex
 arm-none-eabi-objcopy -O ihex arm-none-eabi-ot-cli-ftd arm-none-eabi-ot-cli-ftd.hex
+arm-none-eabi-objcopy -O ihex arm-none-eabi-ot-ncp-mtd arm-none-eabi-ot-ncp-mtd.hex
+arm-none-eabi-objcopy -O ihex arm-none-eabi-ot-cli-mtd arm-none-eabi-ot-cli-mtd.hex
 cd ../../
 ```
 

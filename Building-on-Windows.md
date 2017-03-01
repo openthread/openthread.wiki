@@ -103,8 +103,10 @@ Generate binary files to be used to flash the TI CC2538 device
 
 ```
 cd output/bin
-arm-none-eabi-objcopy -O binary arm-none-eabi-ot-ncp arm-none-eabi-ot-ncp.bin
+arm-none-eabi-objcopy -O binary arm-none-eabi-ot-ncp-ftd arm-none-eabi-ot-ncp-ftd.bin
 arm-none-eabi-objcopy -O binary arm-none-eabi-ot-cli-ftd arm-none-eabi-ot-cli-ftd.bin
+arm-none-eabi-objcopy -O binary arm-none-eabi-ot-ncp-mtd arm-none-eabi-ot-ncp-mtd.bin
+arm-none-eabi-objcopy -O binary arm-none-eabi-ot-cli-mtd arm-none-eabi-ot-cli-mtd.bin
 cd ../../
 ```
 

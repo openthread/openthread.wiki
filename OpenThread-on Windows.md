@@ -75,3 +75,18 @@ The `instancelist` command allows for querying all available instances/interface
 # Sample Universal App
 
 The latest build of the sample universal app can be downloaded from ([x86](https://ci.appveyor.com/api/projects/jwhui/openthread/artifacts/build/bin/app.zip?job=Configuration%3A+Release%3B+Platform%3A+x86), [x64](https://ci.appveyor.com/api/projects/jwhui/openthread/artifacts/build/bin/app.zip?branch=win%2Fspinel&job=Configuration%3A+Release%3B+Platform%3A+x64), [arm](https://ci.appveyor.com/api/projects/jwhui/openthread/artifacts/build/bin/app.zip?job=Configuration%3A+Release%3B+Platform%3A+arm)).
+
+# Running Python Certification Tests
+
+The Python certification tests approximate the testing done for real certification. On Windows
+they are run using virtual OpenThread devices. To set the environment up, you must do the following:
+
+1. Install Python 3.6 to C:\Python36 for all users. Make sure to add the install path to PATH.
+2. Install the Python crypto libraries: `python.exe C:\Python36\Scripts\pip.exe install pycryptodome==3.4.3`
+3. Copy Python cert scripts to the machine (to a 'scripts' folder).
+
+To run all the tests, run the following:
+
+```
+otTestRunner.exe scripts Cert_* parallel:4 retry:2
+```

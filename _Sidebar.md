@@ -23,6 +23,7 @@
     + Test tools
         + [Harness automation tool](https://github.com/openthread/openthread/tree/master/tools/harness-automation)
         + [Thread host controller interface](https://github.com/openthread/openthread/tree/master/tools/harness-thci)
+        + [Spinel Sniffer](https://github.com/openthread/openthread/blob/master/tools/spinel-cli/SNIFFER.md)
         + [SPI/HDLC adaptor](https://github.com/openthread/openthread/tree/master/tools/spi-hdlc-adapter)
     + Certification
         + [Thread certification](https://github.com/openthread/openthread/wiki/Thread-Certification)

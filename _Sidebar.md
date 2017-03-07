@@ -7,10 +7,10 @@
 
 -- proposed nav --
 
-Overview
++ Overview
     + [README](https://github.com/openthread/openthread)
     + [Platforms](https://github.com/openthread/openthread/wiki/Platforms)
-Guides
++ Guides
     + Get started
         + [CLI example](https://github.com/openthread/openthread/tree/master/examples/apps/cli)
         + [Thread Commissioning Example](https://github.com/openthread/openthread/wiki/Thread-Commissioning-Example)
@@ -28,7 +28,7 @@ Guides
     + Certification
         + [Thread certification](https://github.com/openthread/openthread/wiki/Thread-Certification)
         + [Certification automation setup](https://github.com/openthread/openthread/wiki/Certification-Automation-Setup)
-Reference
++ Reference
     + [API reference](https://openthread.github.io/openthread/)
     + Protocols
         + [draft-spinel-protocol.txt](https://github.com/openthread/openthread/blob/master/doc/draft-spinel-protocol.txt)

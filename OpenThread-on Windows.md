@@ -4,7 +4,7 @@ More information on how to build everything locally can be found [here](https://
 
 # Windows Test Image
 
-## VHD Download
+## How to Download
 
 Microsoft has made available a test VHD specifically modified for virtually testing OpenThread. To get access, please email `nibanks` via his `@microsoft.com` email address.
 

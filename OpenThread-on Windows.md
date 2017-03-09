@@ -1,8 +1,18 @@
-# Building Locally
+# Building OpenThread on Windows
 
 More information on how to build everything locally can be found [here](https://github.com/openthread/openthread/wiki/Building-on-Windows).
 
-# Installation
+# Windows Test Image
+
+## VHD Download
+
+Microsoft has made available a test VHD specifically modified for virtually testing OpenThread. To get access, please email `nibanks` via his `@microsoft.com` email address.
+
+## Windows VHD Setup
+
+Once the Windows VHD is loaded and the user has gone through OOBE, there are additional instructions on how to set everything up, under `C:\OpenThread\readme.txt`.
+
+# Installation OpenThread on Windows
 
 * **Note 1:** Since none of the binaries below are production signed; you will need to enable test signing on the machine:
 

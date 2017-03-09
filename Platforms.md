@@ -34,7 +34,7 @@ More Information:
 
 ### Texas Instruments CC2538
 
-OpenThread includes example platform drivers intended to present the minimal code necessary to support OpenThread on the TI CC2538.
+The CC2538 is a wireless microcontroller System-on-Chip (SoC) for Thread, ZigBee, and IEEE 802.15.4 applications. The device combines a powerful ARM Cortex-M3-based MCU system with up to 32KB on-chip RAM and up to 512KB on-chip flash with a robust IEEE 802.15.4 radio. This enables the device to handle complex network stacks with security, demanding applications, and over-the-air download. Thirty-two GPIOs and serial peripherals enable simple connections to the rest of the board. The powerful hardware security accelerators enable quick and efficient authentication and encryption while leaving the CPU free to handle application tasks. The multiple low-power modes with retention enable quick startup from sleep and minimum energy spent to perform periodic tasks. For a smooth development, the CC2538xFnn includes a powerful debugging system and a comprehensive driver library. To reduce the application flash footprint, CC2538xFnn ROM includes a utility function library and a serial boot loader.
 
 More Information:
 * [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2538)
@@ -42,7 +42,11 @@ More Information:
 
 ### Texas Instruments CC2650
 
-OpenThread includes example platform drivers intended to present the minimal code necessary to support OpenThread on the TI CC2650.
+The CC2650 device is a member of the CC26xx family of cost-effective, ultralow power, 2.4-GHz RF devices. Very low active RF and MCU current and low-power mode current consumption provide excellent battery lifetime and allow for operation on small coin cell batteries and in energy-harvesting applications.
+
+The CC2650 device contains a 32-bit ARM Cortex-M3 processor that runs at 48 MHz as the main processor and a rich peripheral feature set that includes a unique ultralow power sensor controller. This sensor controller is ideal for interfacing external sensors and for collecting analog and digital data autonomously while the rest of the system is in sleep mode. Thus, the CC2650 device is ideal for applications within a whole range of products including industrial, consumer electronics, and medical.
+
+The Bluetooth Low Energy controller and the IEEE 802.15.4 MAC are embedded into ROM and are partly running on a separate ARM Cortex-M0 processor. This architecture improves overall system performance and power consumption and frees up flash memory for the application.
 
 More Information:
 * [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2650)

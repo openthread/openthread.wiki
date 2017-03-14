@@ -28,9 +28,13 @@ The nRF52840 SoC is built around a 32-bit ARM® Cortex™-M4F CPU with 1 MB flas
 
 Nordic Semiconductor provides full support for its platform within OpenThread and actively participates in the development of OpenThread by co-authoring the core of this stack.
 
+**Important notice**
+Due to legal restrictions support for hardware-accelerated cryptography utilizing ARM CryptoCell-310 is only available in mbedTLS library (libmbedcrypto.a) provided with the [nRF5 SDK for Thread](https://www.nordicsemi.com/eng/Products/nRF5-SDK-for-Thread). The library available in OpenThread repository does not support hardware acceleration. You can still use it, but the commissioning procedure takes much more time in such case. For the best performance and user experience, use the library provided with the SDK.
+
 More Information:
 * [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/nrf52840)
 * [Product Page](https://www.nordicsemi.com/eng/Products/nRF52840)
+* [nRF5 SDK for Thread](https://www.nordicsemi.com/eng/Products/nRF5-SDK-for-Thread)
 
 ### Texas Instruments CC2538
 

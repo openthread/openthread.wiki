@@ -35,6 +35,7 @@ Due to legal restrictions support for hardware-accelerated cryptography utilizin
 More Information:
 * [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/nrf52840)
 * [Product Page](https://www.nordicsemi.com/eng/Products/nRF52840)
+* [Press Release](https://www.nordicsemi.com/News/News-releases/Product-Related-News/Nordic-Semiconductor-launches-its-first-Thread-networking-solution-via-a-new-Thread-SDK-for-its-nRF52840-multi-protocol-SoC-that-supports-both-Bluetooth-low-energy-and-IEEE-802.15.4)
 * [nRF5 SDK for Thread](https://www.nordicsemi.com/eng/Products/nRF5-SDK-for-Thread)
 
 ### Texas Instruments CC2538

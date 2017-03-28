@@ -102,12 +102,12 @@ COMMISSIONER=1 JOINER=1 make -f examples/Makefile-cc2538
 Generate binary files to be used to flash the TI CC2538 device
 
 ```
-cd output/bin
+cd output/cc2538/bin
 arm-none-eabi-objcopy -O binary arm-none-eabi-ot-ncp-ftd arm-none-eabi-ot-ncp-ftd.bin
 arm-none-eabi-objcopy -O binary arm-none-eabi-ot-cli-ftd arm-none-eabi-ot-cli-ftd.bin
 arm-none-eabi-objcopy -O binary arm-none-eabi-ot-ncp-mtd arm-none-eabi-ot-ncp-mtd.bin
 arm-none-eabi-objcopy -O binary arm-none-eabi-ot-cli-mtd arm-none-eabi-ot-cli-mtd.bin
-cd ../../
+cd ../../../
 ```
 
 See more information and details [here](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2538).

@@ -131,12 +131,12 @@ COMMISSIONER=1 JOINER=1 make -f examples/Makefile-nrf52840
 Generate binary files to be used to flash the nRF52840 device
 
 ```
-cd output/bin
+cd output/nrf52840/bin
 arm-none-eabi-objcopy -O ihex arm-none-eabi-ot-ncp-ftd arm-none-eabi-ot-ncp-ftd.hex
 arm-none-eabi-objcopy -O ihex arm-none-eabi-ot-cli-ftd arm-none-eabi-ot-cli-ftd.hex
 arm-none-eabi-objcopy -O ihex arm-none-eabi-ot-ncp-mtd arm-none-eabi-ot-ncp-mtd.hex
 arm-none-eabi-objcopy -O ihex arm-none-eabi-ot-cli-mtd arm-none-eabi-ot-cli-mtd.hex
-cd ../../
+cd ../../../
 ```
 
 See more information and details [here](https://github.com/openthread/openthread/tree/master/examples/platforms/nrf52840).

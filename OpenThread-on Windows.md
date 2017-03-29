@@ -1,9 +1,14 @@
+- [Architecture](#architecture)
 - [Building OpenThread on Windows](#building-openthread-on-windows)
 - [Windows Test Image](#windows-test-image)
 - [Installing OpenThread on Windows](#installing-openthread-on-windows)
 - [Command Line Tool Usage](#command-line-tool-usage)
 - [Sample Universal App](#sample-universal-app)
 - [Running Python Certification Tests](#running-python-certification-tests)
+
+# Architecture
+
+Details on the architecture can be found [here](https://github.com/openthread/openthread/blob/master/examples/drivers/windows/README.md).
 
 # Building OpenThread on Windows
 

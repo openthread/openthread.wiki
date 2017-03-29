@@ -2,9 +2,9 @@
 - [Visual Studio 2015](#visual-studio-2015)
 - [Bash on Ubuntu on Windows](#bash-on-ubuntuon-windows)
     + [Setup](#setup)
-    + [Building POSIX](#Building-POSIX)
-    + [Building Texas Instruments CC2538](#Building-Texas-Instruments-CC2538)
-    + [Building Nordic Semiconductor nRF52840](#Building-Nordic-Semiconductor-nRF52840)
+    + [Building POSIX](#building-posix)
+    + [Building Texas Instruments CC2538](#building-texas-instruments-cc2538)
+    + [Building Nordic Semiconductor nRF52840](#building-nordic-semiconductor-nrf52840)
     + [Make Pretty](#make-pretty)
 
 ## Overview

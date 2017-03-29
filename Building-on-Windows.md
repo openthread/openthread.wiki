@@ -1,6 +1,11 @@
 - [Overview](#overview)
 - [Visual Studio 2015](#visual-studio-2015)
 - [Bash on Ubuntu on Windows](#bash-on-ubuntuon-windows)
+    + [Setup](#setup)
+    + [Building POSIX](#Building-POSIX)
+    + [Building Texas Instruments CC2538](#Building-Texas-Instruments-CC2538)
+    + [Building Nordic Semiconductor nRF52840](#Building-Nordic-Semiconductor-nRF52840)
+    + [Make Pretty](#make-pretty)
 
 ## Overview
 OpenThread can be built for a number of platforms:

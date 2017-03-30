@@ -108,10 +108,10 @@ Generate binary files to be used to flash the TI CC2538 device
 
 ```
 cd output/cc2538/bin
-arm-none-eabi-objcopy -O binary arm-none-eabi-ot-ncp-ftd arm-none-eabi-ot-ncp-ftd.bin
-arm-none-eabi-objcopy -O binary arm-none-eabi-ot-cli-ftd arm-none-eabi-ot-cli-ftd.bin
-arm-none-eabi-objcopy -O binary arm-none-eabi-ot-ncp-mtd arm-none-eabi-ot-ncp-mtd.bin
-arm-none-eabi-objcopy -O binary arm-none-eabi-ot-cli-mtd arm-none-eabi-ot-cli-mtd.bin
+arm-none-eabi-objcopy -O binary ot-ncp-ftd ot-ncp-ftd.bin
+arm-none-eabi-objcopy -O binary ot-cli-ftd ot-cli-ftd.bin
+arm-none-eabi-objcopy -O binary ot-ncp-mtd ot-ncp-mtd.bin
+arm-none-eabi-objcopy -O binary ot-cli-mtd ot-cli-mtd.bin
 cd ../../../
 ```
 
@@ -137,10 +137,10 @@ Generate binary files to be used to flash the nRF52840 device
 
 ```
 cd output/nrf52840/bin
-arm-none-eabi-objcopy -O ihex arm-none-eabi-ot-ncp-ftd arm-none-eabi-ot-ncp-ftd.hex
-arm-none-eabi-objcopy -O ihex arm-none-eabi-ot-cli-ftd arm-none-eabi-ot-cli-ftd.hex
-arm-none-eabi-objcopy -O ihex arm-none-eabi-ot-ncp-mtd arm-none-eabi-ot-ncp-mtd.hex
-arm-none-eabi-objcopy -O ihex arm-none-eabi-ot-cli-mtd arm-none-eabi-ot-cli-mtd.hex
+arm-none-eabi-objcopy -O ihex ot-ncp-ftd ot-ncp-ftd.hex
+arm-none-eabi-objcopy -O ihex ot-cli-ftd ot-cli-ftd.hex
+arm-none-eabi-objcopy -O ihex ot-ncp-mtd ot-ncp-mtd.hex
+arm-none-eabi-objcopy -O ihex ot-cli-mtd ot-cli-mtd.hex
 cd ../../../
 ```
 

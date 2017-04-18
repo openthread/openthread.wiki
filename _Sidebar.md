@@ -1,14 +1,22 @@
 Overview
 - [README](https://github.com/openthread/openthread)
-- [Platforms](https://github.com/openthread/openthread/wiki/Platforms)
 
 Guides
 - Get started
     + [Simulation Codelab](https://codelabs.developers.google.com/codelabs/openthread-simulation/#0)
-    + [Building on Windows](https://github.com/openthread/openthread/wiki/Building-on-Windows)
-- Build tools
-    + [Third-party Nest Labs build - GNU Autotools](https://github.com/openthread/openthread/tree/master/third_party/nlbuild-autotools/repo)
-    + [Other toolchains](https://github.com/openthread/openthread/wiki/Other-Toolchains)
+    + [Platform support](https://github.com/openthread/openthread/wiki/Platforms)
+    + [OpenThread on Windows](https://github.com/openthread/openthread/wiki/OpenThread-on%C2%A0Windows)
+- OpenThread
+    + Build tools
+        + [Third-party Nest Labs build - GNU Autotools](https://github.com/openthread/openthread/tree/master/third_party/nlbuild-autotools/repo)
+        + [Other toolchains](https://github.com/openthread/openthread/wiki/Other-Toolchains)
+    + Build examples
+        + [Dialog DA15000](https://github.com/openthread/openthread/blob/master/examples/platforms/da15000/README.md)
+        + [Nordic nRF52840](https://github.com/openthread/openthread/tree/master/examples/platforms/nrf52840)
+        + [TI CC2538](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2538/README.md)
+        + [TI CC2650](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2650/README.md)
+        + [POSIX Emulation](https://github.com/openthread/openthread/blob/master/examples/platforms/posix/README.md)
+        + [Windows 10](https://github.com/openthread/openthread/wiki/Building-on-Windows)
 - Development
     + [Style guide](https://github.com/openthread/openthread/blob/master/STYLE_GUIDE.md)
     + [How to contribute](https://github.com/openthread/openthread/blob/master/CONTRIBUTING.md)

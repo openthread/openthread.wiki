@@ -23,7 +23,6 @@ Guides
     + [Certification automation setup](https://github.com/openthread/openthread/wiki/Certification-Automation-Setup)
 
 Reference
-- [API reference](https://openthread.github.io/openthread/)
 - [Spinel Protocol](https://github.com/openthread/openthread/blob/master/doc/draft-spinel-protocol.txt)
 - Add-ons
     + [CLI reference (SoC)](https://github.com/openthread/openthread/tree/master/src/cli)

@@ -20,7 +20,7 @@ Guides
 - NCP Support
     + [wpantund](https://github.com/openthread/wpantund/wiki)
     + [Spinel Protocol](https://github.com/openthread/openthread/blob/master/doc/draft-spinel-protocol.txt)
-- Third Party Code
+- Build Support Packages
     + [Dialog](https://github.com/openthread/openthread/tree/master/third_party/dialog)
     + [mbed TLS](https://github.com/openthread/openthread/tree/master/third_party/mbedtls)
     + [Nordic](https://github.com/openthread/openthread/tree/master/third_party/NordicSemiconductor)

@@ -17,6 +17,14 @@ Guides
         + [TI CC2650](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2650/README.md)
         + [POSIX Emulation](https://github.com/openthread/openthread/blob/master/examples/platforms/posix/README.md)
         + [Windows 10](https://github.com/openthread/openthread/wiki/Building-on-Windows)
+- NCP Support
+    + [wpantund](https://github.com/openthread/wpantund/wiki)
+    + [Spinel Protocol](https://github.com/openthread/openthread/blob/master/doc/draft-spinel-protocol.txt)
+- Third Party Code
+    + [Dialog](https://github.com/openthread/openthread/tree/master/third_party/dialog)
+    + [mbed TLS](https://github.com/openthread/openthread/tree/master/third_party/mbedtls)
+    + [Nordic](https://github.com/openthread/openthread/tree/master/third_party/NordicSemiconductor)
+    + [Texas Instruments](https://github.com/openthread/openthread/tree/master/third_party/ti)
 - Development
     + [Style guide](https://github.com/openthread/openthread/blob/master/STYLE_GUIDE.md)
     + [How to contribute](https://github.com/openthread/openthread/blob/master/CONTRIBUTING.md)
@@ -32,7 +40,7 @@ Guides
     + [Certification automation setup](https://github.com/openthread/openthread/wiki/Certification-Automation-Setup)
 
 Reference
-- [Wpantund](https://github.com/openthread/openthread/wiki/Wpantund-Docs)
+- [wpantund](https://github.com/openthread/openthread/wiki/Wpantund-Docs)
 - [Spinel Protocol](https://github.com/openthread/openthread/blob/master/doc/draft-spinel-protocol.txt)
 - Add-ons
     + [CLI reference (SoC)](https://github.com/openthread/openthread/tree/master/src/cli)

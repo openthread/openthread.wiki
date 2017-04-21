@@ -18,7 +18,7 @@ Guides
         + [POSIX Emulation](https://github.com/openthread/openthread/blob/master/examples/platforms/posix/README.md)
         + [Windows 10](https://github.com/openthread/openthread/wiki/Building-on-Windows)
 - NCP Support
-    + [wpantund](https://github.com/openthread/wpantund/wiki)
+    + [wpantund](https://github.com/openthread/openthread/wiki/Wpantund-Docs)
     + [Spinel Protocol](https://github.com/openthread/openthread/blob/master/doc/draft-spinel-protocol.txt)
 - Build Support Packages
     + [Dialog](https://github.com/openthread/openthread/tree/master/third_party/dialog)
@@ -40,8 +40,8 @@ Guides
     + [Certification automation setup](https://github.com/openthread/openthread/wiki/Certification-Automation-Setup)
 
 Reference
-- [wpantund](https://github.com/openthread/openthread/wiki/Wpantund-Docs)
-- [Spinel Protocol](https://github.com/openthread/openthread/blob/master/doc/draft-spinel-protocol.txt)
+- [wpantund](https://github.com/openthread/wpantund/wiki)
+- [Spinel Protocol](https://github.com/openthread/openthread/tree/master/doc/spinel-protocol-src)
 - Add-ons
     + [CLI reference (SoC)](https://github.com/openthread/openthread/tree/master/src/cli)
     + [CLI reference (NCP)](https://github.com/openthread/openthread/tree/master/tools/spinel-cli)

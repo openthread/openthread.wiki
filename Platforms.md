@@ -1,6 +1,7 @@
 - [OpenThread Example Platforms](#openthread-example-platforms)
     + [Dialog DA15000](#dialog-da15000)
     + [Nordic Semiconductor nRF52840](#nordic-semiconductor-nrf52840)
+    + [Silicon Labs EFR32](#silicon-labs-efr32)
     + [Texas Instruments CC2538](#texas-instruments-cc2538)
     + [Texas Instruments CC2650](#texas-instruments-cc2650)
     + [Windows 10](#windows-10)
@@ -37,6 +38,14 @@ More Information:
 * [Product Page](https://www.nordicsemi.com/eng/Products/nRF52840)
 * [Press Release](https://www.nordicsemi.com/News/News-releases/Product-Related-News/Nordic-Semiconductor-launches-its-first-Thread-networking-solution-via-a-new-Thread-SDK-for-its-nRF52840-multi-protocol-SoC-that-supports-both-Bluetooth-low-energy-and-IEEE-802.15.4)
 * [nRF5 SDK for Thread](https://www.nordicsemi.com/eng/Products/nRF5-SDK-for-Thread)
+
+### Silicon Labs EFR32
+
+The Mighty Gecko family of SoCs is ideal for designing energy-friendly wireless connected IoT devices. Part of the Wireless Gecko portfolio, the Mighty Gecko supports zigbee and Thread wireless connectivity. Devices in the family also include Bluetooth low energy and 2.4 GHz and Sub-GHz proprietary protocol support. The single-die solution provides industry-leading energy efficiency, ultra-fast wakeup times, a scalable power amplifier, and no-compromise MCU features. The devices are well suited for battery operated applications as well as other systems requiring high performance and low energy consumption.
+
+More Information:
+* [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/efr32)
+* [Product Page](http://www.silabs.com/products/wireless/mesh-networking/efr32mg-mighty-gecko-zigbee-thread-soc)
 
 ### Texas Instruments CC2538
 

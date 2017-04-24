@@ -20,6 +20,7 @@ The Thread specification defines an IPv6-based reliable, secure and low-power wi
 OpenThread is known to run on the following platforms:
 * [Dialog OpenThread Sandbox Development Kit](http://www.dialog-semiconductor.com/openthread-sandbox-development-kit)
 * [Nordic Semiconductor nRF52840](https://www.nordicsemi.com/eng/Products/nRF52840)
+* [Silicon Labs EFR32](http://www.silabs.com/products/wireless/mesh-networking/efr32mg-mighty-gecko-zigbee-thread-soc)
 * [Texas Instruments CC2538](http://www.ti.com/product/CC2538)
 * [Texas Instruments CC2650](http://www.ti.com/product/CC2650)
 * [Zolertia Firefly](http://zolertia.io/product/hardware/firefly)

@@ -11,10 +11,11 @@ Guides
         + [Third-party Nest Labs build - GNU Autotools](https://github.com/openthread/openthread/tree/master/third_party/nlbuild-autotools/repo)
         + [Other toolchains](https://github.com/openthread/openthread/wiki/Other-Toolchains)
     + Build examples
-        + [Dialog DA15000](https://github.com/openthread/openthread/blob/master/examples/platforms/da15000/README.md)
+        + [Dialog DA15000](https://github.com/openthread/openthread/blob/master/examples/platforms/da15000/)
         + [Nordic nRF52840](https://github.com/openthread/openthread/tree/master/examples/platforms/nrf52840)
-        + [TI CC2538](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2538/README.md)
-        + [TI CC2650](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2650/README.md)
+        + [SiLabs EFR32](https://github.com/openthread/openthread/blob/master/examples/platforms/efr32/)
+        + [TI CC2538](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2538/)
+        + [TI CC2650](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2650/)
         + [POSIX Emulation](https://github.com/openthread/openthread/blob/master/examples/platforms/posix/README.md)
         + [Windows 10](https://github.com/openthread/openthread/wiki/Building-on-Windows)
 - NCP Support

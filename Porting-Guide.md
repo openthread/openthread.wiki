@@ -96,44 +96,48 @@ Update the script as follows:
 
 Example:
 
-    AC_ARG_WITH(examples,
+```
+AC_ARG_WITH(examples,
 
-         [AS_HELP_STRING([--with-examples=TARGET],
+     [AS_HELP_STRING([--with-examples=TARGET],
 
-             [Specify the examples from one of: none, posix, cc2538, cc2650, da15000, efr32, nrf52840 @<:@default=none@:>@.])],
-         [
-             case "${with_examples}" in
+         [Specify the examples from one of: none, posix, cc2538, cc2650, da15000, efr32, nrf52840 @<:@default=none@:>@.])],
+     [
+         case "${with_examples}" in
  
-             none|posix|cc2538|cc2650|da15000|efr32|nrf52840)
-                 ;;
-             *)
-                 AC_MSG_ERROR([Invalid value ${with_examples} for --with-examples])
-                 ;;
-             esac
-         ],
-         [with_examples=none])
+         none|posix|cc2538|cc2650|da15000|efr32|nrf52840)
+             ;;
+         *)
+             AC_MSG_ERROR([Invalid value ${with_examples} for --with-examples])
+             ;;
+         esac
+     ],
+     [with_examples=none])
+```
 
 1. Define a platform-specific C preprocessor symbol for the platform example and expose it. 
 
 Example:
 
-    case ${with_examples} in
+```
+case ${with_examples} in
 
-    ...
+...
 
-        efr32)
-            OPENTHREAD_EXAMPLES_EFR32=1
-            AC_DEFINE_UNQUOTED([OPENTHREAD_EXAMPLES_EFR32],[${OPENTHREAD_EXAMPLES_EFR32}],[Define to 1 if you want to use efr32 examples])
-            ;;
+    efr32)
+        OPENTHREAD_EXAMPLES_EFR32=1
+        AC_DEFINE_UNQUOTED([OPENTHREAD_EXAMPLES_EFR32],[${OPENTHREAD_EXAMPLES_EFR32}],[Define to 1 if you want to use efr32 examples])
+        ;;
 
-    ...
+...
 
-    esac
+esac
 
-    ...
+...
 
-    AC_SUBST(OPENTHREAD_EXAMPLES_EFR32)
-    AM_CONDITIONAL([OPENTHREAD_EXAMPLES_EFR32], [test "${OPENTHREAD_EXAMPLES}" = "efr32"])
+AC_SUBST(OPENTHREAD_EXAMPLES_EFR32)
+AM_CONDITIONAL([OPENTHREAD_EXAMPLES_EFR32], [test "${OPENTHREAD_EXAMPLES}" = "efr32"])
+```
 
 The platform-specific C preprocessor symbol will be exposed at `include/openthread-config.h`. By including the symbol in this header file, we can leverage it in our source code for preprocessor conditional compilation cases.
 
@@ -141,9 +145,11 @@ The platform-specific C preprocessor symbol will be exposed at `include/openthre
 
 Example:
 
-    AC_CONFIG_FILES ([
-           examples/platforms/efr32/Makefile
-    ])
+```
+AC_CONFIG_FILES ([
+       examples/platforms/efr32/Makefile
+])
+```
 
 ## 4.1.2 GNU Automake
 
@@ -177,64 +183,60 @@ Modify the following files to configure the linker:
 
 Example:
 
-    if OPENTHREAD_EXAMPLES_EFR32
-        LDADD_COMMON                                                      += \
-        $(top_builddir)/examples/platforms/efr32/libopenthread-efr32.a       \
+```
+if OPENTHREAD_EXAMPLES_EFR32
+    LDADD_COMMON                                                      += \
+    $(top_builddir)/examples/platforms/efr32/libopenthread-efr32.a       \
     $(top_srcdir)/third_party/silabs/gecko_sdk_suite/v1.0/platform/radio/rail_lib/autogen/librail_release/librail_efr32xg12_gcc_release.a \
-        $(NULL)
+    $(NULL)
 
-    LDFLAGS_COMMON                                                        += \
-        -T $(top_srcdir)/third_party/silabs/gecko_sdk_suite/v1.0/platform/Device/SiliconLabs/EFR32MG12P/Source/GCC/efr32mg12p.ld \
-        $(NULL)
-    endif # OPENTHREAD_EXAMPLES_EFR32
+LDFLAGS_COMMON                                                        += \
+    -T $(top_srcdir)/third_party/silabs/gecko_sdk_suite/v1.0/platform/Device/SiliconLabs/EFR32MG12P/Source/GCC/efr32mg12p.ld \
+    $(NULL)
+endif # OPENTHREAD_EXAMPLES_EFR32
+```
 
 ### 4.1.2.2 Subdirectory configuration
 
-Modify `[/openthread/examples/platforms/Makefile.am](https://github.com/openthread/openthread/blob/master/examples/platforms/Makefile.am)` to configure the package subdirectories for the new platform example. Add the new name in alphabetical order.
+Modify [`/openthread/examples/platforms/Makefile.am`](https://github.com/openthread/openthread/blob/master/examples/platforms/Makefile.am) to configure the package subdirectories for the new platform example. Add the new name in alphabetical order.
 
-	Example:
+Example:
 
-<table>
-<tbody>
-<tr>
-<td><em>Add platform subdirectory name at below list for 'make dist'</em><br>
-<br>
-<em># Always package (e.g. for 'make dist') these subdirectories.</em><br>
-<em> </em><br>
-<em> DIST_SUBDIRS                      = \</em><br>
-<em>     cc2538                                    \</em><br>
-<em>     cc2650                                    \</em><br>
-<em>     da15000                                  \</em><br>
-<em>     efr32                                        \</em><br>
-<em>     nrf52840                                  \</em><br>
-<em>     posix                                        \</em><br>
-<em>     utils                                          \</em><br>
-<em>     $(NULL)</em><br>
-<em> </em><br>
-<em># Always build (e.g. for 'make all') these subdirectories.</em><br>
-<br>
-<em>Append platform subdirectory name to SUBDIRS variable</em><br>
-<br>
-<em>if OPENTHREAD_EXAMPLES_EFR32</em><br>
-<em>    SUBDIRS                           += efr32</em><br>
-<em>Endif</em><br>
-<br>
-<em>Add platform subdirectory name at below list for 'make pretty'</em><br>
-<br>
-<em># Always pretty (e.g. for 'make pretty') these subdirectories.</em><br>
-<em> </em><br>
-<em> PRETTY_SUBDIRS                = \</em><br>
-<em>     cc2538                                    \</em><br>
-<em>     cc2650                                    \</em><br>
-<em>     da15000                                  \</em><br>
-<em>     efr32                                        \</em><br>
-<em>     nrf52840                                  \</em><br>
-<em>     posix                                        \</em><br>
-<em>     utils                                          \</em><br>
-<em>     $(NULL)</em></td>
-</tr>
-</tbody>
-</table>
+Add platform subdirectory name at below list for 'make dist':
+
+    # Always package (e.g. for 'make dist') these subdirectories.
+     
+    DIST_SUBDIRS                      = \
+        cc2538                                    \
+        cc2650                                    \
+        da15000                                  \
+        efr32                                        \
+        nrf52840                                  \
+        posix                                        \
+        utils                                          \
+        $(NULL)
+
+Append platform subdirectory name to SUBDIRS variable:
+
+    # Always build (e.g. for 'make all') these subdirectories.
+
+    if OPENTHREAD_EXAMPLES_EFR32
+        SUBDIRS                           += efr32
+    endif
+
+Add platform subdirectory name at below list for 'make pretty':
+
+    # Always pretty (e.g. for 'make pretty') these subdirectories.
+     
+    PRETTY_SUBDIRS                = \
+        cc2538                                    \
+        cc2650                                    \
+        da15000                                  \
+        efr32                                        \
+        nrf52840                                  \
+        posix                                        \
+        utils                                          \
+        $(NULL)
 
 ### 4.1.2.3 Toolchain startup code
 

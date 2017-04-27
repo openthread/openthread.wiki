@@ -88,7 +88,7 @@ Other build toolchains may be supported in the future, but are currently not in 
 
 The [Autoconf](https://www.gnu.org/software/autoconf/autoconf.html) script contains the basic system configuration options, including specific platform-relative macro definitions.  These macros can be exposed for conditional compilation in other Makefiles during the pre-compiling phase.
 
-The OpenThread Autoconf script is located at: `[/openthread/configure.ac](https://github.com/openthread/openthread/blob/master/configure.ac)`
+The OpenThread Autoconf script is located at: [`/openthread/configure.ac`](https://github.com/openthread/openthread/blob/master/configure.ac)
 
 Update the script as follows:
 
@@ -117,36 +117,33 @@ Example:
 
 Example:
 
-<table>
-<tbody>
-<tr>
-<td><em>case ${with_examples} in</em><br>
-<em>    efr32)</em><br>
-<em>           OPENTHREAD_EXAMPLES_EFR32=1</em><br>
-<em>             AC_DEFINE_UNQUOTED([OPENTHREAD_EXAMPLES_EFR32],[${OPENTHREAD_EXAMPLES_EFR32}],[Define to 1 if you want to use efr32 examples])</em><br>
-<em>esac</em><br>
-<br>
-<em>AC_SUBST(OPENTHREAD_EXAMPLES_EFR32)</em><br>
-<em>([OPENTHREAD_EXAMPLES_EFR32], [test "${OPENTHREAD_EXAMPLES}" = "efr32"])</em></td>
-</tr>
-</tbody>
-</table>
+    case ${with_examples} in
 
-> The platform-specific C preprocessor symbol will be exposed at `include/openthread-config.h`. By including the symbol in this header file, we can leverage it in our source code for preprocessor conditional compilation cases.
+    ...
+
+        efr32)
+            OPENTHREAD_EXAMPLES_EFR32=1
+            AC_DEFINE_UNQUOTED([OPENTHREAD_EXAMPLES_EFR32],[${OPENTHREAD_EXAMPLES_EFR32}],[Define to 1 if you want to use efr32 examples])
+            ;;
+
+    ...
+
+    esac
+
+    ...
+
+    AC_SUBST(OPENTHREAD_EXAMPLES_EFR32)
+    AM_CONDITIONAL([OPENTHREAD_EXAMPLES_EFR32], [test "${OPENTHREAD_EXAMPLES}" = "efr32"])
+
+The platform-specific C preprocessor symbol will be exposed at `include/openthread-config.h`. By including the symbol in this header file, we can leverage it in our source code for preprocessor conditional compilation cases.
 
 1. In the `AC_CONFIG_FILES` macro, add a Makefile output directory for the platform example.
 
-	Example:
+Example:
 
-<table>
-<tbody>
-<tr>
-<td><em>AC_CONFIG_FILES ([</em><br>
-<em>       examples/platforms/efr32/Makefile</em><br>
-<em>])</em></td>
-</tr>
-</tbody>
-</table>
+    AC_CONFIG_FILES ([
+           examples/platforms/efr32/Makefile
+    ])
 
 ## 4.1.2 GNU Automake
 
@@ -155,15 +152,15 @@ In this step, create and modify [Automake](https://www.gnu.org/software/automake
 The following platform-specific Automake files need to be created:
 
 -  `/openthread/examples/Makefile-<platform-name>
-`-  `/openthread/examples/platforms/<platform-name>/Makefile.am`
+-  `/openthread/examples/platforms/<platform-name>/Makefile.am`
 
-See the `[Makefile-efr32](https://github.com/openthread/openthread/blob/master/examples/Makefile-efr32)` and `[/platforms/efr32/Makefile.am](https://github.com/openthread/openthread/blob/master/examples/platforms/efr32/Makefile.am)` files in the `/openthread/examples` directory for sample implementations.
+See the [`Makefile-efr32`](https://github.com/openthread/openthread/blob/master/examples/Makefile-efr32) and [`/platforms/efr32/Makefile.am`](https://github.com/openthread/openthread/blob/master/examples/platforms/efr32/Makefile.am) files in the `/openthread/examples` directory for sample implementations.
 
 Existing Automake files that need to be modified:
 
--  `[/openthread/examples/apps/cli/Makefile.am](https://github.com/openthread/openthread/blob/master/examples/apps/cli/Makefile.am)
-`-  `[/openthread/examples/apps/ncp/Makefile.am](https://github.com/openthread/openthread/blob/master/examples/apps/ncp/Makefile.am)`
--  `[/openthread/examples/platforms/Makefile.am](https://github.com/openthread/openthread/blob/master/examples/platforms/Makefile.am)`
+-  [`/openthread/examples/apps/cli/Makefile.am`](https://github.com/openthread/openthread/blob/master/examples/apps/cli/Makefile.am)
+-  [`/openthread/examples/apps/ncp/Makefile.am`](https://github.com/openthread/openthread/blob/master/examples/apps/ncp/Makefile.am)
+-  [`/openthread/examples/platforms/Makefile.am`](https://github.com/openthread/openthread/blob/master/examples/platforms/Makefile.am)
 
 The sections below step through each creation and modification.
 
@@ -175,28 +172,21 @@ Configure the `ld` tool to point to the platform-specific linker script using th
 
 Modify the following files to configure the linker:
 
--  `[/openthread/examples/apps/cli/Makefile.am](https://github.com/openthread/openthread/blob/master/examples/apps/cli/Makefile.am)
-`-  `[/openthread/examples/apps/ncp/Makefile.am](https://github.com/openthread/openthread/blob/master/examples/apps/ncp/Makefile.am)`
+-  [`/openthread/examples/apps/cli/Makefile.am`](https://github.com/openthread/openthread/blob/master/examples/apps/cli/Makefile.am)
+-  [`/openthread/examples/apps/ncp/Makefile.am`](https://github.com/openthread/openthread/blob/master/examples/apps/ncp/Makefile.am)
 
-Example:	
+Example:
 
-<table>
-<tbody>
-<tr>
-<td><em>if OPENTHREAD_EXAMPLES_EFR32</em><br>
-<br>
-<em>     LDADD_COMMON                                                      +=                        \</em><br>
-<em>$(top_builddir)/examples/platforms/efr32/libopenthread-efr32.a       \           $(top_srcdir)/third_party/silabs/gecko_sdk_suite/v1.0/platform/radio/rail_lib/autogen/librail_release/librail_efr32xg12_gcc_release.a \</em><br>
-<em>$(NULL)</em><br>
-<br>
-<em>    LDFLAGS_COMMON                                                   +=                        \</em><br>
-<em>           -T     $(top_srcdir)/third_party/silabs/gecko_sdk_suite/v1.0/platform/Device/SiliconLabs/EFR32MG12P/Source/GCC/efr32mg12p.ld                                                                     \</em><br>
-<em>           $(NULL)</em><br>
-<br>
-<em>endif # OPENTHREAD_EXAMPLES_EFR32</em></td>
-</tr>
-</tbody>
-</table>
+    if OPENTHREAD_EXAMPLES_EFR32
+        LDADD_COMMON                                                      += \
+        $(top_builddir)/examples/platforms/efr32/libopenthread-efr32.a       \
+    $(top_srcdir)/third_party/silabs/gecko_sdk_suite/v1.0/platform/radio/rail_lib/autogen/librail_release/librail_efr32xg12_gcc_release.a \
+        $(NULL)
+
+    LDFLAGS_COMMON                                                        += \
+        -T $(top_srcdir)/third_party/silabs/gecko_sdk_suite/v1.0/platform/Device/SiliconLabs/EFR32MG12P/Source/GCC/efr32mg12p.ld \
+        $(NULL)
+    endif # OPENTHREAD_EXAMPLES_EFR32
 
 ### 4.1.2.2 Subdirectory configuration
 

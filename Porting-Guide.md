@@ -398,7 +398,7 @@ The Platform-specific API primarily provides initialization and deinitialization
 
 ## 4.2.9 README
 
-A detailed README is necessary to demonstrate how to build and run OpenThread on a new hardware platform. See the [EFR32 `README.md](https://github.com/openthread/openthread/blob/master/examples/platforms/efr32/README.md)` for an example.
+A detailed README is necessary to demonstrate how to build and run OpenThread on a new hardware platform. See the [EFR32 `README.md`](https://github.com/openthread/openthread/blob/master/examples/platforms/efr32/README.md) for an example.
 
 # 4.3 Implement advanced features
 
@@ -434,22 +434,18 @@ OpenThread does not enable those macros, therefore the symmetric crypto algorith
 
 To enable hardware acceleration within OpenThread, the following mbedTLS configuration header files should be added to the compile option flags in the platform example's Makefile:
 
--  Main configuration, which defines all necessary macros used in OpenThread: `/openthread/third-party/mbedtls/mbedtls-config.h
-`-  User-specific configuration, which defines alternate implementations of modules and functions: `/openthread/examples/platforms/<platform-name>/crypto/<platform-name>-mbedtls-config.h`
+-  Main configuration, which defines all necessary macros used in OpenThread: `/openthread/third-party/mbedtls/mbedtls-config.h`
+-  User-specific configuration, which defines alternate implementations of modules and functions: `/openthread/examples/platforms/<platform-name>/crypto/<platform-name>-mbedtls-config.h`
 
 Example:
 
-<table>
-<tbody>
-<tr>
-<td><em>EFR32_MBEDTLS_CPPFLAGS   = -DMBEDTLS_CONFIG_FILE='\"mbedtls-config.h\"'</em><br>
-<em>EFR32_MBEDTLS_CPPFLAGS += -DMBEDTLS_USER_CONFIG_FILE='\"efr32-mbedtls-config.h\"'</em></td>
-</tr>
-</tbody>
-</table>
+```
+EFR32_MBEDTLS_CPPFLAGS   = -DMBEDTLS_CONFIG_FILE='\"mbedtls-config.h\"'
+EFR32_MBEDTLS_CPPFLAGS += -DMBEDTLS_USER_CONFIG_FILE='\"efr32-mbedtls-config.h\"'
+```
 
 Commented macros in `mbedtls-config.h` are not mandatory, and can be enabled in the user-specific configuration header file for hardware acceleration.  
-For a complete example user-specific configuration, see the `[efr32-mbedtls-config](https://github.com/openthread/openthread/blob/master/examples/platforms/efr32/crypto/efr32-mbedtls-config.h).h` file.
+For a complete example user-specific configuration, see the [`efr32-mbedtls-config.h`](https://github.com/openthread/openthread/blob/master/examples/platforms/efr32/crypto/efr32-mbedtls-config.h) file.
 
 ### 4.3.3.1 Hardware Acceleration for AES module
 
@@ -481,198 +477,169 @@ Basic validation is necessary to verify that OpenThread has been successfully po
 
 ## 4.4.1 General validation steps
 
-1. Demonstrate a successful build by compiling the example OpenThread applications for the target platform.
+1. Demonstrate a successful build by compiling the example OpenThread application for the target platform.
 
-	Example (compile OpenThread CLI application example):
-
-<table>
-<tbody>
-<tr>
-<td><em>$ ./bootstrap</em><br>
-<em>$ make -f examples/Makefile-efr32 COMMISSIONER=1 JOINER=1</em></td>
-</tr>
-</tbody>
-</table>
+```
+$ ./bootstrap
+$ make -f examples/Makefile-efr32 COMMISSIONER=1 JOINER=1
+```
 
 1. Demonstrate successful OpenThread execution and UART capability by interacting with the CLI.
 
-	Example:
+Open terminal to `/dev/ttyACM0` (serial port settings: 115200 8-N-1). Type `help` for a list of commands:
 
-<table>
-<tbody>
-<tr>
-<td><em>Open terminal to `/dev/ttyACM0` (serial port settings: 115200 8-N-1). Type `help` for a list of commands.</em><br>
-<em>  > help</em><br>
-<em>  help</em><br>
-<em>  channel</em><br>
-<em>  childtimeout</em><br>
-<em>  contextreusedelay</em><br>
-<em>  extaddr</em><br>
-<em>  extpanid</em><br>
-<em>  ipaddr</em><br>
-<em>  keysequence</em><br>
-<em>  leaderweight</em><br>
-<em>  masterkey</em><br>
-<em>  mode</em><br>
-<em>  netdataregister</em><br>
-<em>  networkidtimeout</em><br>
-<em>  networkname</em><br>
-<em>  panid</em><br>
-<em>  ping</em><br>
-<em>  prefix</em><br>
-<em>  releaserouterid</em><br>
-<em>  rloc16</em><br>
-<em>  route</em><br>
-<em>  routerupgradethreshold</em><br>
-<em>  scan</em><br>
-<em>  start</em><br>
-<em>  state</em><br>
-<em>  stop</em><br>
-<em>  whitelist</em></td>
-</tr>
-</tbody>
-</table>
+```
+> help
+help
+channel
+childtimeout
+contextreusedelay
+extaddr
+extpanid
+ipaddr
+keysequence
+leaderweight
+masterkey
+mode
+netdataregister
+networkidtimeout
+networkname
+panid
+ping
+prefix
+releaserouterid
+rloc16
+route
+routerupgradethreshold
+scan
+start
+state
+stop
+whitelist
+```
 
 1. Demonstrate successful protocol timers by forming a Thread Network and verifying the node has transitioned to the Leader state.
 
-	Example:
+```
+> panid 0xface
+Done
+> ifconfig up
+Done
+> thread start
+Done
+```
+ 
+Wait a couple of seconds...
 
-<table>
-<tbody>
-<tr>
-<td><em>> panid 0xface</em><br>
-<em>Done</em><br>
-<em>> ifconfig up</em><br>
-<em>Done</em><br>
-<em>> thread start</em><br>
-<em>Done</em><br>
-<em> </em><br>
-<em>wait a couple of seconds...</em><br>
-<em> </em><br>
-<em>> state</em><br>
-<em>leader</em><br>
-<em>Done</em></td>
-</tr>
-</tbody>
-</table>
+```
+> state
+leader
+Done
+```
 
 1. Demonstrate successful radio communication by attaching a second node to the newly-formed Thread Network.
 
-	Example:
-
-<table>
-<tbody>
-<tr>
-<td><em>> panid 0xface</em><br>
-<em>Done</em><br>
-<em>> routerselectionjitter 1</em><br>
-<em>Done</em><br>
-<em>> ifconfig up</em><br>
-<em>Done</em><br>
-<em>> thread start</em><br>
-<em>Done</em><br>
-<em> </em><br>
-<em>wait a couple of seconds...</em><br>
-<em> </em><br>
-<em>> state</em><br>
-<em>router</em><br>
-<em>Done</em></td>
-</tr>
-</tbody>
-</table>
+```
+> panid 0xface
+Done
+> routerselectionjitter 1
+Done
+> ifconfig up
+Done
+> thread start
+Done
+ 
+Wait a couple of seconds...
+ 
+> state
+router
+Done
+```
 
 1. Demonstrate successful data path communication by sending/receiving ICMPv6 Echo request/response messages.
 
-	Example:
+List all IPv6 addresses of Leader:
 
-<table>
-<tbody>
-<tr>
-<td><em>List all IPv6 addresses of Leader.</em><br>
-<br>
-<em>> ipaddr</em><br>
-<em>fdde:ad00:beef:0:0:ff:fe00:fc00</em><br>
-<em>fdde:ad00:beef:0:0:ff:fe00:800</em><br>
-<em>fdde:ad00:beef:0:5b:3bcd:deff:7786</em><br>
-<em>fe80:0:0:0:6447:6e10:cf7:ee29</em><br>
-<em>Done</em><br>
-<br>
-<em>Send an ICMPv6 ping from Router to Leader's Mesh-EID IPv6 address.</em><br>
-<em>> ping fdde:ad00:beef:0:5b:3bcd:deff:7786</em><br>
-<em>8 bytes from fdde:ad00:beef:0:5b:3bcd:deff:7786: icmp_seq=1 hlim=64 time=24ms</em></td>
-</tr>
-</tbody>
-</table>
+```
+> ipaddr
+fdde:ad00:beef:0:0:ff:fe00:fc00
+fdde:ad00:beef:0:0:ff:fe00:800
+fdde:ad00:beef:0:5b:3bcd:deff:7786
+fe80:0:0:0:6447:6e10:cf7:ee29
+Done
+```
+
+Send an ICMPv6 ping from Router to Leader's Mesh-EID IPv6 address:
+
+```
+> ping fdde:ad00:beef:0:5b:3bcd:deff:7786
+8 bytes from fdde:ad00:beef:0:5b:3bcd:deff:7786: icmp_seq=1 hlim=64 time=24ms
+```
 
 1. Demonstrate non-volatile functionality by resetting the device and validating its reattachment to the same network without user intervention.
 
-> Example:
-<table>
-<tbody>
-<tr>
-<td><em>Start a Thread Network</em><br>
-<em>> panid 0xface</em><br>
-<em>> ifconfig up</em><br>
-<em>> thread start</em><br>
-<br>
-<em>Wait a couple of seconds …</em><br>
-<br>
-<em>Verify that the active dataset has been stored in non-volatile storage.</em><br>
-<br>
-<em>> dataset active</em><br>
-<em>Active Timestamp: 0</em><br>
-<em>Channel: 11</em><br>
-<em>Channel Mask Page 0: e0ff1f00                                                                 </em><br>
-<em>Ext PAN ID: 12e7b0df163a1459                                                                  </em><br>
-<em>Mesh Local Prefix: fd12:e7b0:df16:0/64                                                        </em><br>
-<em>Master Key: 00112233445566778899aabbccddeeff                                                  </em><br>
-<em>Network Name: Test Network                                                                    </em><br>
-<em>PAN ID: 0x1eff</em><br>
-<em>PSKc: 00000000000000000000000000000000</em><br>
-<em>Security Policy: 672, onrcb</em><br>
-<em>Done</em><br>
-<br>
-<em>Reset device and then reattach to the Thread network without user intervention.</em><br>
-<br>
-<em>> reset</em><br>
-<em>> ifconfig up</em><br>
-<em>Done</em><br>
-<em>>thread start</em><br>
-<em>Done</em><br>
-<br>
-<em>Wait a couple of seconds and verify the device has reattached to network successfully</em><br>
-<br>
-<em>> panid</em><br>
-<em>0xface</em><br>
-<em>Done</em><br>
-<em>> state</em><br>
-<em>Router</em><br>
-<em>Done</em></td>
-</tr>
-</tbody>
-</table>
+Start a Thread Network:
+
+```
+> panid 0xface
+> ifconfig up
+> thread start
+```
+
+Wait a couple of seconds and verify that the active dataset has been stored in non-volatile storage:
+
+```
+> dataset active
+Active Timestamp: 0
+Channel: 11
+Channel Mask Page 0: e0ff1f00                                                                 
+Ext PAN ID: 12e7b0df163a1459                                                                  
+Mesh Local Prefix: fd12:e7b0:df16:0/64                                                        
+Master Key: 00112233445566778899aabbccddeeff                                                  
+Network Name: Test Network                                                                    
+PAN ID: 0x1eff
+PSKc: 00000000000000000000000000000000
+Security Policy: 672, onrcb
+Done
+```
+
+Reset device and reattach to the Thread network without user intervention:
+
+```
+> reset
+> ifconfig up
+Done
+>thread start
+Done
+```
+
+Wait a couple of seconds and verify the device has reattached to network successfully:
+
+```
+> panid
+0xface
+Done
+> state
+Router
+Done
+```
 
 1. Demonstrate random number generation by executing the `factoryreset` command and verifying a new random extended address.
 
-	Example:
+```
+> extaddr
+a660421703f3fdc3
+Done
+> factoryreset
+```
 
-<table>
-<tbody>
-<tr>
-<td><em>> extaddr</em><br>
-<em>a660421703f3fdc3</em><br>
-<em>Done</em><br>
-<br>
-<em>> factoryreset</em><br>
-<br>
-<em>Wait a couple seconds…</em><br>
-<br>
-<em>> extaddr</em><br>
-<em>9a8ed90715a5f7b6</em><br>
-<em>Done</em></td>
-</tr>
-</tbody>
-</table>
+Wait a couple of seconds...
+
+```
+> extaddr
+9a8ed90715a5f7b6
+Done
+```
 
 ## 4.4.2 Thread Certification
 

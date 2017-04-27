@@ -440,7 +440,7 @@ To enable hardware acceleration within OpenThread, the following mbedTLS configu
 Example:
 
 ```
-EFR32_MBEDTLS_CPPFLAGS   = -DMBEDTLS_CONFIG_FILE='\"mbedtls-config.h\"'
+EFR32_MBEDTLS_CPPFLAGS  = -DMBEDTLS_CONFIG_FILE='\"mbedtls-config.h\"'
 EFR32_MBEDTLS_CPPFLAGS += -DMBEDTLS_USER_CONFIG_FILE='\"efr32-mbedtls-config.h\"'
 ```
 

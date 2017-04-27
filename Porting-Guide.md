@@ -204,39 +204,45 @@ Example:
 
 Add platform subdirectory name at below list for 'make dist':
 
-    # Always package (e.g. for 'make dist') these subdirectories.
+```
+# Always package (e.g. for 'make dist') these subdirectories.
      
-    DIST_SUBDIRS                      = \
-        cc2538                                    \
-        cc2650                                    \
-        da15000                                  \
-        efr32                                        \
-        nrf52840                                  \
-        posix                                        \
-        utils                                          \
-        $(NULL)
+DIST_SUBDIRS                      = \
+    cc2538                                    \
+    cc2650                                    \
+    da15000                                  \
+    efr32                                        \
+    nrf52840                                  \
+    posix                                        \
+    utils                                          \
+    $(NULL)
+```
 
 Append platform subdirectory name to SUBDIRS variable:
 
-    # Always build (e.g. for 'make all') these subdirectories.
+```
+# Always build (e.g. for 'make all') these subdirectories.
 
-    if OPENTHREAD_EXAMPLES_EFR32
-        SUBDIRS                           += efr32
-    endif
+if OPENTHREAD_EXAMPLES_EFR32
+    SUBDIRS                           += efr32
+endif
+````
 
 Add platform subdirectory name at below list for 'make pretty':
 
-    # Always pretty (e.g. for 'make pretty') these subdirectories.
+```
+# Always pretty (e.g. for 'make pretty') these subdirectories.
      
-    PRETTY_SUBDIRS                = \
-        cc2538                                    \
-        cc2650                                    \
-        da15000                                  \
-        efr32                                        \
-        nrf52840                                  \
-        posix                                        \
-        utils                                          \
-        $(NULL)
+PRETTY_SUBDIRS                = \
+    cc2538                                    \
+    cc2650                                    \
+    da15000                                  \
+    efr32                                        \
+    nrf52840                                  \
+    posix                                        \
+    utils                                          \
+    $(NULL)
+```
 
 ### 4.1.2.3 Toolchain startup code
 
@@ -254,17 +260,13 @@ The startup code (C or assembly source code) must be added to the platform-speci
 
 Example:
 
-<table>
-<tbody>
-<tr>
-<td>libopenthread_efr32_a_SOURCES   =                                                                                                                \<br>
-@top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/hardware/kit/common/bsp/bsp_bcc.c                                     \<br>
-@top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/hardware/kit/common/bsp/bsp_stk.c                                       \              @top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/platform/Device/SiliconLabs/EFR32MG12P/Source/system_efr32mg12p.c      \    @top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/platform/Device/SiliconLabs/EFR32MG12P/Source/GCC/startup_efr32mg12p.c \</td>
-</tr>
-</tbody>
-</table>
+```
+libopenthread_efr32_a_SOURCES   =                                                                                                                \
+@top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/hardware/kit/common/bsp/bsp_bcc.c                                     \
+@top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/hardware/kit/common/bsp/bsp_stk.c                                       \              @top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/platform/Device/SiliconLabs/EFR32MG12P/Source/system_efr32mg12p.c      \    @top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/platform/Device/SiliconLabs/EFR32MG12P/Source/GCC/startup_efr32mg12p.c \
+```
 
-**Note:** Any non-original derivative code (for example, linker script or toolchain startup code) must be contained in `[/openthread/third_party](https://github.com/openthread/openthread/tree/master/third_party).`
+**Note:** Any non-original derivative code (for example, linker script or toolchain startup code) must be contained in [`/openthread/third_party`](https://github.com/openthread/openthread/tree/master/third_party).
 
 # 4.2 Implement Platform Abstraction Layer APIs
 
@@ -272,42 +274,12 @@ All Platform Abstraction Layer APIs must be implemented as mandatory components,
 
 API files should be placed in the following directories:
 
-<table>
-<tbody>
-<tr>
-<td>Platform-specific PAL implementation</td>
-<td><p><pre>
-/openthread/examples/platforms/<platform-name>
-</pre></p>
-
-</td>
-</tr>
-<tr>
-<td>Header files — Non-volatile storage API</td>
-<td><p><pre>
-/openthread/examples/platforms/utils
-</pre></p>
-
-</td>
-</tr>
-<tr>
-<td>All other header files</td>
-<td><p><pre>
-/openthread/include/openthread/platform
-</pre></p>
-
-</td>
-</tr>
-<tr>
-<td>HAL BSP</td>
-<td><p><pre>
-/openthread/third_party/<platform-name>
-</pre></p>
-
-</td>
-</tr>
-</tbody>
-</table>
+Type | Directory
+------|------
+Platform-specific PAL implementation | `/openthread/examples/platforms/<platform-name>`
+Header files — Non-volatile storage API | `/openthread/examples/platforms/utils`
+All other header files | `/openthread/include/openthread/platform`
+HAL BSP | `/openthread/third_party/<platform-name>`
 
 ## 4.2.1 Alarm
 

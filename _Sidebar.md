@@ -18,6 +18,7 @@ Guides
         + [TI CC2650](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2650/)
         + [POSIX Emulation](https://github.com/openthread/openthread/blob/master/examples/platforms/posix/README.md)
         + [Windows 10](https://github.com/openthread/openthread/wiki/Building-on-Windows)
+    + [Porting Guide](https://github.com/openthread/openthread/wiki/Porting-Guide)
 - NCP Support
     + [wpantund](https://github.com/openthread/openthread/wiki/Wpantund-Docs)
     + [Spinel Protocol](https://github.com/openthread/openthread/blob/master/doc/draft-spinel-protocol.txt)

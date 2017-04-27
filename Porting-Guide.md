@@ -94,62 +94,62 @@ Update the script as follows:
 
 1. In the `AC_ARG_WITH` macro, add the new hardware platform example name. Platform example name should be added in alphabetical order.
 
-Example:
+    Example:
 
-```
-AC_ARG_WITH(examples,
+    ```
+    AC_ARG_WITH(examples,
 
-     [AS_HELP_STRING([--with-examples=TARGET],
+         [AS_HELP_STRING([--with-examples=TARGET],
 
-         [Specify the examples from one of: none, posix, cc2538, cc2650, da15000, efr32, nrf52840 @<:@default=none@:>@.])],
-     [
-         case "${with_examples}" in
+             [Specify the examples from one of: none, posix, cc2538, cc2650, da15000, efr32, nrf52840 @<:@default=none@:>@.])],
+         [
+             case "${with_examples}" in
  
-         none|posix|cc2538|cc2650|da15000|efr32|nrf52840)
-             ;;
-         *)
-             AC_MSG_ERROR([Invalid value ${with_examples} for --with-examples])
-             ;;
-         esac
-     ],
-     [with_examples=none])
-```
+             none|posix|cc2538|cc2650|da15000|efr32|nrf52840)
+                 ;;
+             *)
+                 AC_MSG_ERROR([Invalid value ${with_examples} for --with-examples])
+                 ;;
+             esac
+         ],
+         [with_examples=none])
+    ```
 
 1. Define a platform-specific C preprocessor symbol for the platform example and expose it. 
 
-Example:
+    Example:
 
-```
-case ${with_examples} in
+    ```
+    case ${with_examples} in
 
-...
+    ...
 
-    efr32)
-        OPENTHREAD_EXAMPLES_EFR32=1
-        AC_DEFINE_UNQUOTED([OPENTHREAD_EXAMPLES_EFR32],[${OPENTHREAD_EXAMPLES_EFR32}],[Define to 1 if you want to use efr32 examples])
-        ;;
+        efr32)
+            OPENTHREAD_EXAMPLES_EFR32=1
+            AC_DEFINE_UNQUOTED([OPENTHREAD_EXAMPLES_EFR32],[${OPENTHREAD_EXAMPLES_EFR32}],[Define to 1 if you want to use efr32 examples])
+            ;;
 
-...
+    ...
 
-esac
+    esac
 
-...
+    ...
 
-AC_SUBST(OPENTHREAD_EXAMPLES_EFR32)
-AM_CONDITIONAL([OPENTHREAD_EXAMPLES_EFR32], [test "${OPENTHREAD_EXAMPLES}" = "efr32"])
-```
+    AC_SUBST(OPENTHREAD_EXAMPLES_EFR32)
+    AM_CONDITIONAL([OPENTHREAD_EXAMPLES_EFR32], [test "${OPENTHREAD_EXAMPLES}" = "efr32"])
+    ```
 
-The platform-specific C preprocessor symbol will be exposed at `include/openthread-config.h`. By including the symbol in this header file, we can leverage it in our source code for preprocessor conditional compilation cases.
+    The platform-specific C preprocessor symbol will be exposed at `include/openthread-config.h`. By including the symbol in this header file, we can leverage it in our source code for preprocessor conditional compilation cases.
 
 1. In the `AC_CONFIG_FILES` macro, add a Makefile output directory for the platform example.
 
-Example:
+    Example:
 
-```
-AC_CONFIG_FILES ([
-       examples/platforms/efr32/Makefile
-])
-```
+    ```
+    AC_CONFIG_FILES ([
+           examples/platforms/efr32/Makefile
+    ])
+    ```
 
 ## 4.1.2 GNU Automake
 
@@ -410,7 +410,7 @@ IEEE 802.15.4 defines two kinds of data transmission methods between parent and 
 
 -  **Direct Transmission** — parent sends a data frame directly to the end device  
 
--  **Indirect Transmission **— parent holds data until requested by its intended end device
+-  **Indirect Transmission** — parent holds data until requested by its intended end device
 
 In the Indirect case, a child end device must first poll the parent to determine whether any data is available for it. To do this, the child sends a data request, which the parent acknowledges. The parent then determines whether it has any data for the child device; if so, it sends a data packet to the child device, which acknowledges receipt of the data.
 
@@ -479,167 +479,167 @@ Basic validation is necessary to verify that OpenThread has been successfully po
 
 1. Demonstrate a successful build by compiling the example OpenThread application for the target platform.
 
-```
-$ ./bootstrap
-$ make -f examples/Makefile-efr32 COMMISSIONER=1 JOINER=1
-```
+    ```
+    $ ./bootstrap
+    $ make -f examples/Makefile-efr32 COMMISSIONER=1 JOINER=1
+    ```
 
 1. Demonstrate successful OpenThread execution and UART capability by interacting with the CLI.
 
-Open terminal to `/dev/ttyACM0` (serial port settings: 115200 8-N-1). Type `help` for a list of commands:
+    Open terminal to `/dev/ttyACM0` (serial port settings: 115200 8-N-1). Type `help` for a list of commands:
 
-```
-> help
-help
-channel
-childtimeout
-contextreusedelay
-extaddr
-extpanid
-ipaddr
-keysequence
-leaderweight
-masterkey
-mode
-netdataregister
-networkidtimeout
-networkname
-panid
-ping
-prefix
-releaserouterid
-rloc16
-route
-routerupgradethreshold
-scan
-start
-state
-stop
-whitelist
-```
+    ```
+    > help
+    help
+    channel
+    childtimeout
+    contextreusedelay
+    extaddr
+    extpanid
+    ipaddr
+    keysequence
+    leaderweight
+    masterkey
+    mode
+    netdataregister
+    networkidtimeout
+    networkname
+    panid
+    ping
+    prefix
+    releaserouterid
+    rloc16
+    route
+    routerupgradethreshold
+    scan
+    start
+    state
+    stop
+    whitelist
+    ```
 
 1. Demonstrate successful protocol timers by forming a Thread Network and verifying the node has transitioned to the Leader state.
 
-```
-> panid 0xface
-Done
-> ifconfig up
-Done
-> thread start
-Done
-```
+    ```
+    > panid 0xface
+    Done
+    > ifconfig up
+    Done
+    > thread start
+    Done
+    ```
  
-Wait a couple of seconds...
+    Wait a couple of seconds...
 
-```
-> state
-leader
-Done
-```
+    ```
+    > state
+    leader
+    Done
+    ```
 
 1. Demonstrate successful radio communication by attaching a second node to the newly-formed Thread Network.
 
-```
-> panid 0xface
-Done
-> routerselectionjitter 1
-Done
-> ifconfig up
-Done
-> thread start
-Done
+    ```
+    > panid 0xface
+    Done
+    > routerselectionjitter 1
+    Done
+    > ifconfig up
+    Done
+    > thread start
+    Done
  
-Wait a couple of seconds...
+    Wait a couple of seconds...
  
-> state
-router
-Done
-```
+    > state
+    router
+    Done
+    ```
 
 1. Demonstrate successful data path communication by sending/receiving ICMPv6 Echo request/response messages.
 
-List all IPv6 addresses of Leader:
+    List all IPv6 addresses of Leader:
 
-```
-> ipaddr
-fdde:ad00:beef:0:0:ff:fe00:fc00
-fdde:ad00:beef:0:0:ff:fe00:800
-fdde:ad00:beef:0:5b:3bcd:deff:7786
-fe80:0:0:0:6447:6e10:cf7:ee29
-Done
-```
+    ```
+    > ipaddr
+    fdde:ad00:beef:0:0:ff:fe00:fc00
+    fdde:ad00:beef:0:0:ff:fe00:800
+    fdde:ad00:beef:0:5b:3bcd:deff:7786
+    fe80:0:0:0:6447:6e10:cf7:ee29
+    Done
+    ```
 
-Send an ICMPv6 ping from Router to Leader's Mesh-EID IPv6 address:
+    Send an ICMPv6 ping from Router to Leader's Mesh-EID IPv6 address:
 
-```
-> ping fdde:ad00:beef:0:5b:3bcd:deff:7786
-8 bytes from fdde:ad00:beef:0:5b:3bcd:deff:7786: icmp_seq=1 hlim=64 time=24ms
-```
+    ```
+    > ping fdde:ad00:beef:0:5b:3bcd:deff:7786
+    8 bytes from fdde:ad00:beef:0:5b:3bcd:deff:7786: icmp_seq=1 hlim=64 time=24ms
+    ```
 
 1. Demonstrate non-volatile functionality by resetting the device and validating its reattachment to the same network without user intervention.
 
-Start a Thread Network:
+    Start a Thread Network:
 
-```
-> panid 0xface
-> ifconfig up
-> thread start
-```
+    ```
+    > panid 0xface
+    > ifconfig up
+    > thread start
+    ```
 
-Wait a couple of seconds and verify that the active dataset has been stored in non-volatile storage:
+    Wait a couple of seconds and verify that the active dataset has been stored in non-volatile storage:
 
-```
-> dataset active
-Active Timestamp: 0
-Channel: 11
-Channel Mask Page 0: e0ff1f00                                                                 
-Ext PAN ID: 12e7b0df163a1459                                                                  
-Mesh Local Prefix: fd12:e7b0:df16:0/64                                                        
-Master Key: 00112233445566778899aabbccddeeff                                                  
-Network Name: Test Network                                                                    
-PAN ID: 0x1eff
-PSKc: 00000000000000000000000000000000
-Security Policy: 672, onrcb
-Done
-```
+    ```
+    > dataset active
+    Active Timestamp: 0
+    Channel: 11
+    Channel Mask Page 0: e0ff1f00                                                                 
+    Ext PAN ID: 12e7b0df163a1459                                                                  
+    Mesh Local Prefix: fd12:e7b0:df16:0/64                                                        
+    Master Key: 00112233445566778899aabbccddeeff                                                  
+    Network Name: Test Network                                                                    
+    PAN ID: 0x1eff
+    PSKc: 00000000000000000000000000000000
+    Security Policy: 672, onrcb
+    Done
+    ```
 
-Reset device and reattach to the Thread network without user intervention:
+    Reset device and reattach to the Thread network without user intervention:
 
-```
-> reset
-> ifconfig up
-Done
->thread start
-Done
-```
+    ```
+    > reset
+    > ifconfig up
+    Done
+    >thread start
+    Done
+    ```
 
-Wait a couple of seconds and verify the device has reattached to network successfully:
+    Wait a couple of seconds and verify the device has reattached to network successfully:
 
-```
-> panid
-0xface
-Done
-> state
-Router
-Done
-```
+    ```
+    > panid
+    0xface
+    Done
+    > state
+    Router
+    Done
+    ```
 
 1. Demonstrate random number generation by executing the `factoryreset` command and verifying a new random extended address.
 
-```
-> extaddr
-a660421703f3fdc3
-Done
-> factoryreset
-```
+    ```
+    > extaddr
+    a660421703f3fdc3
+    Done
+    > factoryreset
+    ```
 
-Wait a couple of seconds...
+    Wait a couple of seconds...
 
-```
-> extaddr
-9a8ed90715a5f7b6
-Done
-```
+    ```
+    > extaddr
+    9a8ed90715a5f7b6
+    Done
+    ```
 
 ## 4.4.2 Thread Certification
 

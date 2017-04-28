@@ -57,7 +57,7 @@ OpenThread requires the following platform services:
 
 # 3. OpenThread Platform Abstraction Layer
 
-OpenThread is OS and platform agnostic, with a narrow Platform Abstraction Layer (PAL).  This PAL defines (white blocks in Figure 1):
+OpenThread is OS and platform agnostic, with a narrow Platform Abstraction Layer (PAL).  This PAL defines (white blocks in _Figure 1_):
 
 -  [Alarm interface for free-running timer with alarm](#421-alarm)
 -  [Bus interfaces (UART, SPI) for communicating CLI and Spinel messages](#422-uart-optional-but-highly-recommended)
@@ -70,7 +70,7 @@ OpenThread is OS and platform agnostic, with a narrow Platform Abstraction Layer
 
 All APIs should be implemented based on the underlying Hardware Abstraction Layer (HAL) Build Support Package (BSP).
 
-![image](insert_image_url_here)
+<img src="https://gist.githubusercontent.com/Vyrastas/0489e2c081c0444c2462dcee54962cb7/raw/7f8620c6ab08f44b6001b532edd4c6c5994ffbb7/ot-arch-porting_2x.png" width="700" alt="Architecture - Porting">
 
 _Figure 1_
 
@@ -410,9 +410,11 @@ Some advanced features are optional, depending on whether or not they are suppor
 
 IEEE 802.15.4 defines two kinds of data transmission methods between parent and child: direct transmission and indirect transmission. The latter is designed primarily for sleepy end devices (SEDs) which sleep most of the time, periodically waking to poll the parent for queued data.  
 
--  **Direct Transmission** — parent sends a data frame directly to the end device  
+-  **Direct Transmission** — parent sends a data frame directly to the end device
+    <img src="https://gist.githubusercontent.com/Vyrastas/0489e2c081c0444c2462dcee54962cb7/raw/7f8620c6ab08f44b6001b532edd4c6c5994ffbb7/auto-frame-direct_2x.png" width="400">
 
 -  **Indirect Transmission** — parent holds data until requested by its intended end device
+    <img src="https://gist.githubusercontent.com/Vyrastas/0489e2c081c0444c2462dcee54962cb7/raw/7f8620c6ab08f44b6001b532edd4c6c5994ffbb7/auto-frame-indirect_2x.png" width="400">
 
 In the Indirect case, a child end device must first poll the parent to determine whether any data is available for it. To do this, the child sends a data request, which the parent acknowledges. The parent then determines whether it has any data for the child device; if so, it sends a data packet to the child device, which acknowledges receipt of the data.
 

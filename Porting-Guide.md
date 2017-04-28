@@ -207,14 +207,14 @@ Add platform subdirectory name at below list for 'make dist':
 ```
 # Always package (e.g. for 'make dist') these subdirectories.
      
-DIST_SUBDIRS                      = \
-    cc2538                                    \
-    cc2650                                    \
-    da15000                                  \
-    efr32                                        \
-    nrf52840                                  \
-    posix                                        \
-    utils                                          \
+DIST_SUBDIRS                           = \
+    cc2538                               \
+    cc2650                               \
+    da15000                              \
+    efr32                                \
+    nrf52840                             \
+    posix                                \
+    utils                                \
     $(NULL)
 ```
 
@@ -233,14 +233,14 @@ Add platform subdirectory name at below list for 'make pretty':
 ```
 # Always pretty (e.g. for 'make pretty') these subdirectories.
      
-PRETTY_SUBDIRS                = \
-    cc2538                                    \
-    cc2650                                    \
-    da15000                                  \
-    efr32                                        \
-    nrf52840                                  \
-    posix                                        \
-    utils                                          \
+PRETTY_SUBDIRS                         = \
+    cc2538                               \
+    cc2650                               \
+    da15000                              \
+    efr32                                \
+    nrf52840                             \
+    posix                                \
+    utils                                \
     $(NULL)
 ```
 
@@ -261,9 +261,11 @@ The startup code (C or assembly source code) must be added to the platform-speci
 Example:
 
 ```
-libopenthread_efr32_a_SOURCES   =                                                                                                                \
-@top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/hardware/kit/common/bsp/bsp_bcc.c                                     \
-@top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/hardware/kit/common/bsp/bsp_stk.c                                       \              @top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/platform/Device/SiliconLabs/EFR32MG12P/Source/system_efr32mg12p.c      \    @top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/platform/Device/SiliconLabs/EFR32MG12P/Source/GCC/startup_efr32mg12p.c \
+libopenthread_efr32_a_SOURCES   =  \
+@top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/hardware/kit/common/bsp/bsp_bcc.c \
+@top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/hardware/kit/common/bsp/bsp_stk.c \
+@top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/platform/Device/SiliconLabs/EFR32MG12P/Source/system_efr32mg12p.c \
+@top_builddir@/third_party/silabs/gecko_sdk_suite/v1.0/platform/Device/SiliconLabs/EFR32MG12P/Source/GCC/startup_efr32mg12p.c \
 ```
 
 **Note:** Any non-original derivative code (for example, linker script or toolchain startup code) must be contained in [`/openthread/third_party`](https://github.com/openthread/openthread/tree/master/third_party).
@@ -548,9 +550,11 @@ Basic validation is necessary to verify that OpenThread has been successfully po
     Done
     > thread start
     Done
+    ```
  
     Wait a couple of seconds...
  
+    ```
     > state
     router
     Done

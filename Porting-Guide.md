@@ -157,7 +157,7 @@ In this step, create and modify [Automake](https://www.gnu.org/software/automake
 
 The following platform-specific Automake files need to be created:
 
--  `/openthread/examples/Makefile-<platform-name>
+-  `/openthread/examples/Makefile-<platform-name>`
 -  `/openthread/examples/platforms/<platform-name>/Makefile.am`
 
 See the [`Makefile-efr32`](https://github.com/openthread/openthread/blob/master/examples/Makefile-efr32) and [`/platforms/efr32/Makefile.am`](https://github.com/openthread/openthread/blob/master/examples/platforms/efr32/Makefile.am) files in the `/openthread/examples` directory for sample implementations.
@@ -432,7 +432,7 @@ If the radio chip supports Energy Scan/Detect, make sure to disable software ene
 
 ## 4.3.3 Hardware Acceleration for mbedTLS Library (optional)
 
-mbedTLS defines several macros in the main configuration header file, `[mbedtls-config.h](https://github.com/openthread/openthread/blob/fdcdbddb62dab0292a79b1760c61d78eb3105dbd/third_party/mbedtls/mbedtls-config.h)`, to allow users to enable alternative implementations of AES, SHA1, SHA2, and other modules, as well as individual functions for the Elliptic curve cryptography (ECC) over GF(p) module. See [mbedTLS hardware acceleration](https://docs.mbed.com/docs/mbed-os-handbook/en/latest/advanced/tls_hardware_acceleration/) for more information.
+mbedTLS defines several macros in the main configuration header file, [`mbedtls-config.h`](https://github.com/openthread/openthread/blob/fdcdbddb62dab0292a79b1760c61d78eb3105dbd/third_party/mbedtls/mbedtls-config.h), to allow users to enable alternative implementations of AES, SHA1, SHA2, and other modules, as well as individual functions for the Elliptic curve cryptography (ECC) over GF(p) module. See [mbedTLS hardware acceleration](https://docs.mbed.com/docs/mbed-os-handbook/en/latest/advanced/tls_hardware_acceleration/) for more information.
 
 OpenThread does not enable those macros, therefore the symmetric crypto algorithms, hash algorithms and ECC functions all utilize software implementations by default. These implementations require considerable memory and computational resources. For optimal performance and a better user experience, we recommend enabling hardware acceleration instead of software to implement the above operations.
 
@@ -448,7 +448,8 @@ EFR32_MBEDTLS_CPPFLAGS  = -DMBEDTLS_CONFIG_FILE='\"mbedtls-config.h\"'
 EFR32_MBEDTLS_CPPFLAGS += -DMBEDTLS_USER_CONFIG_FILE='\"efr32-mbedtls-config.h\"'
 ```
 
-Commented macros in `mbedtls-config.h` are not mandatory, and can be enabled in the user-specific configuration header file for hardware acceleration.  
+Commented macros in `mbedtls-config.h` are not mandatory, and can be enabled in the user-specific configuration header file for hardware acceleration.
+
 For a complete example user-specific configuration, see the [`efr32-mbedtls-config.h`](https://github.com/openthread/openthread/blob/master/examples/platforms/efr32/crypto/efr32-mbedtls-config.h) file.
 
 ### 4.3.3.1 Hardware Acceleration for AES module

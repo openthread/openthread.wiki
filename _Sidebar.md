@@ -42,6 +42,7 @@ Guides
     + [Certification automation setup](https://github.com/openthread/openthread/wiki/Certification-Automation-Setup)
 
 Reference
+- [OpenThread API](https://openthread.github.io/openthread-docs/)
 - [wpantund](https://github.com/openthread/wpantund/wiki)
 - [Spinel Protocol](https://github.com/openthread/openthread/tree/master/doc/spinel-protocol-src)
 - Add-ons

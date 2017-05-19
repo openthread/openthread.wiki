@@ -1,6 +1,7 @@
 - [OpenThread Example Platforms](#openthread-example-platforms)
     + [Dialog DA15000](#dialog-da15000)
     + [Nordic Semiconductor nRF52840](#nordic-semiconductor-nrf52840)
+    + [NXP KW41Z](#nxp-kw41z)
     + [Silicon Labs EFR32](#silicon-labs-efr32)
     + [Texas Instruments CC2538](#texas-instruments-cc2538)
     + [Texas Instruments CC2650](#texas-instruments-cc2650)
@@ -38,6 +39,14 @@ More Information:
 * [Product Page](https://www.nordicsemi.com/eng/Products/nRF52840)
 * [Press Release](https://www.nordicsemi.com/News/News-releases/Product-Related-News/Nordic-Semiconductor-launches-its-first-Thread-networking-solution-via-a-new-Thread-SDK-for-its-nRF52840-multi-protocol-SoC-that-supports-both-Bluetooth-low-energy-and-IEEE-802.15.4)
 * [nRF5 SDK for Thread](https://www.nordicsemi.com/eng/Products/nRF5-SDK-for-Thread)
+
+### NXP KW41Z
+
+The KW41Z is an ultra low-power, highly-integrated single-chip device that enables Bluetooth® low energy (BLE) v4.2 and IEEE® 802.15.4 RF connectivity for portable, extremely low-power embedded systems.  The KW41Z MCU integrates a 2.4 GHz transceiver supporting FSK/GFSK and O-QPSK modulations, an ARM® Cortex®-M0+ CPU, up to 512 KB Flash and up to 128 KB SRAM, 802.15.4 packet processor, hardware security and peripherals optimized to meet the requirements of the target applications.
+
+More Information:
+* [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/kw41z)
+* [Product Page](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/kinetis-cortex-m-mcus/w-series-wireless-m0-plus-m4/kinetis-kw41z-2.4-ghz-dual-mode-ble-and-802.15.4-wireless-radio-microcontroller-mcu-based-on-arm-cortex-m0-plus-core:KW41Z)
 
 ### Silicon Labs EFR32
 

@@ -12,6 +12,7 @@ Guides
         + [Other toolchains](https://github.com/openthread/openthread/wiki/Other-Toolchains)
     + Build examples
         + [Dialog DA15000](https://github.com/openthread/openthread/blob/master/examples/platforms/da15000/)
+        + [NXP KW41Z](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/kinetis-cortex-m-mcus/w-series-wireless-m0-plus-m4/kinetis-kw41z-2.4-ghz-dual-mode-ble-and-802.15.4-wireless-radio-microcontroller-mcu-based-on-arm-cortex-m0-plus-core:KW41Z)
         + [Nordic nRF52840](https://github.com/openthread/openthread/tree/master/examples/platforms/nrf52840)
         + [SiLabs EFR32](https://github.com/openthread/openthread/blob/master/examples/platforms/efr32/)
         + [TI CC2538](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2538/)

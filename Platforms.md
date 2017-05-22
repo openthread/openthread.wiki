@@ -3,6 +3,7 @@
     + [Nordic Semiconductor nRF52840](#nordic-semiconductor-nrf52840)
     + [NXP KW41Z](#nxp-kw41z)
     + [Silicon Labs EFR32](#silicon-labs-efr32)
+    + [Synopsys ARC EMSK with Microchip MRF24J40](#synopsys-arc-em-with-microchip-mrf24j40)
     + [Texas Instruments CC2538](#texas-instruments-cc2538)
     + [Texas Instruments CC2650](#texas-instruments-cc2650)
     + [Windows 10](#windows-10)
@@ -55,6 +56,16 @@ The Mighty Gecko family of SoCs is ideal for designing energy-friendly wireless 
 More Information:
 * [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/efr32)
 * [Product Page](http://www.silabs.com/products/wireless/mesh-networking/efr32mg-mighty-gecko-zigbee-thread-soc)
+
+### Synopsys ARC EM with Microchip MRF24J40
+
+The DesignWare® ARC® EM Starter Kit is a low-cost, versatile solution enabling rapid software development, software debugging, and profiling for the ARC EM Family of processors, including the EM4, EM6, EM5D, EM7D, EM9D and EM11D cores.  The Pmod RF2 adds RF communication through the Microchip® MRF24J40 IEEE 802.15.4™ 2.4GHz RF transceiver module.
+
+More Information:
+* [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/emsk)
+* Product Pages
+  - [ARC EM Starter Kit](https://www.synopsys.com/dw/ipdir.php?ds=arc_em_starter_kit)
+  - [Pmod RF2](https://reference.digilentinc.com/reference/pmod/pmodrf2/start)
 
 ### Texas Instruments CC2538
 

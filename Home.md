@@ -22,7 +22,7 @@ OpenThread is known to run on the following platforms:
 * [Nordic Semiconductor nRF52840](https://www.nordicsemi.com/eng/Products/nRF52840)
 * [NXP KW41Z](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/kinetis-cortex-m-mcus/w-series-wireless-m0-plus-m4/kinetis-kw41z-2.4-ghz-dual-mode-ble-and-802.15.4-wireless-radio-microcontroller-mcu-based-on-arm-cortex-m0-plus-core:KW41Z)
 * [Silicon Labs EFR32](http://www.silabs.com/products/wireless/mesh-networking/efr32mg-mighty-gecko-zigbee-thread-soc)
-* [Synopsys ARC EMSK with Microship MRF24J40](https://github.com/openthread/openthread/wiki/Platforms#synopsys-arc-em-with-microchip-mrf24j40)
+* [Synopsys ARC EMSK with Microchip MRF24J40](https://github.com/openthread/openthread/wiki/Platforms#synopsys-arc-em-with-microchip-mrf24j40)
 * [Texas Instruments CC2538](http://www.ti.com/product/CC2538)
 * [Texas Instruments CC2650](http://www.ti.com/product/CC2650)
 * [Zolertia Firefly](http://zolertia.io/product/hardware/firefly)

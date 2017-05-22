@@ -15,6 +15,7 @@ Guides
         + [Nordic nRF52840](https://github.com/openthread/openthread/tree/master/examples/platforms/nrf52840)
         + [NXP KW41Z](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/kinetis-cortex-m-mcus/w-series-wireless-m0-plus-m4/kinetis-kw41z-2.4-ghz-dual-mode-ble-and-802.15.4-wireless-radio-microcontroller-mcu-based-on-arm-cortex-m0-plus-core:KW41Z)
         + [SiLabs EFR32](https://github.com/openthread/openthread/blob/master/examples/platforms/efr32/)
+        + [Synopsys EMSK](https://github.com/openthread/openthread/wiki/Platforms#synopsys-arc-em-with-microchip-mrf24j40)
         + [TI CC2538](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2538/)
         + [TI CC2650](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2650/)
         + [POSIX Emulation](https://github.com/openthread/openthread/blob/master/examples/platforms/posix/README.md)

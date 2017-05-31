@@ -3,7 +3,7 @@
     + [Nordic Semiconductor nRF52840](#nordic-semiconductor-nrf52840)
     + [NXP KW41Z](#nxp-kw41z)
     + [Silicon Labs EFR32](#silicon-labs-efr32)
-    + [Synopsys ARC EMSK with Microchip MRF24J40](#synopsys-arc-em-with-microchip-mrf24j40)
+    + [Synopsys ARC EMSK with Microchip MRF24J40](#synopsys-arc-emsm-with-microchip-mrf24j40)
     + [Texas Instruments CC2538](#texas-instruments-cc2538)
     + [Texas Instruments CC2650](#texas-instruments-cc2650)
     + [Windows 10](#windows-10)

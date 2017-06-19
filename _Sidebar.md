@@ -23,7 +23,7 @@ Guides
     + [Porting Guide](https://github.com/openthread/openthread/wiki/Porting-Guide)
 - NCP Support
     + [wpantund](https://github.com/openthread/openthread/wiki/Wpantund-Docs)
-    + [Spinel Protocol](https://github.com/openthread/openthread/blob/master/doc/draft-spinel-protocol.txt)
+    + [Spinel Protocol](http://rawgit.com/openthread/openthread/master/doc/draft-rquattle-spinel-unified.html)
 - Build Support Packages
     + [Dialog](https://github.com/openthread/openthread/tree/master/third_party/dialog)
     + [mbed TLS](https://github.com/openthread/openthread/tree/master/third_party/mbedtls)
@@ -46,7 +46,7 @@ Guides
 Reference
 - [OpenThread API](https://openthread.github.io/openthread-docs/)
 - [wpantund](https://github.com/openthread/wpantund/wiki)
-- [Spinel Protocol](https://github.com/openthread/openthread/tree/master/doc/spinel-protocol-src)
+- [Spinel Protocol](http://rawgit.com/openthread/openthread/master/doc/draft-rquattle-spinel-unified.html)
 - Add-ons
     + [CLI reference (SoC)](https://github.com/openthread/openthread/tree/master/src/cli)
     + [CLI reference (NCP)](https://github.com/openthread/openthread/tree/master/tools/spinel-cli)

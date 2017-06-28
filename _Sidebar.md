@@ -37,7 +37,7 @@ Guides
     + [Thread harness automation quick start](https://github.com/openthread/openthread/blob/master/tools/harness-automation/doc/quickstart.rst)
     + [Harness automation tool](https://github.com/openthread/openthread/tree/master/tools/harness-automation)
     + [Thread host controller interface (THCI)](https://github.com/openthread/openthread/tree/master/tools/harness-thci)
-    + [Spinel Sniffer](https://github.com/openthread/openthread/blob/master/tools/spinel-cli/SNIFFER.md)
+    + [Spinel Sniffer](https://github.com/openthread/pyspinel/blob/master/SNIFFER.md)
     + [SPI/HDLC adaptor](https://github.com/openthread/openthread/tree/master/tools/spi-hdlc-adapter)
 - Certification
     + [Thread certification](https://github.com/openthread/openthread/wiki/Thread-Certification)

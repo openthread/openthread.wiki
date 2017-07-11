@@ -14,6 +14,7 @@ Guides
         + [Dialog DA15000](https://github.com/openthread/openthread/blob/master/examples/platforms/da15000/)
         + [Nordic nRF52840](https://github.com/openthread/openthread/tree/master/examples/platforms/nrf52840)
         + [NXP KW41Z](https://github.com/openthread/openthread/tree/master/examples/platforms/kw41z)
+        + [Qorvo GP712](https://github.com/openthread/openthread/blob/master/examples/platforms/gp712/)
         + [SiLabs EFR32](https://github.com/openthread/openthread/blob/master/examples/platforms/efr32/)
         + [Synopsys EMSK](https://github.com/openthread/openthread/tree/master/examples/platforms/emsk)
         + [TI CC2538](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2538/)

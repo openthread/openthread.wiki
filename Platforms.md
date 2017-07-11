@@ -2,6 +2,7 @@
     + [Dialog DA15000](#dialog-da15000)
     + [Nordic Semiconductor nRF52840](#nordic-semiconductor-nrf52840)
     + [NXP KW41Z](#nxp-kw41z)
+    + [Qorvo GP712](#qorvo-gp712)
     + [Silicon Labs EFR32](#silicon-labs-efr32)
     + [Synopsys ARC EMSK with Microchip MRF24J40](#synopsys-arc-emsm-with-microchip-mrf24j40)
     + [Texas Instruments CC2538](#texas-instruments-cc2538)
@@ -48,6 +49,14 @@ The KW41Z is an ultra low-power, highly-integrated single-chip device that enabl
 More Information:
 * [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/kw41z)
 * [Product Page](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/kinetis-cortex-m-mcus/w-series-wireless-m0-plus-m4/kinetis-kw41z-2.4-ghz-dual-mode-ble-and-802.15.4-wireless-radio-microcontroller-mcu-based-on-arm-cortex-m0-plus-core:KW41Z)
+
+### Qorvo GP712
+
+The Qorvo GP712 System-on-Chip is an IEEE 802.15.4 multi-stack multi-channel communications controller for integration into a ZigBee node. It is compliant with the IEEE Standard 802.15.4, providing robust spread spectrum data communication with a secure encrypted data flow, and supports multiple ZigBee 3.0 (including RF4CE, ZigBee Pro and Green Power) and Thread protocol stacks in the host processor. These stacks can operate in different networks (PANs) and on different channels. The GP712is able to listen simultaneously on three different channels with antenna diversity.
+
+More Information:
+* [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/gp712)
+* [Product Page](http://www.qorvo.com/products/p/GP712)
 
 ### Silicon Labs EFR32
 

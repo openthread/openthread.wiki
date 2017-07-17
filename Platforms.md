@@ -52,7 +52,7 @@ More Information:
 
 ### Qorvo GP712
 
-The Qorvo GP712 System-on-Chip is an IEEE 802.15.4 multi-stack multi-channel communications controller for integration into a ZigBee node. It is compliant with the IEEE Standard 802.15.4, providing robust spread spectrum data communication with a secure encrypted data flow, and supports multiple ZigBee 3.0 (including RF4CE, ZigBee Pro and Green Power) and Thread protocol stacks in the host processor. These stacks can operate in different networks (PANs) and on different channels. The GP712 is able to listen simultaneously on three different channels with antenna diversity.
+The Qorvo GP712 is an IEEE 802.15.4 multi-stack multi-channel communications controller, enabling the development of fully scalable Thread and ZigBee Smart Home and IoT products. It is compliant with IEEE 802.15.4, providing robust spread spectrum data communication with a secure encrypted data flow. The GP712 supports concurrent operation of Thread, ZigBee RF4CE, ZigBee 3.0 (including Green Power) protocols, operating on different channels simultaneously, combined with full antenna diversity support.
 
 More Information:
 * [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/gp712)

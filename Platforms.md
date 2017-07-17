@@ -120,11 +120,11 @@ More Information:
 
 ### RIOT
 
-The [RIOT](https://github.com/RIOT-OS/) community is actively working on integrating OpenThread into RIOT and have successfully performed some initial testing on the Atmel SAM R21 Xplained Pro Evaluation Kit.
+The [RIOT](https://github.com/RIOT-OS/) community has added initial OpenThread support with their [2017.07 release](https://github.com/RIOT-OS/RIOT/releases/tag/2017.07).
 
 More Information:
-* [GitHub Pull Request](https://github.com/RIOT-OS/RIOT/pull/5552)
-* [Product Page](http://www.atmel.com/tools/ATSAMR21-XPRO.aspx)
+* [2017.07 Release Notes](https://github.com/RIOT-OS/RIOT/releases/tag/2017.07)
+* [RIOT `pkg` for OpenThread](https://github.com/RIOT-OS/RIOT/tree/master/pkg/openthread)
 
 ### Zolertia RE-Mote
 

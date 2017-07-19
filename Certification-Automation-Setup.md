@@ -36,6 +36,12 @@ Steps
 
 2. Update configuration file according to comments
 
+3. In harness configuration file, `C:\GRL\Thread1.1\Config\Configuration.ini`
+
+```
+BrowserAutoNavigate = False
+```
+
 ### Run
 
 1. Create log folder

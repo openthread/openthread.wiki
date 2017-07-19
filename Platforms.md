@@ -120,11 +120,11 @@ More Information:
 
 ### RIOT
 
-The [RIOT](https://github.com/RIOT-OS/) community has added initial OpenThread support with their [2017.07 release](https://github.com/RIOT-OS/RIOT/releases/tag/2017.07).
+The [RIOT](https://github.com/RIOT-OS/) community has added initial OpenThread support with their [2017.07 release](https://github.com/RIOT-OS/RIOT/releases/tag/2017.07) and will be adding more features soon.
 
 More Information:
 * [2017.07 Release Notes](https://github.com/RIOT-OS/RIOT/releases/tag/2017.07)
-* [RIOT `pkg` for OpenThread](https://github.com/RIOT-OS/RIOT/tree/master/pkg/openthread)
+* [OpenThread test in RIOT](https://github.com/RIOT-OS/RIOT/tree/master/tests/openthread)
 
 ### Zolertia RE-Mote
 

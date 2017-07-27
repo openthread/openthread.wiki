@@ -19,6 +19,7 @@ Guides
         + [Synopsys EMSK](https://github.com/openthread/openthread/tree/master/examples/platforms/emsk)
         + [TI CC2538](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2538/)
         + [TI CC2650](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2650/)
+        + [TI CC2652](https://github.com/openthread/openthread/blob/master/examples/platforms/cc2652/)
         + [POSIX Emulation](https://github.com/openthread/openthread/blob/master/examples/platforms/posix/README.md)
         + [Windows 10](https://github.com/openthread/openthread/wiki/Building-on-Windows)
     + [Porting Guide](https://github.com/openthread/openthread/wiki/Porting-Guide)

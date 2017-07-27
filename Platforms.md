@@ -7,7 +7,7 @@
     + [Synopsys ARC EMSK with Microchip MRF24J40](#synopsys-arc-emsm-with-microchip-mrf24j40)
     + [Texas Instruments CC2538](#texas-instruments-cc2538)
     + [Texas Instruments CC2650](#texas-instruments-cc2650)
-    + [Texas Instruments CC2650](#texas-instruments-cc2652)
+    + [Texas Instruments CC2652](#texas-instruments-cc2652)
     + [Windows 10](#windows-10)
     + [POSIX Emulation](#posix-emulation)
 - [Known Community Projects](#known-community-projects)

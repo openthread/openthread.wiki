@@ -7,6 +7,7 @@
     + [Synopsys ARC EMSK with Microchip MRF24J40](#synopsys-arc-emsm-with-microchip-mrf24j40)
     + [Texas Instruments CC2538](#texas-instruments-cc2538)
     + [Texas Instruments CC2650](#texas-instruments-cc2650)
+    + [Texas Instruments CC2650](#texas-instruments-cc2652)
     + [Windows 10](#windows-10)
     + [POSIX Emulation](#posix-emulation)
 - [Known Community Projects](#known-community-projects)
@@ -101,6 +102,16 @@ The Bluetooth Low Energy controller and the IEEE 802.15.4 MAC are embedded into 
 More Information:
 * [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2650)
 * [Product Page](http://www.ti.com/product/CC2650)
+
+### Texas Instruments CC2652
+
+The CC2652 devices are part of the SimpleLink™ microcontroller (MCU) platform which consists of Wi-Fi®, Bluetooth® low energy, Sub-1 GHz, Thread, ZigBee, 802.15.4 and host MCUs, which all share a common, easy-to-use development environment with a single core software development kit (SDK) and rich tool set. A one-time integration of the SimpleLink platform enables you to add any combination of the portfolio’s devices into your design, allowing 100 percent code reuse when your design requirements change. For more information, visit www.ti.com/simplelink. This LaunchPad kit supports programming and debugging from Code Composer Studio™ and IAR Embedded Workbench® integrated development environments (IDEs).
+
+With the CC26x2 SDK you can kick start your development of Thread-based application for the CC2652 wireless MCU. The SimpleLink CC26x2 SDK includes tools, application examples, documentation and source code of the Thread 1.1 networking protocol based on openthread. Example applications such as a door lock, window shades, thermostat and temperature sensor applications, based on Constrained Application Protocol (CoAP) running atop of the Thread networking stack are released to kick-start the SW design of end equipment sets. Additionally, the SimpleLink CC26x2 SDK includes a Command-Line Interface (CLI) application and a Network Co-Processor (NCP) implementation, which can be used in combination with a host Thread border-router agent software as a whole Thread border router reference solution.
+
+More Information:
+* [Example Drivers](https://github.com/openthread/openthread/tree/master/examples/platforms/cc2652)
+* [Product Page](http://www.ti.com/tool/simplelink-cc26x2-sdk)
 
 ### Windows 10
 

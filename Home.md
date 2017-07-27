@@ -29,6 +29,7 @@ OpenThread is known to run on the following platforms:
 * [Synopsys ARC EMSK with Microchip MRF24J40](https://github.com/openthread/openthread/wiki/Platforms#synopsys-arc-em-with-microchip-mrf24j40)
 * [Texas Instruments CC2538](http://www.ti.com/product/CC2538)
 * [Texas Instruments CC2650](http://www.ti.com/product/CC2650)
+* [Texas Instruments CC2652](http://www.ti.com/tool/simplelink-cc26x2-sdk)
 * [Zolertia Firefly](http://zolertia.io/product/hardware/firefly)
 * [Zolertia RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote)
 * [POSIX emulation](https://github.com/openthread/openthread/tree/master/examples/platforms/posix)

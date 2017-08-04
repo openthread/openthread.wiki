@@ -44,14 +44,22 @@ BrowserAutoNavigate = False
 
 ### Run
 
-1. Create log folder
+`start.sh` must be run in bash, which is bundled with git for windows.
 
-        mkdir output
+`start.bat` is a version for windows command line.
 
-2. Test all cases
+* Test all cases
 
+        # bash
         ./start.sh
 
-3. Test certain cases, (case-sensitive)
+        # cmd
+        ./start.bat
 
+* Test certain cases, (case-sensitive)
+
+        # bash
         ./start.sh Router_5_1_1 Leader_5_1_1
+
+        # cmd
+        ./start.bat Router_5_1_1 Leader_5_1_1
